@@ -3,12 +3,15 @@
   "appName": "ABDAXModular",
   "version": "0.1.0",
   "prerelease": false,
-  "publishedAt": "2026-12-09T14:00:00Z",
-  "releaseNotes": "Release inicial de verificación del sistema de actualizaciones centralizado para ABDAXModular.",
+  "publishedAt": "2026-12-09T14:12:28Z",
+  "releaseNotes": "ABDAXModular v0.1.0 (Windows x64 sin JUCE: Standalone .exe, VST3 .vst3 y CLAP .clap).",
   "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmodular-v0.1.0",
   "assets": {
-    "windows": "",
+    "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmodular-v0.1.0/ABDAXModular-0.1.0-win64.zip",
     "macos": "",
     "linux": ""
+  },
+  "sha256": {
+    "windows": "c7f06d786c34adcf743d620d60e1594a68635572595acf8f8e7bbca42eac63ed"
   }
 }
