@@ -3,35 +3,61 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ABDSynths — Downloads &amp; Releases</title>
+  <meta name="color-scheme" content="dark" />
+  <title>Downloads | ABDSynths Virtual Instruments</title>
+  <meta name="description" content="Descarga las últimas versiones compiladas de la suite ABDSynths en Standalone, VST3 y CLAP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:ital,wght@0,500;0,700;0,900;1,900&family=Space+Mono:wght@400;700&display=swap" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="header-inner">
-      <div class="brand">
-        <span class="brand-badge">ABD</span>
-        <div>
-          <h1 id="page-title">ABDSynths Downloads</h1>
-          <p id="page-subtitle">Instaladores, plugins compilados y manifiestos de actualización</p>
-        </div>
-      </div>
-      <div class="header-actions">
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="glow-orb glow-primary"></span>
+    <span class="glow-orb glow-secondary"></span>
+  </div>
+
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="./" class="nav-brand">
+        <span class="brand-mark">ABD</span>
+        <span>ABDSYNTHS // RELEASES</span>
+      </a>
+      <div class="nav-actions">
         <button id="locale-toggle" type="button" class="btn-ghost" aria-label="Switch language">EN</button>
-        <button id="theme-toggle" type="button" class="btn-ghost" aria-label="Toggle theme">☀</button>
+        <span class="status-pill"><span id="nav-status-prefix">STATUS:</span> <strong id="nav-status-value" class="text-primary">ONLINE</strong></span>
       </div>
     </div>
-  </header>
+  </nav>
 
   <main class="container">
-    <section id="status-banner" class="status-banner" aria-live="polite" hidden></section>
-    <section id="products-grid" class="products-grid" aria-label="Catalog"></section>
+    <header class="page-hero">
+      <div class="eyebrow-row">
+        <span id="hero-eyebrow" class="eyebrow-badge">REPOSITORIO // RELEASES OFICIALES</span>
+        <span class="eyebrow-rule" aria-hidden="true"></span>
+      </div>
+      <h1 id="page-title" class="hero-title">DOWNLOADS</h1>
+      <p id="page-subtitle" class="hero-subtitle"></p>
+    </header>
+
+    <section id="status-banner" class="glass-panel status-banner" aria-live="polite" hidden></section>
+    <section id="products-grid" class="products-grid" aria-label="Instruments Catalog"></section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
-      <p id="footer-install"></p>
-      <p id="footer-verify"></p>
+    <div class="footer-inner footer-grid">
+      <div>
+        <h4 id="footer-req-title">REQUISITOS</h4>
+        <p id="footer-req-body"></p>
+      </div>
+      <div>
+        <h4 id="footer-fmt-title">FORMATOS</h4>
+        <p id="footer-fmt-body"></p>
+      </div>
+      <div>
+        <h4 id="footer-sec-title">VERIFICACIÓN</h4>
+        <p id="footer-sec-body"></p>
+      </div>
     </div>
   </footer>
 

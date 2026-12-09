@@ -12,6 +12,34 @@
     "appName": {
       "type": "string"
     },
+    "category": {
+      "type": "string"
+    },
+    "categoryEs": {
+      "type": "string"
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "taglineEs": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "descriptionEs": {
+      "type": "string"
+    },
+    "image": {
+      "type": "string"
+    },
+    "accentColor": {
+      "type": "string"
+    },
+    "formats": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
     "version": {
       "type": "string",
       "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.-]+)?$"

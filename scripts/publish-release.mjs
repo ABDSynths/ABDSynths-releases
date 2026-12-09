@@ -8,9 +8,11 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildProductPages } from './build-pages.mjs';
 
 const REPO_SLUG = 'ajabadia/ABDSynths-releases';
 const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DISPLAY_KEYS = ['category', 'categoryEs', 'tagline', 'taglineEs', 'description', 'descriptionEs', 'formats', 'image', 'accentColor'];
 
 function parseArgs(argv) {
   const opts = { prerelease: false, push: true, dryRun: false, notes: '', maxHistory: 10 };
@@ -22,6 +24,12 @@ function parseArgs(argv) {
     };
     if (arg === '--product') opts.product = next().trim().toLowerCase();
     else if (arg === '--app') opts.appName = next().trim();
+    else if (arg === '--category') opts.category = next().trim();
+    else if (arg === '--tagline') opts.tagline = next().trim();
+    else if (arg === '--description') opts.description = next().trim();
+    else if (arg === '--formats') opts.formats = next().split(',').map((s) => s.trim()).filter(Boolean);
+    else if (arg === '--image') opts.image = next().trim();
+    else if (arg === '--accent') opts.accentColor = next().trim();
     else if (arg === '--version') opts.version = next().trim().replace(/^v/i, '');
     else if (arg === '--notes') opts.notes = next();
     else if (arg === '--notes-file') opts.notesFile = next();
@@ -52,6 +60,12 @@ Opciones:
   --mac <archivo>     Binario/instalador macOS para subir a la release
   --linux <archivo>   Binario/instalador Linux para subir a la release
   --max-history <N>   Versiones anteriores a conservar en manifest.history (defecto: 10, 0 = ninguna)
+  --category <texto>  Etiqueta de categoría para la web
+  --tagline <texto>   Subtítulo corto para la web
+  --description <txt> Descripción larga para la ficha del sinte
+  --formats <lista>   Formatos separados por coma (ej. Standalone,VST3,CLAP)
+  --image <url>       URL o ruta de imagen de portada para la ficha
+  --accent <hex>      Color de acento hex para la ficha (ej. #00f0ff)
   --no-push           Actualiza manifiestos y crea commit local sin hacer git push
   --dry-run           Muestra el plan sin crear release ni escribir archivos`);
 }
@@ -103,6 +117,12 @@ function main() {
     }
   }
 
+  const manifestPath = path.join(ROOT_DIR, 'manifests', `${opts.product}.json`);
+  let prevManifest = null;
+  if (fs.existsSync(manifestPath)) {
+    try { prevManifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8')); } catch { prevManifest = null; }
+  }
+
   const releaseUrl = `https://github.com/${REPO_SLUG}/releases/tag/${tag}`;
   const manifest = {
     product: opts.product,
@@ -116,9 +136,15 @@ function main() {
     ...(Object.keys(sha256Map).length > 0 ? { sha256: sha256Map } : {}),
   };
 
+  for (const key of DISPLAY_KEYS) {
+    if (opts[key] !== undefined) manifest[key] = opts[key];
+    else if (prevManifest && prevManifest[key] !== undefined) manifest[key] = prevManifest[key];
+  }
+
   if (opts.dryRun) {
     console.log('[DRY RUN] Tag:', tag);
     console.log('[DRY RUN] Assets a subir:', uploadFiles.length ? uploadFiles : '(ninguno)');
+    console.log('[DRY RUN] Página a generar:', `${opts.product}/index.html`);
     console.log('[DRY RUN] Manifest generado:\n' + JSON.stringify(manifest, null, 2));
     return;
   }
@@ -159,32 +185,28 @@ function main() {
     if (tempChecksumDir) fs.rmSync(tempChecksumDir, { recursive: true, force: true });
   }
 
-  const manifestPath = path.join(ROOT_DIR, 'manifests', `${opts.product}.json`);
   let history = [];
-  if (fs.existsSync(manifestPath) && opts.maxHistory > 0) {
-    try {
-      const prev = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
-      const prevHist = Array.isArray(prev.history) ? prev.history : [];
-      const archived = [];
-      if (prev.version && prev.version !== opts.version) {
-        archived.push({
-          version: prev.version,
-          prerelease: prev.prerelease === true,
-          publishedAt: prev.publishedAt || '',
-          releaseNotes: prev.releaseNotes || '',
-          releaseUrl: prev.releaseUrl || '',
-          assets: prev.assets || { windows: '', macos: '', linux: '' },
-          ...(prev.sha256 ? { sha256: prev.sha256 } : {}),
-        });
-      }
-      const seen = new Set([opts.version, ...archived.map((item) => item.version)]);
-      for (const item of prevHist) {
-        if (!item?.version || seen.has(item.version)) continue;
-        seen.add(item.version);
-        archived.push(item);
-      }
-      history = archived.slice(0, opts.maxHistory);
-    } catch { /* ignore invalid prior manifest */ }
+  if (prevManifest && opts.maxHistory > 0) {
+    const prevHist = Array.isArray(prevManifest.history) ? prevManifest.history : [];
+    const archived = [];
+    if (prevManifest.version && prevManifest.version !== opts.version) {
+      archived.push({
+        version: prevManifest.version,
+        prerelease: prevManifest.prerelease === true,
+        publishedAt: prevManifest.publishedAt || '',
+        releaseNotes: prevManifest.releaseNotes || '',
+        releaseUrl: prevManifest.releaseUrl || '',
+        assets: prevManifest.assets || { windows: '', macos: '', linux: '' },
+        ...(prevManifest.sha256 ? { sha256: prevManifest.sha256 } : {}),
+      });
+    }
+    const seen = new Set([opts.version, ...archived.map((item) => item.version)]);
+    for (const item of prevHist) {
+      if (!item?.version || seen.has(item.version)) continue;
+      seen.add(item.version);
+      archived.push(item);
+    }
+    history = archived.slice(0, opts.maxHistory);
   }
   if (history.length > 0) manifest.history = history;
 
@@ -205,7 +227,8 @@ function main() {
   };
   fs.writeFileSync(catalogPath, `${JSON.stringify(catalog, null, 2)}\n`, 'utf8');
 
-  run('git', ['add', `manifests/${opts.product}.json`, 'manifests/catalog.json']);
+  const generatedPages = buildProductPages(ROOT_DIR);
+  run('git', ['add', `manifests/${opts.product}.json`, 'manifests/catalog.json', ...generatedPages]);
   const status = run('git', ['status', '--porcelain']);
   if (status) {
     run('git', ['commit', '-m', `release(${opts.product}): v${opts.version}`]);
