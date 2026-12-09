@@ -1,0 +1,189 @@
+#!/usr/bin/env node
+/**
+ * Publica una release en ajabadia/ABDSynths-releases y actualiza manifests/<product>.json + catalog.json.
+ */
+import crypto from 'node:crypto';
+import { execFileSync } from 'node:child_process';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const REPO_SLUG = 'ajabadia/ABDSynths-releases';
+const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+function parseArgs(argv) {
+  const opts = { prerelease: false, push: true, dryRun: false, notes: '' };
+  for (let i = 0; i < argv.length; i++) {
+    const arg = argv[i];
+    const next = () => {
+      if (i + 1 >= argv.length) throw new Error(`Falta valor para ${arg}`);
+      return argv[++i];
+    };
+    if (arg === '--product') opts.product = next().trim().toLowerCase();
+    else if (arg === '--app') opts.appName = next().trim();
+    else if (arg === '--version') opts.version = next().trim().replace(/^v/i, '');
+    else if (arg === '--notes') opts.notes = next();
+    else if (arg === '--notes-file') opts.notesFile = next();
+    else if (arg === '--win') opts.win = next();
+    else if (arg === '--mac') opts.mac = next();
+    else if (arg === '--linux') opts.linux = next();
+    else if (arg === '--prerelease') opts.prerelease = true;
+    else if (arg === '--no-push') opts.push = false;
+    else if (arg === '--dry-run') opts.dryRun = true;
+    else if (arg === '--help' || arg === '-h') opts.help = true;
+    else throw new Error(`Opción desconocida: ${arg}`);
+  }
+  return opts;
+}
+
+function usage() {
+  console.log(`Uso: node scripts/publish-release.mjs --product <id> --version <semver> [opciones]
+
+Opciones:
+  --product <id>      Identificador en minúsculas (ej. abdmodular, abdcz101, abdeep)
+  --app <nombre>      Nombre visible de la app (por defecto igual a --product)
+  --version <semver>  Versión SemVer sin o con 'v' (ej. 0.2.0 o 1.0.0-beta.1)
+  --notes <texto>     Notas de versión
+  --notes-file <ruta> Archivo de notas de versión
+  --prerelease        Marca la release como pre-release en GitHub y en el manifest
+  --win <archivo>     Binario/instalador Windows para subir a la release
+  --mac <archivo>     Binario/instalador macOS para subir a la release
+  --linux <archivo>   Binario/instalador Linux para subir a la release
+  --no-push           Actualiza manifiestos y crea commit local sin hacer git push
+  --dry-run           Muestra el plan sin crear release ni escribir archivos`);
+}
+
+function sha256File(filePath) {
+  const hash = crypto.createHash('sha256');
+  hash.update(fs.readFileSync(filePath));
+  return hash.digest('hex');
+}
+
+function run(cmd, args, cwd = ROOT_DIR) {
+  return execFileSync(cmd, args, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
+}
+
+function main() {
+  const opts = parseArgs(process.argv.slice(2));
+  if (opts.help) { usage(); return; }
+  if (!opts.product || !/^[a-z0-9][a-z0-9-]*$/.test(opts.product)) {
+    throw new Error('--product es obligatorio y solo admite [a-z0-9-]');
+  }
+  if (!opts.version || !/^\d+\.\d+\.\d+(-[0-9A-Za-z.-]+)?$/.test(opts.version)) {
+    throw new Error('--version debe tener formato SemVer X.Y.Z o X.Y.Z-prerelease');
+  }
+
+  const appName = opts.appName || opts.product;
+  const tag = `${opts.product}-v${opts.version}`;
+  const notes = opts.notesFile ? fs.readFileSync(path.resolve(opts.notesFile), 'utf8').trim() : opts.notes;
+  const publishedAt = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
+
+  const platformFiles = { windows: opts.win || '', macos: opts.mac || '', linux: opts.linux || '' };
+  const resolvedAssets = {};
+  const uploadFiles = [];
+  const checksumLines = [];
+  const sha256Map = {};
+
+  for (const [osKey, rawPath] of Object.entries(platformFiles)) {
+    if (!rawPath) { resolvedAssets[osKey] = ''; continue; }
+    const abs = path.resolve(rawPath);
+    if (!fs.existsSync(abs)) throw new Error(`Asset no encontrado (${osKey}): ${abs}`);
+    const base = path.basename(abs);
+    resolvedAssets[osKey] = `https://github.com/${REPO_SLUG}/releases/download/${tag}/${encodeURIComponent(base)}`;
+    uploadFiles.push(abs);
+    if (!opts.dryRun) {
+      const digest = sha256File(abs);
+      sha256Map[osKey] = digest;
+      checksumLines.push(`${digest}  ${base}`);
+    } else {
+      sha256Map[osKey] = '<sha256-on-publish>';
+    }
+  }
+
+  const releaseUrl = `https://github.com/${REPO_SLUG}/releases/tag/${tag}`;
+  const manifest = {
+    product: opts.product,
+    appName,
+    version: opts.version,
+    prerelease: opts.prerelease,
+    publishedAt,
+    releaseNotes: notes || `${appName} v${opts.version}`,
+    releaseUrl,
+    assets: resolvedAssets,
+    ...(Object.keys(sha256Map).length > 0 ? { sha256: sha256Map } : {}),
+  };
+
+  if (opts.dryRun) {
+    console.log('[DRY RUN] Tag:', tag);
+    console.log('[DRY RUN] Assets a subir:', uploadFiles.length ? uploadFiles : '(ninguno)');
+    console.log('[DRY RUN] Manifest generado:\n' + JSON.stringify(manifest, null, 2));
+    return;
+  }
+
+  let tempChecksumDir = null;
+  if (checksumLines.length > 0) {
+    tempChecksumDir = fs.mkdtempSync(path.join(os.tmpdir(), 'abd-sums-'));
+    const sumPath = path.join(tempChecksumDir, 'SHA256SUMS.txt');
+    fs.writeFileSync(sumPath, `${checksumLines.join('\n')}\n`, 'utf8');
+    uploadFiles.push(sumPath);
+  }
+
+  try {
+    let releaseExists = false;
+    try {
+      run('gh', ['release', 'view', tag, '--repo', REPO_SLUG]);
+      releaseExists = true;
+    } catch { releaseExists = false; }
+
+    if (releaseExists) {
+      if (uploadFiles.length > 0) {
+        run('gh', ['release', 'upload', tag, ...uploadFiles, '--repo', REPO_SLUG, '--clobber']);
+      }
+      const editArgs = ['release', 'edit', tag, '--repo', REPO_SLUG, '--title', `${appName} v${opts.version}`];
+      if (notes) editArgs.push('--notes', notes);
+      run('gh', editArgs);
+    } else {
+      const createArgs = [
+        'release', 'create', tag, ...uploadFiles,
+        '--repo', REPO_SLUG,
+        '--title', `${appName} v${opts.version}`,
+        '--notes', manifest.releaseNotes,
+      ];
+      if (opts.prerelease) createArgs.push('--prerelease');
+      run('gh', createArgs);
+    }
+  } finally {
+    if (tempChecksumDir) fs.rmSync(tempChecksumDir, { recursive: true, force: true });
+  }
+
+  const manifestPath = path.join(ROOT_DIR, 'manifests', `${opts.product}.json`);
+  fs.mkdirSync(path.dirname(manifestPath), { recursive: true });
+  fs.writeFileSync(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
+
+  const catalogPath = path.join(ROOT_DIR, 'manifests', 'catalog.json');
+  const catalog = fs.existsSync(catalogPath)
+    ? JSON.parse(fs.readFileSync(catalogPath, 'utf8'))
+    : { repository: REPO_SLUG, manifestBaseUrl: `https://raw.githubusercontent.com/${REPO_SLUG}/main/manifests`, products: {} };
+  catalog.products = catalog.products || {};
+  catalog.products[opts.product] = {
+    appName,
+    manifest: `manifests/${opts.product}.json`,
+    latestVersion: opts.version,
+    prerelease: opts.prerelease,
+    tag,
+  };
+  fs.writeFileSync(catalogPath, `${JSON.stringify(catalog, null, 2)}\n`, 'utf8');
+
+  run('git', ['add', `manifests/${opts.product}.json`, 'manifests/catalog.json']);
+  const status = run('git', ['status', '--porcelain']);
+  if (status) {
+    run('git', ['commit', '-m', `release(${opts.product}): v${opts.version}`]);
+    if (opts.push) run('git', ['push', 'origin', 'main']);
+  }
+
+  console.log(`Release publicada: ${releaseUrl}`);
+  console.log(`Manifest: https://raw.githubusercontent.com/${REPO_SLUG}/main/manifests/${opts.product}.json`);
+}
+
+main();

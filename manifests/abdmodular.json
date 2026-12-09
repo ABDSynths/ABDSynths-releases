@@ -1,0 +1,14 @@
+{
+  "product": "abdmodular",
+  "appName": "ABDAXModular",
+  "version": "0.1.0",
+  "prerelease": false,
+  "publishedAt": "2026-12-09T14:00:00Z",
+  "releaseNotes": "Release inicial de verificación del sistema de actualizaciones centralizado para ABDAXModular.",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmodular-v0.1.0",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  }
+}

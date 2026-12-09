@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/ajabadia/ABDSynths-releases/main/manifests/schema.json",
+  "title": "ABDSynths Product Release Manifest",
+  "type": "object",
+  "required": ["product", "version", "prerelease", "releaseUrl", "assets"],
+  "properties": {
+    "product": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "appName": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.-]+)?$"
+    },
+    "prerelease": {
+      "type": "boolean"
+    },
+    "publishedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "releaseNotes": {
+      "type": "string"
+    },
+    "releaseUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "assets": {
+      "type": "object",
+      "required": ["windows", "macos", "linux"],
+      "properties": {
+        "windows": { "type": "string" },
+        "macos": { "type": "string" },
+        "linux": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "sha256": {
+      "type": "object",
+      "properties": {
+        "windows": { "type": "string" },
+        "macos": { "type": "string" },
+        "linux": { "type": "string" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

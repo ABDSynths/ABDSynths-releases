@@ -1,0 +1,13 @@
+{
+  "repository": "ajabadia/ABDSynths-releases",
+  "manifestBaseUrl": "https://raw.githubusercontent.com/ajabadia/ABDSynths-releases/main/manifests",
+  "products": {
+    "abdmodular": {
+      "appName": "ABDAXModular",
+      "manifest": "manifests/abdmodular.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "tag": "abdmodular-v0.1.0"
+    }
+  }
+}
