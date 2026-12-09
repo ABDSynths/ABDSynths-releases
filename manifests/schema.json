@@ -48,6 +48,22 @@
         "linux": { "type": "string" }
       },
       "additionalProperties": false
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["version", "prerelease", "releaseUrl", "assets"],
+        "properties": {
+          "version": { "type": "string" },
+          "prerelease": { "type": "boolean" },
+          "publishedAt": { "type": "string" },
+          "releaseNotes": { "type": "string" },
+          "releaseUrl": { "type": "string" },
+          "assets": { "type": "object" },
+          "sha256": { "type": "object" }
+        }
+      }
     }
   }
 }

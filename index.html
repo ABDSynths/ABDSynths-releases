@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es" data-mode="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ABDSynths — Downloads &amp; Releases</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-badge">ABD</span>
+        <div>
+          <h1 id="page-title">ABDSynths Downloads</h1>
+          <p id="page-subtitle">Instaladores, plugins compilados y manifiestos de actualización</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="locale-toggle" type="button" class="btn-ghost" aria-label="Switch language">EN</button>
+        <button id="theme-toggle" type="button" class="btn-ghost" aria-label="Toggle theme">☀</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="status-banner" class="status-banner" aria-live="polite" hidden></section>
+    <section id="products-grid" class="products-grid" aria-label="Catalog"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p id="footer-install"></p>
+      <p id="footer-verify"></p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

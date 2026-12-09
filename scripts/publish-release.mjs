@@ -13,7 +13,7 @@ const REPO_SLUG = 'ajabadia/ABDSynths-releases';
 const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 function parseArgs(argv) {
-  const opts = { prerelease: false, push: true, dryRun: false, notes: '' };
+  const opts = { prerelease: false, push: true, dryRun: false, notes: '', maxHistory: 10 };
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
     const next = () => {
@@ -28,6 +28,7 @@ function parseArgs(argv) {
     else if (arg === '--win') opts.win = next();
     else if (arg === '--mac') opts.mac = next();
     else if (arg === '--linux') opts.linux = next();
+    else if (arg === '--max-history') opts.maxHistory = Math.max(0, Number.parseInt(next(), 10) || 0);
     else if (arg === '--prerelease') opts.prerelease = true;
     else if (arg === '--no-push') opts.push = false;
     else if (arg === '--dry-run') opts.dryRun = true;
@@ -50,6 +51,7 @@ Opciones:
   --win <archivo>     Binario/instalador Windows para subir a la release
   --mac <archivo>     Binario/instalador macOS para subir a la release
   --linux <archivo>   Binario/instalador Linux para subir a la release
+  --max-history <N>   Versiones anteriores a conservar en manifest.history (defecto: 10, 0 = ninguna)
   --no-push           Actualiza manifiestos y crea commit local sin hacer git push
   --dry-run           Muestra el plan sin crear release ni escribir archivos`);
 }
@@ -158,6 +160,34 @@ function main() {
   }
 
   const manifestPath = path.join(ROOT_DIR, 'manifests', `${opts.product}.json`);
+  let history = [];
+  if (fs.existsSync(manifestPath) && opts.maxHistory > 0) {
+    try {
+      const prev = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+      const prevHist = Array.isArray(prev.history) ? prev.history : [];
+      const archived = [];
+      if (prev.version && prev.version !== opts.version) {
+        archived.push({
+          version: prev.version,
+          prerelease: prev.prerelease === true,
+          publishedAt: prev.publishedAt || '',
+          releaseNotes: prev.releaseNotes || '',
+          releaseUrl: prev.releaseUrl || '',
+          assets: prev.assets || { windows: '', macos: '', linux: '' },
+          ...(prev.sha256 ? { sha256: prev.sha256 } : {}),
+        });
+      }
+      const seen = new Set([opts.version, ...archived.map((item) => item.version)]);
+      for (const item of prevHist) {
+        if (!item?.version || seen.has(item.version)) continue;
+        seen.add(item.version);
+        archived.push(item);
+      }
+      history = archived.slice(0, opts.maxHistory);
+    } catch { /* ignore invalid prior manifest */ }
+  }
+  if (history.length > 0) manifest.history = history;
+
   fs.mkdirSync(path.dirname(manifestPath), { recursive: true });
   fs.writeFileSync(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
 
