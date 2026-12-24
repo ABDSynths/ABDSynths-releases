@@ -1,0 +1,32 @@
+{
+  "product": "abdmcx0x",
+  "appName": "ABDMCX0X",
+  "archetype": "workstation_host",
+  "engineTypeId": null,
+  "contractId": "abd_mcx0x",
+  "category": "MODULAR",
+  "categoryEs": "MODULAR",
+  "tagline": "64-Part Multi-Engine Groovebox & Studio Host",
+  "taglineEs": "Groovebox & Host Multitimbral de 64 Partes",
+  "description": "Flagship 64-part multi-engine workstation hosting dedicated VA, LA, PCM, Drum and Sampler engines with integrated sequencer, chord engine and 8-slot FX rack.",
+  "descriptionEs": "Workstation insignia de 64 partes que aloja motores VA, LA, PCM, Drum y Sampler con secuenciador integrado, motor de acordes y rack de efectos de 8 ranuras.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "",
+  "image": "",
+  "accentColor": "#00c3ff",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "releaseNotes": "ABDMCX0X — Groovebox & Host Multitimbral de 64 Partes",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  }
+}

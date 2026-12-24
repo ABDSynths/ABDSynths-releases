@@ -1,0 +1,32 @@
+{
+  "product": "abdemltri",
+  "appName": "ABDEMLTR-I",
+  "archetype": "dedicated_synth",
+  "engineTypeId": "emulator1_synth",
+  "contractId": null,
+  "category": "DIGITAL",
+  "categoryEs": "DIGITAL",
+  "tagline": "ABDEMLTR-I Synthesizer Emulation",
+  "taglineEs": "Emulación C++20 de ABDEMLTR-I Synthesizer",
+  "description": "ABDEMLTR-I (ABDEMLTR-I Synthesizer) built on ABDShared C++20 Zero-JUCE architecture with 29 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDEMLTR-I (ABDEMLTR-I Synthesizer) construido sobre arquitectura C++20 Zero-JUCE with 29 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "icons/abdemltri_512.png",
+  "image": "icons/abdemltri_512.png",
+  "accentColor": "#d93832",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "releaseNotes": "ABDEMLTR-I — Emulación C++20 de ABDEMLTR-I Synthesizer",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  }
+}

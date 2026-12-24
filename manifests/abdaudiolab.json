@@ -1,0 +1,31 @@
+{
+  "product": "abdaudiolab",
+  "appName": "ABDAudioLab",
+  "archetype": "suite_tool",
+  "engineTypeId": null,
+  "contractId": null,
+  "category": "DIGITAL",
+  "categoryEs": "DIGITAL",
+  "tagline": "Metrology, Hardware Calibration & DSP Profiler",
+  "taglineEs": "Metrología, Calibración Hardware y Perfilado DSP",
+  "description": "Precision acoustic metrology laboratory for hardware/VST3 stimulus sweeps, deconvolved IRs, greybox law fitting and contract calibration.",
+  "descriptionEs": "Laboratorio de metrología acústica para barridos sobre hardware y VST3, deconvolución de impulsos, ajuste de leyes DSP y calibración contractual.",
+  "formats": [
+    "Standalone",
+    "WebUI"
+  ],
+  "icon": "icons/abdaudiolab_512.png",
+  "image": "icons/abdaudiolab_512.png",
+  "accentColor": "#5c8ab5",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "releaseNotes": "ABDAudioLab — Metrología, Calibración Hardware y Perfilado DSP",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  }
+}

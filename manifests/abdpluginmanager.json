@@ -1,0 +1,43 @@
+{
+  "product": "abdpluginmanager",
+  "appName": "ABDPluginManager",
+  "archetype": "plugin_manager",
+  "category": "UTILITY",
+  "categoryEs": "UTILIDAD",
+  "tagline": "Install, update and manage all ABDSynths plugins and Factory Banks",
+  "taglineEs": "Instala, actualiza y gestiona todos los plugins ABDSynths y Factory Banks",
+  "description": "Standalone desktop manager for ABDSynths plugins (CLAP, VST3, VST2, AU, Standalone and Factory Banks) with SHA-256 verification.",
+  "descriptionEs": "Gestor de escritorio para instalar, actualizar y desinstalar plugins ABDSynths (CLAP, VST3, VST2, AU, Standalone y Factory Banks) con verificación SHA-256.",
+  "formats": [
+    "Standalone"
+  ],
+  "icon": "",
+  "image": "",
+  "accentColor": "#00c3ff",
+  "version": "1.0.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "releaseNotes": "Initial release of ABDSynths Plugin Manager.",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  },
+  "channels": {
+    "prod": {
+      "version": "1.0.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "Initial release of ABDSynths Plugin Manager.",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    }
+  }
+}

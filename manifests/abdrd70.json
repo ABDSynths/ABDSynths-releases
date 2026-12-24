@@ -1,0 +1,32 @@
+{
+  "product": "abdrd70",
+  "appName": "ABDRD70",
+  "archetype": "dedicated_synth",
+  "engineTypeId": "d70_synth",
+  "contractId": "roland_d70",
+  "category": "DIGITAL",
+  "categoryEs": "DIGITAL",
+  "tagline": "Roland D-70 Super LA Synthesizer Emulation",
+  "taglineEs": "Emulación C++20 de Roland D-70 Super LA Synthesizer",
+  "description": "ABDRD70 (Roland D-70 Super LA Synthesizer) built on ABDShared C++20 Zero-JUCE architecture with 28 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDRD70 (Roland D-70 Super LA Synthesizer) construido sobre arquitectura C++20 Zero-JUCE with 28 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "icons/abdrd70_512.png",
+  "image": "icons/abdrd70_512.png",
+  "accentColor": "#e86a33",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "releaseNotes": "ABDRD70 — Emulación C++20 de Roland D-70 Super LA Synthesizer",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  }
+}

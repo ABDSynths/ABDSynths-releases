@@ -657,3 +657,30 @@ button, a.btn-primary, a.btn-outline {
 }
 
 .fallback-card { padding: 2rem; }
+
+.filters-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.filter-btn {
+  cursor: pointer;
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  border: 1px solid var(--outline);
+}
+
+.filter-btn.is-active {
+  background: var(--badge-stable-bg);
+  color: var(--primary);
+  border-color: var(--outline-hover);
+}

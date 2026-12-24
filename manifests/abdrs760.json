@@ -1,0 +1,32 @@
+{
+  "product": "abdrs760",
+  "appName": "ABDRS760",
+  "archetype": "dedicated_synth",
+  "engineTypeId": "roland_s7xx_synth",
+  "contractId": "roland_s760",
+  "category": "DIGITAL",
+  "categoryEs": "DIGITAL",
+  "tagline": "Roland S-760 / S-7xx Digital Sampler Emulation",
+  "taglineEs": "Emulación C++20 de Roland S-760 / S-7xx Digital Sampler",
+  "description": "ABDRS760 (Roland S-760 / S-7xx Digital Sampler) built on ABDShared C++20 Zero-JUCE architecture with 24 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDRS760 (Roland S-760 / S-7xx Digital Sampler) construido sobre arquitectura C++20 Zero-JUCE with 24 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "icons/abdrs760_512.png",
+  "image": "icons/abdrs760_512.png",
+  "accentColor": "#00c3ff",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "releaseNotes": "ABDRS760 — Emulación C++20 de Roland S-760 / S-7xx Digital Sampler",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  }
+}

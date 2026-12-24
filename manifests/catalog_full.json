@@ -1,0 +1,788 @@
+{
+  "schemaVersion": "1.0.0",
+  "repository": "ajabadia/ABDSynths-releases",
+  "siteUrl": "https://ajabadia.es",
+  "releaseBaseUrl": "https://ajabadia.github.io/ABDSynths-releases",
+  "rawBaseUrl": "https://raw.githubusercontent.com/ajabadia/ABDSynths-releases/main",
+  "manager": {
+    "product": "abdpluginmanager",
+    "appName": "ABDPluginManager",
+    "archetype": "plugin_manager",
+    "category": "UTILITY",
+    "categoryEs": "UTILIDAD",
+    "tagline": "Install, update and manage all ABDSynths plugins and Factory Banks",
+    "taglineEs": "Instala, actualiza y gestiona todos los plugins ABDSynths y Factory Banks",
+    "description": "Standalone desktop manager for ABDSynths plugins (CLAP, VST3, VST2, AU, Standalone and Factory Banks) with SHA-256 verification.",
+    "descriptionEs": "Gestor de escritorio para instalar, actualizar y desinstalar plugins ABDSynths (CLAP, VST3, VST2, AU, Standalone y Factory Banks) con verificación SHA-256.",
+    "formats": [
+      "Standalone"
+    ],
+    "icon": "",
+    "image": "",
+    "accentColor": "#00c3ff",
+    "version": "1.0.0",
+    "channel": "prod",
+    "prerelease": false,
+    "publishedAt": "2026-12-24T00:00:00Z",
+    "releaseNotes": "Initial release of ABDSynths Plugin Manager.",
+    "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+    "assets": {
+      "windows": "",
+      "macos": "",
+      "linux": ""
+    },
+    "channels": {
+      "prod": {
+        "version": "1.0.0",
+        "channel": "prod",
+        "prerelease": false,
+        "publishedAt": "2026-12-24T00:00:00Z",
+        "releaseNotes": "Initial release of ABDSynths Plugin Manager.",
+        "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+        "assets": {
+          "windows": "",
+          "macos": "",
+          "linux": ""
+        }
+      }
+    }
+  },
+  "products": [
+    {
+      "product": "abdaxionikvs",
+      "appName": "ABDAxionikVS",
+      "archetype": "dedicated_synth",
+      "engineTypeId": null,
+      "contractId": "hartmann_neuron",
+      "category": "NEURAL",
+      "categoryEs": "NEURAL",
+      "tagline": "Hartmann Neuron / NeuronVS Emulation",
+      "taglineEs": "Emulación C++20 de Hartmann Neuron / NeuronVS",
+      "description": "ABDAxionikVS (Hartmann Neuron / NeuronVS) built on ABDShared C++20 Zero-JUCE architecture with 445 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDAxionikVS (Hartmann Neuron / NeuronVS) construido sobre arquitectura C++20 Zero-JUCE with 445 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "",
+      "image": "",
+      "accentColor": "#00c3ff",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDAxionikVS — Emulación C++20 de Hartmann Neuron / NeuronVS",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdcz101",
+      "appName": "ABDCZ101",
+      "archetype": "dedicated_synth",
+      "engineTypeId": null,
+      "contractId": "casio_cz101",
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "Casio CZ-101 (Phase Distortion) Emulation",
+      "taglineEs": "Emulación C++20 de Casio CZ-101 (Phase Distortion)",
+      "description": "ABDCZ101 (Casio CZ-101 (Phase Distortion)) built on ABDShared C++20 Zero-JUCE architecture with 116 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDCZ101 (Casio CZ-101 (Phase Distortion)) construido sobre arquitectura C++20 Zero-JUCE with 116 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdcz101_512.png",
+      "image": "icons/abdcz101_512.png",
+      "accentColor": "#ff3b30",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDCZ101 — Emulación C++20 de Casio CZ-101 (Phase Distortion)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdeep",
+      "appName": "ABDEep",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "abyssmind_synth",
+      "contractId": "behringer_deepmind12",
+      "category": "ANALOG",
+      "categoryEs": "ANALOG",
+      "tagline": "Behringer DeepMind 12 / 12D Emulation",
+      "taglineEs": "Emulación C++20 de Behringer DeepMind 12 / 12D",
+      "description": "ABDEep (Behringer DeepMind 12 / 12D) built on ABDShared C++20 Zero-JUCE architecture with 232 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDEep (Behringer DeepMind 12 / 12D) construido sobre arquitectura C++20 Zero-JUCE with 232 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdeep_512.png",
+      "image": "icons/abdeep_512.png",
+      "accentColor": "#ff9500",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDEep — Emulación C++20 de Behringer DeepMind 12 / 12D",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdemltri",
+      "appName": "ABDEMLTR-I",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "emulator1_synth",
+      "contractId": null,
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "ABDEMLTR-I Synthesizer Emulation",
+      "taglineEs": "Emulación C++20 de ABDEMLTR-I Synthesizer",
+      "description": "ABDEMLTR-I (ABDEMLTR-I Synthesizer) built on ABDShared C++20 Zero-JUCE architecture with 29 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDEMLTR-I (ABDEMLTR-I Synthesizer) construido sobre arquitectura C++20 Zero-JUCE with 29 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdemltri_512.png",
+      "image": "icons/abdemltri_512.png",
+      "accentColor": "#d93832",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDEMLTR-I — Emulación C++20 de ABDEMLTR-I Synthesizer",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdjunio601",
+      "appName": "ABDJUNiO601",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "juno601_synth",
+      "contractId": "roland_juno106",
+      "category": "ANALOG",
+      "categoryEs": "ANALOG",
+      "tagline": "Authentic 80017A VCF/VCA Emulation",
+      "taglineEs": "Emulación Auténtica de VCF/VCA 80017A",
+      "description": "The definitive restoration of the 1984 legend. Meticulously modeled circuit-by-circuit, featuring the unique 4-step HPF logic and dual-mode BBD chorus with authentic background hiss.",
+      "descriptionEs": "La restauración definitiva de la leyenda de 1984. Modelado meticulosamente circuito por circuito, con la lógica única de HPF de 4 pasos y chorus BBD de modo dual con siseo auténtico.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdjunio601_512.png",
+      "image": "icons/abdjunio601_512.png",
+      "accentColor": "#00c3ff",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDJUNiO601 — Emulación Auténtica de VCF/VCA 80017A",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdmcs48se",
+      "appName": "ABDMCS48SE",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "mcs48_synth",
+      "contractId": "abd_mcs48",
+      "category": "ANALOG",
+      "categoryEs": "ANALOG",
+      "tagline": "ABD MCS-48 Micro-Synth (Intel 8048/8049) Emulation",
+      "taglineEs": "Emulación C++20 de ABD MCS-48 Micro-Synth (Intel 8048/8049)",
+      "description": "ABDMCS48SE (ABD MCS-48 Micro-Synth (Intel 8048/8049)) built on ABDShared C++20 Zero-JUCE architecture with 12 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDMCS48SE (ABD MCS-48 Micro-Synth (Intel 8048/8049)) construido sobre arquitectura C++20 Zero-JUCE with 12 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "",
+      "image": "",
+      "accentColor": "#00c3ff",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDMCS48SE — Emulación C++20 de ABD MCS-48 Micro-Synth (Intel 8048/8049)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdmikrovius",
+      "appName": "ABDMikroVius",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "mikrovius_synth",
+      "contractId": "access_virus_bc",
+      "category": "ANALOG",
+      "categoryEs": "ANALOG",
+      "tagline": "Access Virus B / C / Indigo (ABDMikroVius VA) Emulation",
+      "taglineEs": "Emulación C++20 de Access Virus B / C / Indigo (ABDMikroVius VA)",
+      "description": "ABDMikroVius (Access Virus B / C / Indigo (ABDMikroVius VA)) built on ABDShared C++20 Zero-JUCE architecture with 55 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDMikroVius (Access Virus B / C / Indigo (ABDMikroVius VA)) construido sobre arquitectura C++20 Zero-JUCE with 55 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "",
+      "image": "",
+      "accentColor": "#3d444e",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDMikroVius — Emulación C++20 de Access Virus B / C / Indigo (ABDMikroVius VA)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdms2000",
+      "appName": "ABDMS2000",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "ms2000_synth",
+      "contractId": "korg_ms2000",
+      "category": "ANALOG",
+      "categoryEs": "ANALOG",
+      "tagline": "Korg MS2000 / MS2000R Emulation",
+      "taglineEs": "Emulación C++20 de Korg MS2000 / MS2000R",
+      "description": "ABDMS2000 (Korg MS2000 / MS2000R) built on ABDShared C++20 Zero-JUCE architecture with 342 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDMS2000 (Korg MS2000 / MS2000R) construido sobre arquitectura C++20 Zero-JUCE with 342 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "",
+      "image": "",
+      "accentColor": "#00c3ff",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDMS2000 — Emulación C++20 de Korg MS2000 / MS2000R",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdneural",
+      "appName": "ABDNeural",
+      "archetype": "dedicated_synth",
+      "engineTypeId": null,
+      "contractId": "neuronik",
+      "category": "NEURAL",
+      "categoryEs": "NEURAL",
+      "tagline": "64-Partial Additive Hybrid Engine",
+      "taglineEs": "Motor Híbrido Aditivo de 64 Parciales",
+      "description": "Sculpt sonic matter through neural-inspired synthesis. NEURONiK uses a 64-partial additive resonator to blend harmonic models and shape timbre in real time.",
+      "descriptionEs": "Escultura de materia sónica mediante síntesis de inspiración neural. NEURONiK utiliza un resonador aditivo de 64 parciales para mezclar modelos armónicos y manipular el timbre.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdneural_512.png",
+      "image": "icons/abdneural_512.png",
+      "accentColor": "#00c3ff",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDNeural — Motor Híbrido Aditivo de 64 Parciales",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdpro008",
+      "appName": "ABDPro008",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "pro800_synth",
+      "contractId": "behringer_pro800",
+      "category": "ANALOG",
+      "categoryEs": "ANALOG",
+      "tagline": "Behringer Pro-800 Emulation",
+      "taglineEs": "Emulación C++20 de Behringer Pro-800",
+      "description": "ABDPro008 (Behringer Pro-800) built on ABDShared C++20 Zero-JUCE architecture with 59 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDPro008 (Behringer Pro-800) construido sobre arquitectura C++20 Zero-JUCE with 59 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdpro008_512.png",
+      "image": "icons/abdpro008_512.png",
+      "accentColor": "#e59a38",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDPro008 — Emulación C++20 de Behringer Pro-800",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdrd110",
+      "appName": "ABDRD110",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "d110_synth",
+      "contractId": "roland_d110",
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "Roland D-110 / D-10 / D-20 Multi-Timbral LA Module Emulation",
+      "taglineEs": "Emulación C++20 de Roland D-110 / D-10 / D-20 Multi-Timbral LA Module",
+      "description": "ABDRD110 (Roland D-110 / D-10 / D-20 Multi-Timbral LA Module) built on ABDShared C++20 Zero-JUCE architecture with 180 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDRD110 (Roland D-110 / D-10 / D-20 Multi-Timbral LA Module) construido sobre arquitectura C++20 Zero-JUCE with 180 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdrd110_512.png",
+      "image": "icons/abdrd110_512.png",
+      "accentColor": "#22b0b8",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDRD110 — Emulación C++20 de Roland D-110 / D-10 / D-20 Multi-Timbral LA Module",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdrd50",
+      "appName": "ABDRD50",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "la50_synth",
+      "contractId": "roland_d50",
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "ROLAND D-50 LINEAR ARITHMETIC Emulation",
+      "taglineEs": "Emulación C++20 de ROLAND D-50 LINEAR ARITHMETIC",
+      "description": "ABDRD50 (ROLAND D-50 LINEAR ARITHMETIC) built on ABDShared C++20 Zero-JUCE architecture with 343 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDRD50 (ROLAND D-50 LINEAR ARITHMETIC) construido sobre arquitectura C++20 Zero-JUCE with 343 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdrd50_512.png",
+      "image": "icons/abdrd50_512.png",
+      "accentColor": "#5c8ab5",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDRD50 — Emulación C++20 de ROLAND D-50 LINEAR ARITHMETIC",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdrd70",
+      "appName": "ABDRD70",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "d70_synth",
+      "contractId": "roland_d70",
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "Roland D-70 Super LA Synthesizer Emulation",
+      "taglineEs": "Emulación C++20 de Roland D-70 Super LA Synthesizer",
+      "description": "ABDRD70 (Roland D-70 Super LA Synthesizer) built on ABDShared C++20 Zero-JUCE architecture with 28 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDRD70 (Roland D-70 Super LA Synthesizer) construido sobre arquitectura C++20 Zero-JUCE with 28 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdrd70_512.png",
+      "image": "icons/abdrd70_512.png",
+      "accentColor": "#e86a33",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDRD70 — Emulación C++20 de Roland D-70 Super LA Synthesizer",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdrjv880",
+      "appName": "ABDRJV880",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "jv880_synth",
+      "contractId": "roland_jv880",
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "ROLAND JV-880 / SR-JV80 Emulation",
+      "taglineEs": "Emulación C++20 de ROLAND JV-880 / SR-JV80",
+      "description": "ABDRJV880 (ROLAND JV-880 / SR-JV80) built on ABDShared C++20 Zero-JUCE architecture with 25 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDRJV880 (ROLAND JV-880 / SR-JV80) construido sobre arquitectura C++20 Zero-JUCE with 25 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdrjv880_512.png",
+      "image": "icons/abdrjv880_512.png",
+      "accentColor": "#e87a30",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDRJV880 — Emulación C++20 de ROLAND JV-880 / SR-JV80",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdrmc303",
+      "appName": "ABDRMC303",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "mc303_synth",
+      "contractId": "roland_mc303",
+      "category": "ANALOG",
+      "categoryEs": "ANALOG",
+      "tagline": "Roland MC-303 Groovebox Emulation",
+      "taglineEs": "Emulación C++20 de Roland MC-303 Groovebox",
+      "description": "ABDRMC303 (Roland MC-303 Groovebox) built on ABDShared C++20 Zero-JUCE architecture with 86 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDRMC303 (Roland MC-303 Groovebox) construido sobre arquitectura C++20 Zero-JUCE with 86 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdrmc303_512.png",
+      "image": "icons/abdrmc303_512.png",
+      "accentColor": "#9aa4b4",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDRMC303 — Emulación C++20 de Roland MC-303 Groovebox",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdrmt32",
+      "appName": "ABDRMT32",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "cm32_synth",
+      "contractId": "roland_mt32",
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "Roland MT-32 / CM-32L / D-110 LA Module Emulation",
+      "taglineEs": "Emulación C++20 de Roland MT-32 / CM-32L / D-110 LA Module",
+      "description": "ABDRMT32 (Roland MT-32 / CM-32L / D-110 LA Module) built on ABDShared C++20 Zero-JUCE architecture with 180 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDRMT32 (Roland MT-32 / CM-32L / D-110 LA Module) construido sobre arquitectura C++20 Zero-JUCE with 180 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdrmt32_512.png",
+      "image": "icons/abdrmt32_512.png",
+      "accentColor": "#d96b27",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDRMT32 — Emulación C++20 de Roland MT-32 / CM-32L / D-110 LA Module",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdrs760",
+      "appName": "ABDRS760",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "roland_s7xx_synth",
+      "contractId": "roland_s760",
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "Roland S-760 / S-7xx Digital Sampler Emulation",
+      "taglineEs": "Emulación C++20 de Roland S-760 / S-7xx Digital Sampler",
+      "description": "ABDRS760 (Roland S-760 / S-7xx Digital Sampler) built on ABDShared C++20 Zero-JUCE architecture with 24 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDRS760 (Roland S-760 / S-7xx Digital Sampler) construido sobre arquitectura C++20 Zero-JUCE with 24 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdrs760_512.png",
+      "image": "icons/abdrs760_512.png",
+      "accentColor": "#00c3ff",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDRS760 — Emulación C++20 de Roland S-760 / S-7xx Digital Sampler",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdru220",
+      "appName": "ABDRU220",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "u220_synth",
+      "contractId": "roland_u220",
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "Roland U-220 / U-110 / CM-32P RS-PCM Sound Module Emulation",
+      "taglineEs": "Emulación C++20 de Roland U-220 / U-110 / CM-32P RS-PCM Sound Module",
+      "description": "ABDRU220 (Roland U-220 / U-110 / CM-32P RS-PCM Sound Module) built on ABDShared C++20 Zero-JUCE architecture with 25 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDRU220 (Roland U-220 / U-110 / CM-32P RS-PCM Sound Module) construido sobre arquitectura C++20 Zero-JUCE with 25 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdru220_512.png",
+      "image": "icons/abdru220_512.png",
+      "accentColor": "#daa53a",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDRU220 — Emulación C++20 de Roland U-220 / U-110 / CM-32P RS-PCM Sound Module",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdmcx0x",
+      "appName": "ABDMCX0X",
+      "archetype": "workstation_host",
+      "engineTypeId": null,
+      "contractId": "abd_mcx0x",
+      "category": "MODULAR",
+      "categoryEs": "MODULAR",
+      "tagline": "64-Part Multi-Engine Groovebox & Studio Host",
+      "taglineEs": "Groovebox & Host Multitimbral de 64 Partes",
+      "description": "Flagship 64-part multi-engine workstation hosting dedicated VA, LA, PCM, Drum and Sampler engines with integrated sequencer, chord engine and 8-slot FX rack.",
+      "descriptionEs": "Workstation insignia de 64 partes que aloja motores VA, LA, PCM, Drum y Sampler con secuenciador integrado, motor de acordes y rack de efectos de 8 ranuras.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "",
+      "image": "",
+      "accentColor": "#00c3ff",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDMCX0X — Groovebox & Host Multitimbral de 64 Partes",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdmodular",
+      "appName": "ABDAXModular",
+      "archetype": "modular_lab",
+      "engineTypeId": null,
+      "contractId": "abd_modular",
+      "category": "MODULAR",
+      "categoryEs": "MODULAR",
+      "tagline": "Virtual Eurorack Modular Workstation",
+      "taglineEs": "Estación Modular Eurorack Virtual",
+      "description": "Patchable Eurorack modular DSP workstation with standalone app, VST3 and CLAP native builds, hardware converters and polymorphic FX rack.",
+      "descriptionEs": "Estación modular Eurorack parcheable con motor DSP nativo C++20 sin JUCE en formatos Standalone, VST3 y CLAP, conversores y rack FX polimórfico.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "",
+      "image": "",
+      "accentColor": "#00c3ff",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-09T14:12:28Z",
+      "releaseNotes": "ABDAXModular v0.1.0 (Windows x64 sin JUCE: Standalone .exe, VST3 .vst3 y CLAP .clap).",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmodular-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmodular-v0.1.0/ABDAXModular-0.1.0-win64.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "c7f06d786c34adcf743d620d60e1594a68635572595acf8f8e7bbca42eac63ed"
+      }
+    },
+    {
+      "product": "abdaudiolab",
+      "appName": "ABDAudioLab",
+      "archetype": "suite_tool",
+      "engineTypeId": null,
+      "contractId": null,
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "Metrology, Hardware Calibration & DSP Profiler",
+      "taglineEs": "Metrología, Calibración Hardware y Perfilado DSP",
+      "description": "Precision acoustic metrology laboratory for hardware/VST3 stimulus sweeps, deconvolved IRs, greybox law fitting and contract calibration.",
+      "descriptionEs": "Laboratorio de metrología acústica para barridos sobre hardware y VST3, deconvolución de impulsos, ajuste de leyes DSP y calibración contractual.",
+      "formats": [
+        "Standalone",
+        "WebUI"
+      ],
+      "icon": "icons/abdaudiolab_512.png",
+      "image": "icons/abdaudiolab_512.png",
+      "accentColor": "#5c8ab5",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDAudioLab — Metrología, Calibración Hardware y Perfilado DSP",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdbankmanager",
+      "appName": "ABDBankManager",
+      "archetype": "suite_tool",
+      "engineTypeId": null,
+      "contractId": null,
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "Universal Patch, SysEx & .abdbank Librarian",
+      "taglineEs": "Gestor Universal de Bancos, SysEx y .abdbank",
+      "description": "Unified cross-synth bank librarian supporting 32 hardware models, bidirectional MIDI SysEx dumps and WORKING FOLDER curation.",
+      "descriptionEs": "Gestor universal de bancos compatible con 32 modelos hardware, volcados MIDI SysEx bidireccionales y curación en WORKING FOLDER.",
+      "formats": [
+        "Standalone",
+        "WebUI"
+      ],
+      "icon": "",
+      "image": "",
+      "accentColor": "#5c8ab5",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDBankManager — Gestor Universal de Bancos, SysEx y .abdbank",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
+      "product": "abdneumodmakr",
+      "appName": "ABDNeuModMakr",
+      "archetype": "suite_tool",
+      "engineTypeId": null,
+      "contractId": null,
+      "category": "NEURAL",
+      "categoryEs": "NEURAL",
+      "tagline": "Resynator, Sampler & Neural Model Maker",
+      "taglineEs": "Resintetizador, Sampler y Creador de Modelos Neurales",
+      "description": "Spectral resynthesis, vintage sampler disk importer (Akai/E-mu/Roland/SF2/SFZ) and neural timbre model builder.",
+      "descriptionEs": "Resíntesis espectral, importador de discos de samplers clásicos y constructor de modelos tímbricos neurales.",
+      "formats": [
+        "Standalone",
+        "WebUI"
+      ],
+      "icon": "icons/abdneumodmakr_512.png",
+      "image": "icons/abdneumodmakr_512.png",
+      "accentColor": "#5c8ab5",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDNeuModMakr — Resintetizador, Sampler y Creador de Modelos Neurales",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    }
+  ]
+}

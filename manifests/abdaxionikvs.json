@@ -1,0 +1,32 @@
+{
+  "product": "abdaxionikvs",
+  "appName": "ABDAxionikVS",
+  "archetype": "dedicated_synth",
+  "engineTypeId": null,
+  "contractId": "hartmann_neuron",
+  "category": "NEURAL",
+  "categoryEs": "NEURAL",
+  "tagline": "Hartmann Neuron / NeuronVS Emulation",
+  "taglineEs": "Emulación C++20 de Hartmann Neuron / NeuronVS",
+  "description": "ABDAxionikVS (Hartmann Neuron / NeuronVS) built on ABDShared C++20 Zero-JUCE architecture with 445 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDAxionikVS (Hartmann Neuron / NeuronVS) construido sobre arquitectura C++20 Zero-JUCE with 445 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "",
+  "image": "",
+  "accentColor": "#00c3ff",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "releaseNotes": "ABDAxionikVS — Emulación C++20 de Hartmann Neuron / NeuronVS",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  }
+}

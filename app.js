@@ -5,6 +5,8 @@ import {
 
 let locale = getSavedLocale();
 let catalogItems = [];
+let activeChannel = 'all';
+let activeType = 'all';
 
 function setBanner(text) {
   const banner = document.getElementById('status-banner');
@@ -18,14 +20,36 @@ function localizedField(manifest, key) {
   return manifest[key] || manifest[`${key}Es`] || '';
 }
 
-function renderCard(manifest) {
+function resolveChannelView(manifest) {
+  const chs = manifest.channels && typeof manifest.channels === 'object' ? manifest.channels : {};
+  if (activeChannel !== 'all' && chs[activeChannel]) {
+    return { ...manifest, ...chs[activeChannel], channel: activeChannel };
+  }
+  return manifest;
+}
+
+function matchesFilters(manifest) {
+  if (activeType === 'dedicated_synth' && manifest.archetype !== 'dedicated_synth') return false;
+  if (activeType === 'host' && manifest.archetype !== 'workstation_host' && manifest.archetype !== 'modular_lab') return false;
+  if (activeType === 'suite_tool' && manifest.archetype !== 'suite_tool') return false;
+  if (activeChannel !== 'all') {
+    const chs = manifest.channels || {};
+    const hasCh = Boolean(chs[activeChannel]?.version);
+    const rootCh = manifest.channel || (manifest.prerelease ? 'beta' : 'prod');
+    return hasCh || (rootCh === activeChannel && Boolean(manifest.assets?.windows || manifest.assets?.macos || manifest.assets?.linux));
+  }
+  return true;
+}
+
+function renderCard(rawManifest) {
+  const manifest = resolveChannelView(rawManifest);
   const t = COPY[locale];
   const card = el('article', 'glass-panel product-card');
   const layout = el('div', 'card-layout');
 
   const artLink = el('a');
   artLink.href = `./${manifest.product}/`;
-  artLink.appendChild(createArtworkNode(manifest));
+  artLink.appendChild(createArtworkNode(manifest, './'));
   layout.appendChild(artLink);
 
   const body = el('div', 'card-body');
@@ -41,7 +65,8 @@ function renderCard(manifest) {
   if (desc) body.appendChild(el('p', 'card-desc', desc));
 
   const pills = el('div', 'meta-pills');
-  const verLabel = manifest.prerelease ? `v${manifest.version} · ${t.prerelease}` : `BUILD: v${manifest.version}`;
+  const chBadge = String(manifest.channel || (manifest.prerelease ? 'beta' : 'prod')).toUpperCase();
+  const verLabel = `v${manifest.version} · ${chBadge}`;
   pills.appendChild(el('span', `pill ${manifest.prerelease ? 'prerelease' : 'stable'}`, verLabel));
   for (const fmt of manifest.formats || []) {
     pills.appendChild(el('span', 'pill', fmt));
@@ -95,15 +120,32 @@ function updateHeaderCopy() {
 function renderCatalog() {
   const grid = document.getElementById('products-grid');
   grid.replaceChildren();
-  if (!catalogItems.length) {
+  const filtered = catalogItems.filter(matchesFilters);
+  if (!filtered.length) {
     setBanner(COPY[locale].empty);
     return;
   }
   setBanner('');
-  for (const manifest of catalogItems) {
+  for (const manifest of filtered) {
     grid.appendChild(renderCard(manifest));
   }
 }
+
+function bindFilterGroup(id, onPick) {
+  const wrap = document.getElementById(id);
+  if (!wrap) return;
+  wrap.addEventListener('click', (e) => {
+    const btn = e.target.closest('button[data-channel], button[data-type]');
+    if (!btn) return;
+    wrap.querySelectorAll('.filter-btn').forEach((b) => b.classList.remove('is-active'));
+    btn.classList.add('is-active');
+    onPick(btn);
+    renderCatalog();
+  });
+}
+
+bindFilterGroup('channel-filters', (btn) => { activeChannel = btn.dataset.channel || 'all'; });
+bindFilterGroup('type-filters', (btn) => { activeType = btn.dataset.type || 'all'; });
 
 async function loadCatalog() {
   setBanner(COPY[locale].loading);

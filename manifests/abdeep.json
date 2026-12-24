@@ -1,0 +1,32 @@
+{
+  "product": "abdeep",
+  "appName": "ABDEep",
+  "archetype": "dedicated_synth",
+  "engineTypeId": "abyssmind_synth",
+  "contractId": "behringer_deepmind12",
+  "category": "ANALOG",
+  "categoryEs": "ANALOG",
+  "tagline": "Behringer DeepMind 12 / 12D Emulation",
+  "taglineEs": "Emulación C++20 de Behringer DeepMind 12 / 12D",
+  "description": "ABDEep (Behringer DeepMind 12 / 12D) built on ABDShared C++20 Zero-JUCE architecture with 232 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDEep (Behringer DeepMind 12 / 12D) construido sobre arquitectura C++20 Zero-JUCE with 232 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "icons/abdeep_512.png",
+  "image": "icons/abdeep_512.png",
+  "accentColor": "#ff9500",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "releaseNotes": "ABDEep — Emulación C++20 de Behringer DeepMind 12 / 12D",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  }
+}

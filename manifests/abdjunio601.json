@@ -1,0 +1,32 @@
+{
+  "product": "abdjunio601",
+  "appName": "ABDJUNiO601",
+  "archetype": "dedicated_synth",
+  "engineTypeId": "juno601_synth",
+  "contractId": "roland_juno106",
+  "category": "ANALOG",
+  "categoryEs": "ANALOG",
+  "tagline": "Authentic 80017A VCF/VCA Emulation",
+  "taglineEs": "Emulación Auténtica de VCF/VCA 80017A",
+  "description": "The definitive restoration of the 1984 legend. Meticulously modeled circuit-by-circuit, featuring the unique 4-step HPF logic and dual-mode BBD chorus with authentic background hiss.",
+  "descriptionEs": "La restauración definitiva de la leyenda de 1984. Modelado meticulosamente circuito por circuito, con la lógica única de HPF de 4 pasos y chorus BBD de modo dual con siseo auténtico.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "icons/abdjunio601_512.png",
+  "image": "icons/abdjunio601_512.png",
+  "accentColor": "#00c3ff",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "releaseNotes": "ABDJUNiO601 — Emulación Auténtica de VCF/VCA 80017A",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  }
+}

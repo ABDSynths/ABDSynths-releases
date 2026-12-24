@@ -1,0 +1,32 @@
+{
+  "product": "abdms2000",
+  "appName": "ABDMS2000",
+  "archetype": "dedicated_synth",
+  "engineTypeId": "ms2000_synth",
+  "contractId": "korg_ms2000",
+  "category": "ANALOG",
+  "categoryEs": "ANALOG",
+  "tagline": "Korg MS2000 / MS2000R Emulation",
+  "taglineEs": "Emulación C++20 de Korg MS2000 / MS2000R",
+  "description": "ABDMS2000 (Korg MS2000 / MS2000R) built on ABDShared C++20 Zero-JUCE architecture with 342 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDMS2000 (Korg MS2000 / MS2000R) construido sobre arquitectura C++20 Zero-JUCE with 342 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "",
+  "image": "",
+  "accentColor": "#00c3ff",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "releaseNotes": "ABDMS2000 — Emulación C++20 de Korg MS2000 / MS2000R",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  }
+}

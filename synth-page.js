@@ -65,7 +65,7 @@ function renderDetailPage() {
   }
   heroLeft.appendChild(ctaRow);
   hero.appendChild(heroLeft);
-  hero.appendChild(createArtworkNode(m));
+  hero.appendChild(createArtworkNode(m, '../'));
   root.appendChild(hero);
 
   // 2. Downloads & SHA-256 panel

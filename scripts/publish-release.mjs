@@ -36,6 +36,8 @@ function parseArgs(argv) {
     else if (arg === '--win') opts.win = next();
     else if (arg === '--mac') opts.mac = next();
     else if (arg === '--linux') opts.linux = next();
+    else if (arg === '--banks') opts.banks = next();
+    else if (arg === '--channel') opts.channel = next().trim().toLowerCase();
     else if (arg === '--max-history') opts.maxHistory = Math.max(0, Number.parseInt(next(), 10) || 0);
     else if (arg === '--prerelease') opts.prerelease = true;
     else if (arg === '--no-push') opts.push = false;
@@ -59,6 +61,8 @@ Opciones:
   --win <archivo>     Binario/instalador Windows para subir a la release
   --mac <archivo>     Binario/instalador macOS para subir a la release
   --linux <archivo>   Binario/instalador Linux para subir a la release
+  --banks <archivo>   Paquete ZIP opcional de bancos Factory
+  --channel <canal>   Canal explícito: prod | beta | alpha (por defecto inferido de SemVer)
   --max-history <N>   Versiones anteriores a conservar en manifest.history (defecto: 10, 0 = ninguna)
   --category <texto>  Etiqueta de categoría para la web
   --tagline <texto>   Subtítulo corto para la web
@@ -91,6 +95,11 @@ function main() {
   }
 
   const appName = opts.appName || opts.product;
+  const inferredChannel = /-alpha/i.test(opts.version)
+    ? 'alpha'
+    : ((/-beta|-rc/i.test(opts.version) || opts.prerelease) ? 'beta' : 'prod');
+  const channel = ['prod', 'beta', 'alpha'].includes(opts.channel) ? opts.channel : inferredChannel;
+  const isPrerelease = opts.prerelease || channel !== 'prod';
   const tag = `${opts.product}-v${opts.version}`;
   const notes = opts.notesFile ? fs.readFileSync(path.resolve(opts.notesFile), 'utf8').trim() : opts.notes;
   const publishedAt = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
@@ -100,6 +109,8 @@ function main() {
   const uploadFiles = [];
   const checksumLines = [];
   const sha256Map = {};
+  let banksAsset = '';
+  let banksSha256 = '';
 
   for (const [osKey, rawPath] of Object.entries(platformFiles)) {
     if (!rawPath) { resolvedAssets[osKey] = ''; continue; }
@@ -116,6 +127,15 @@ function main() {
       sha256Map[osKey] = '<sha256-on-publish>';
     }
   }
+  if (opts.banks) {
+    const absBanks = path.resolve(opts.banks);
+    if (!fs.existsSync(absBanks)) throw new Error(`Asset de bancos no encontrado: ${absBanks}`);
+    const baseBanks = path.basename(absBanks);
+    banksAsset = `https://github.com/${REPO_SLUG}/releases/download/${tag}/${encodeURIComponent(baseBanks)}`;
+    uploadFiles.push(absBanks);
+    banksSha256 = opts.dryRun ? '<sha256-on-publish>' : sha256File(absBanks);
+    if (!opts.dryRun) checksumLines.push(`${banksSha256}  ${baseBanks}`);
+  }
 
   const manifestPath = path.join(ROOT_DIR, 'manifests', `${opts.product}.json`);
   let prevManifest = null;
@@ -124,16 +144,46 @@ function main() {
   }
 
   const releaseUrl = `https://github.com/${REPO_SLUG}/releases/tag/${tag}`;
-  const manifest = {
-    product: opts.product,
-    appName,
+  const channelEntry = {
     version: opts.version,
-    prerelease: opts.prerelease,
+    channel,
+    prerelease: isPrerelease,
     publishedAt,
     releaseNotes: notes || `${appName} v${opts.version}`,
     releaseUrl,
     assets: resolvedAssets,
     ...(Object.keys(sha256Map).length > 0 ? { sha256: sha256Map } : {}),
+    ...(banksAsset ? { banksAsset, banksSha256 } : {}),
+  };
+  const prevChannels = (prevManifest?.channels && typeof prevManifest.channels === 'object') ? { ...prevManifest.channels } : {};
+  if (!Object.keys(prevChannels).length && prevManifest?.version) {
+    const prevCh = prevManifest.channel || (prevManifest.prerelease ? 'beta' : 'prod');
+    prevChannels[prevCh] = {
+      version: prevManifest.version,
+      channel: prevCh,
+      prerelease: prevManifest.prerelease === true,
+      publishedAt: prevManifest.publishedAt || '',
+      releaseNotes: prevManifest.releaseNotes || '',
+      releaseUrl: prevManifest.releaseUrl || '',
+      assets: prevManifest.assets || { windows: '', macos: '', linux: '' },
+      ...(prevManifest.sha256 ? { sha256: prevManifest.sha256 } : {}),
+    };
+  }
+  prevChannels[channel] = channelEntry;
+  const rootEntry = (channel === 'prod' || !prevChannels.prod) ? channelEntry : prevChannels.prod;
+
+  const manifest = {
+    product: opts.product,
+    appName,
+    version: rootEntry.version,
+    channel: rootEntry.channel || (rootEntry.prerelease ? 'beta' : 'prod'),
+    prerelease: rootEntry.prerelease === true,
+    publishedAt: rootEntry.publishedAt,
+    releaseNotes: rootEntry.releaseNotes,
+    releaseUrl: rootEntry.releaseUrl,
+    assets: rootEntry.assets,
+    ...(rootEntry.sha256 ? { sha256: rootEntry.sha256 } : {}),
+    channels: prevChannels,
   };
 
   for (const key of DISPLAY_KEYS) {
@@ -178,7 +228,7 @@ function main() {
         '--title', `${appName} v${opts.version}`,
         '--notes', manifest.releaseNotes,
       ];
-      if (opts.prerelease) createArgs.push('--prerelease');
+      if (isPrerelease) createArgs.push('--prerelease');
       run('gh', createArgs);
     }
   } finally {
@@ -217,14 +267,21 @@ function main() {
   const catalog = fs.existsSync(catalogPath)
     ? JSON.parse(fs.readFileSync(catalogPath, 'utf8'))
     : { repository: REPO_SLUG, manifestBaseUrl: `https://raw.githubusercontent.com/${REPO_SLUG}/main/manifests`, products: {} };
-  catalog.products = catalog.products || {};
-  catalog.products[opts.product] = {
+  const catEntry = {
     appName,
     manifest: `manifests/${opts.product}.json`,
-    latestVersion: opts.version,
-    prerelease: opts.prerelease,
-    tag,
+    latestVersion: manifest.version,
+    prerelease: manifest.prerelease,
+    channel: manifest.channel,
+    channels: Object.fromEntries(Object.entries(prevChannels).map(([k, v]) => [k, v.version])),
+    tag: `${opts.product}-v${manifest.version}`,
   };
+  if (opts.product === 'abdpluginmanager') {
+    catalog.manager = catEntry;
+  } else {
+    catalog.products = catalog.products || {};
+    catalog.products[opts.product] = catEntry;
+  }
   fs.writeFileSync(catalogPath, `${JSON.stringify(catalog, null, 2)}\n`, 'utf8');
 
   const generatedPages = buildProductPages(ROOT_DIR);

@@ -104,6 +104,7 @@ export function buildProductPages(rootDir = ROOT_DIR) {
   const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
   const products = catalog.products || {};
   const generated = [];
+  const fullProducts = [];
 
   for (const [productId, entry] of Object.entries(products)) {
     if (!/^[a-z0-9][a-z0-9-]*$/.test(productId)) continue;
@@ -111,12 +112,38 @@ export function buildProductPages(rootDir = ROOT_DIR) {
     const manifestPath = path.join(rootDir, relManifest);
     if (!fs.existsSync(manifestPath)) continue;
     const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    fullProducts.push(manifest);
     const outDir = path.join(rootDir, productId);
     fs.mkdirSync(outDir, { recursive: true });
     const outFile = path.join(outDir, 'index.html');
     fs.writeFileSync(outFile, renderProductHtml(productId, manifest), 'utf8');
     generated.push(`${productId}/index.html`);
   }
+
+  const mgrPath = path.join(rootDir, 'manifests', 'abdpluginmanager.json');
+  const manager = fs.existsSync(mgrPath)
+    ? JSON.parse(fs.readFileSync(mgrPath, 'utf8'))
+    : {
+        product: 'abdpluginmanager',
+        appName: 'ABDPluginManager',
+        version: '1.0.0',
+        channel: 'prod',
+        assets: { windows: '', macos: '', linux: '' },
+      };
+
+  const fullCatalog = {
+    schemaVersion: '1.0.0',
+    repository: catalog.repository || 'ajabadia/ABDSynths-releases',
+    siteUrl: 'https://ajabadia.es',
+    releaseBaseUrl: SITE_BASE_URL,
+    rawBaseUrl: 'https://raw.githubusercontent.com/ajabadia/ABDSynths-releases/main',
+    manager,
+    products: fullProducts,
+  };
+  const fullCatalogPath = path.join(rootDir, 'manifests', 'catalog_full.json');
+  fs.writeFileSync(fullCatalogPath, `${JSON.stringify(fullCatalog, null, 2)}\n`, 'utf8');
+  generated.push('manifests/catalog_full.json');
+
   return generated;
 }
 

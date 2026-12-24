@@ -1,0 +1,32 @@
+{
+  "product": "abdrd50",
+  "appName": "ABDRD50",
+  "archetype": "dedicated_synth",
+  "engineTypeId": "la50_synth",
+  "contractId": "roland_d50",
+  "category": "DIGITAL",
+  "categoryEs": "DIGITAL",
+  "tagline": "ROLAND D-50 LINEAR ARITHMETIC Emulation",
+  "taglineEs": "Emulación C++20 de ROLAND D-50 LINEAR ARITHMETIC",
+  "description": "ABDRD50 (ROLAND D-50 LINEAR ARITHMETIC) built on ABDShared C++20 Zero-JUCE architecture with 343 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDRD50 (ROLAND D-50 LINEAR ARITHMETIC) construido sobre arquitectura C++20 Zero-JUCE with 343 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "icons/abdrd50_512.png",
+  "image": "icons/abdrd50_512.png",
+  "accentColor": "#5c8ab5",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "releaseNotes": "ABDRD50 — Emulación C++20 de ROLAND D-50 LINEAR ARITHMETIC",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  }
+}

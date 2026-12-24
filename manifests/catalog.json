@@ -2,12 +2,212 @@
   "repository": "ajabadia/ABDSynths-releases",
   "manifestBaseUrl": "https://raw.githubusercontent.com/ajabadia/ABDSynths-releases/main/manifests",
   "products": {
+    "abdaxionikvs": {
+      "appName": "ABDAxionikVS",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdaxionikvs.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdaxionikvs-v0.1.0"
+    },
+    "abdcz101": {
+      "appName": "ABDCZ101",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdcz101.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdcz101-v0.1.0"
+    },
+    "abdeep": {
+      "appName": "ABDEep",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdeep.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdeep-v0.1.0"
+    },
+    "abdemltri": {
+      "appName": "ABDEMLTR-I",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdemltri.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdemltri-v0.1.0"
+    },
+    "abdjunio601": {
+      "appName": "ABDJUNiO601",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdjunio601.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdjunio601-v0.1.0"
+    },
+    "abdmcs48se": {
+      "appName": "ABDMCS48SE",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdmcs48se.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdmcs48se-v0.1.0"
+    },
+    "abdmikrovius": {
+      "appName": "ABDMikroVius",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdmikrovius.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdmikrovius-v0.1.0"
+    },
+    "abdms2000": {
+      "appName": "ABDMS2000",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdms2000.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdms2000-v0.1.0"
+    },
+    "abdneural": {
+      "appName": "ABDNeural",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdneural.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdneural-v0.1.0"
+    },
+    "abdpro008": {
+      "appName": "ABDPro008",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdpro008.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdpro008-v0.1.0"
+    },
+    "abdrd110": {
+      "appName": "ABDRD110",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdrd110.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdrd110-v0.1.0"
+    },
+    "abdrd50": {
+      "appName": "ABDRD50",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdrd50.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdrd50-v0.1.0"
+    },
+    "abdrd70": {
+      "appName": "ABDRD70",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdrd70.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdrd70-v0.1.0"
+    },
+    "abdrjv880": {
+      "appName": "ABDRJV880",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdrjv880.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdrjv880-v0.1.0"
+    },
+    "abdrmc303": {
+      "appName": "ABDRMC303",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdrmc303.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdrmc303-v0.1.0"
+    },
+    "abdrmt32": {
+      "appName": "ABDRMT32",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdrmt32.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdrmt32-v0.1.0"
+    },
+    "abdrs760": {
+      "appName": "ABDRS760",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdrs760.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdrs760-v0.1.0"
+    },
+    "abdru220": {
+      "appName": "ABDRU220",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdru220.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdru220-v0.1.0"
+    },
+    "abdmcx0x": {
+      "appName": "ABDMCX0X",
+      "archetype": "workstation_host",
+      "manifest": "manifests/abdmcx0x.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdmcx0x-v0.1.0"
+    },
     "abdmodular": {
       "appName": "ABDAXModular",
+      "archetype": "modular_lab",
       "manifest": "manifests/abdmodular.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
+      "channel": "prod",
       "tag": "abdmodular-v0.1.0"
+    },
+    "abdaudiolab": {
+      "appName": "ABDAudioLab",
+      "archetype": "suite_tool",
+      "manifest": "manifests/abdaudiolab.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdaudiolab-v0.1.0"
+    },
+    "abdbankmanager": {
+      "appName": "ABDBankManager",
+      "archetype": "suite_tool",
+      "manifest": "manifests/abdbankmanager.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdbankmanager-v0.1.0"
+    },
+    "abdneumodmakr": {
+      "appName": "ABDNeuModMakr",
+      "archetype": "suite_tool",
+      "manifest": "manifests/abdneumodmakr.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdneumodmakr-v0.1.0"
     }
   }
 }

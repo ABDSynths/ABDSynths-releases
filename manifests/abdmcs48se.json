@@ -1,0 +1,32 @@
+{
+  "product": "abdmcs48se",
+  "appName": "ABDMCS48SE",
+  "archetype": "dedicated_synth",
+  "engineTypeId": "mcs48_synth",
+  "contractId": "abd_mcs48",
+  "category": "ANALOG",
+  "categoryEs": "ANALOG",
+  "tagline": "ABD MCS-48 Micro-Synth (Intel 8048/8049) Emulation",
+  "taglineEs": "Emulación C++20 de ABD MCS-48 Micro-Synth (Intel 8048/8049)",
+  "description": "ABDMCS48SE (ABD MCS-48 Micro-Synth (Intel 8048/8049)) built on ABDShared C++20 Zero-JUCE architecture with 12 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDMCS48SE (ABD MCS-48 Micro-Synth (Intel 8048/8049)) construido sobre arquitectura C++20 Zero-JUCE with 12 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "",
+  "image": "",
+  "accentColor": "#00c3ff",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "releaseNotes": "ABDMCS48SE — Emulación C++20 de ABD MCS-48 Micro-Synth (Intel 8048/8049)",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  }
+}

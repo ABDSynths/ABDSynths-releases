@@ -40,6 +40,20 @@
       <p id="page-subtitle" class="hero-subtitle"></p>
     </header>
 
+    <section id="filters-bar" class="filters-bar" aria-label="Filters">
+      <div class="filter-group" id="channel-filters">
+        <button type="button" class="pill filter-btn is-active" data-channel="all">ALL</button>
+        <button type="button" class="pill filter-btn" data-channel="prod">PROD</button>
+        <button type="button" class="pill filter-btn" data-channel="beta">BETA</button>
+        <button type="button" class="pill filter-btn" data-channel="alpha">ALPHA</button>
+      </div>
+      <div class="filter-group" id="type-filters">
+        <button type="button" class="pill filter-btn is-active" data-type="all">ALL (23)</button>
+        <button type="button" class="pill filter-btn" data-type="dedicated_synth">SYNTHS</button>
+        <button type="button" class="pill filter-btn" data-type="host">HOSTS</button>
+        <button type="button" class="pill filter-btn" data-type="suite_tool">TOOLS</button>
+      </div>
+    </section>
     <section id="status-banner" class="glass-panel status-banner" aria-live="polite" hidden></section>
     <section id="products-grid" class="products-grid" aria-label="Instruments Catalog"></section>
   </main>

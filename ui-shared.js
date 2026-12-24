@@ -95,11 +95,12 @@ export function el(tag, className, text) {
   return node;
 }
 
-export function createArtworkNode(manifest) {
+export function createArtworkNode(manifest, assetPrefix = './') {
   const wrap = el('div', 'artwork-frame');
-  if (manifest.image) {
+  const rawImg = manifest.icon || manifest.image || '';
+  if (rawImg) {
     const img = el('img');
-    img.src = manifest.image;
+    img.src = /^https?:\/\//i.test(rawImg) ? rawImg : `${assetPrefix}${rawImg.replace(/^\.\//, '')}`;
     img.alt = manifest.appName || manifest.product || '';
     img.loading = 'lazy';
     wrap.appendChild(img);

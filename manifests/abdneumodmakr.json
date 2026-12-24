@@ -1,0 +1,31 @@
+{
+  "product": "abdneumodmakr",
+  "appName": "ABDNeuModMakr",
+  "archetype": "suite_tool",
+  "engineTypeId": null,
+  "contractId": null,
+  "category": "NEURAL",
+  "categoryEs": "NEURAL",
+  "tagline": "Resynator, Sampler & Neural Model Maker",
+  "taglineEs": "Resintetizador, Sampler y Creador de Modelos Neurales",
+  "description": "Spectral resynthesis, vintage sampler disk importer (Akai/E-mu/Roland/SF2/SFZ) and neural timbre model builder.",
+  "descriptionEs": "Resíntesis espectral, importador de discos de samplers clásicos y constructor de modelos tímbricos neurales.",
+  "formats": [
+    "Standalone",
+    "WebUI"
+  ],
+  "icon": "icons/abdneumodmakr_512.png",
+  "image": "icons/abdneumodmakr_512.png",
+  "accentColor": "#5c8ab5",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "releaseNotes": "ABDNeuModMakr — Resintetizador, Sampler y Creador de Modelos Neurales",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  }
+}

@@ -9,55 +9,29 @@
       "type": "string",
       "pattern": "^[a-z0-9][a-z0-9-]*$"
     },
-    "appName": {
-      "type": "string"
-    },
-    "category": {
-      "type": "string"
-    },
-    "categoryEs": {
-      "type": "string"
-    },
-    "tagline": {
-      "type": "string"
-    },
-    "taglineEs": {
-      "type": "string"
-    },
-    "description": {
-      "type": "string"
-    },
-    "descriptionEs": {
-      "type": "string"
-    },
-    "image": {
-      "type": "string"
-    },
-    "accentColor": {
-      "type": "string"
-    },
-    "formats": {
-      "type": "array",
-      "items": { "type": "string" }
-    },
+    "appName": { "type": "string" },
+    "archetype": { "type": "string" },
+    "engineTypeId": { "type": ["string", "null"] },
+    "contractId": { "type": ["string", "null"] },
+    "channel": { "type": "string", "enum": ["prod", "beta", "alpha"] },
+    "category": { "type": "string" },
+    "categoryEs": { "type": "string" },
+    "tagline": { "type": "string" },
+    "taglineEs": { "type": "string" },
+    "description": { "type": "string" },
+    "descriptionEs": { "type": "string" },
+    "icon": { "type": "string" },
+    "image": { "type": "string" },
+    "accentColor": { "type": "string" },
+    "formats": { "type": "array", "items": { "type": "string" } },
     "version": {
       "type": "string",
       "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.-]+)?$"
     },
-    "prerelease": {
-      "type": "boolean"
-    },
-    "publishedAt": {
-      "type": "string",
-      "format": "date-time"
-    },
-    "releaseNotes": {
-      "type": "string"
-    },
-    "releaseUrl": {
-      "type": "string",
-      "format": "uri"
-    },
+    "prerelease": { "type": "boolean" },
+    "publishedAt": { "type": "string", "format": "date-time" },
+    "releaseNotes": { "type": "string" },
+    "releaseUrl": { "type": "string", "format": "uri" },
     "assets": {
       "type": "object",
       "required": ["windows", "macos", "linux"],
@@ -74,6 +48,15 @@
         "windows": { "type": "string" },
         "macos": { "type": "string" },
         "linux": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "channels": {
+      "type": "object",
+      "properties": {
+        "prod": { "type": "object" },
+        "beta": { "type": "object" },
+        "alpha": { "type": "object" }
       },
       "additionalProperties": false
     },
