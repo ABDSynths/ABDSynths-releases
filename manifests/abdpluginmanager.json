@@ -1,7 +1,38 @@
 {
   "product": "abdpluginmanager",
   "appName": "ABDPluginManager",
-  "archetype": "plugin_manager",
+  "version": "1.0.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T23:10:24Z",
+  "releaseNotes": "Primera version oficial de ABDSynths Plugin Manager (Windows x64, C++20 + CHOC WebView2).",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdpluginmanager-v1.0.0",
+  "assets": {
+    "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdpluginmanager-v1.0.0/abdpluginmanager-1.0.0-windows.zip",
+    "macos": "",
+    "linux": ""
+  },
+  "sha256": {
+    "windows": "71d3512ffed61021f9afd5e73a785559bca6aa76e4777216b9defa66065c804d"
+  },
+  "channels": {
+    "prod": {
+      "version": "1.0.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T23:10:24Z",
+      "releaseNotes": "Primera version oficial de ABDSynths Plugin Manager (Windows x64, C++20 + CHOC WebView2).",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdpluginmanager-v1.0.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdpluginmanager-v1.0.0/abdpluginmanager-1.0.0-windows.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "71d3512ffed61021f9afd5e73a785559bca6aa76e4777216b9defa66065c804d"
+      }
+    }
+  },
   "category": "UTILITY",
   "categoryEs": "UTILIDAD",
   "tagline": "Install, update and manage all ABDSynths plugins and Factory Banks",
@@ -11,33 +42,6 @@
   "formats": [
     "Standalone"
   ],
-  "icon": "",
   "image": "",
-  "accentColor": "#00c3ff",
-  "version": "1.0.0",
-  "channel": "prod",
-  "prerelease": false,
-  "publishedAt": "2026-12-24T00:00:00Z",
-  "releaseNotes": "Initial release of ABDSynths Plugin Manager.",
-  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-  "assets": {
-    "windows": "",
-    "macos": "",
-    "linux": ""
-  },
-  "channels": {
-    "prod": {
-      "version": "1.0.0",
-      "channel": "prod",
-      "prerelease": false,
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "releaseNotes": "Initial release of ABDSynths Plugin Manager.",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-      "assets": {
-        "windows": "",
-        "macos": "",
-        "linux": ""
-      }
-    }
-  }
+  "accentColor": "#00c3ff"
 }
