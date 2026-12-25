@@ -112,11 +112,13 @@
     },
     "abdrd110": {
       "appName": "ABDRD110",
-      "archetype": "dedicated_synth",
       "manifest": "manifests/abdrd110.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
       "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
       "tag": "abdrd110-v0.1.0"
     },
     "abdrd50": {
