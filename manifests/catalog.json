@@ -167,11 +167,13 @@
     },
     "abdrmt32": {
       "appName": "ABDRMT32",
-      "archetype": "dedicated_synth",
       "manifest": "manifests/abdrmt32.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
       "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
       "tag": "abdrmt32-v0.1.0"
     },
     "abdrs760": {

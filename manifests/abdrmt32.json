@@ -1,9 +1,38 @@
 {
   "product": "abdrmt32",
   "appName": "ABDRMT32",
-  "archetype": "dedicated_synth",
-  "engineTypeId": "cm32_synth",
-  "contractId": "roland_mt32",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-25T02:20:47Z",
+  "releaseNotes": "ABDRMT32 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrmt32-v0.1.0",
+  "assets": {
+    "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrmt32-v0.1.0/abdrmt32-0.1.0-windows.zip",
+    "macos": "",
+    "linux": ""
+  },
+  "sha256": {
+    "windows": "49449df2a7dc7d6dc670017b30fbd5cf931eb6043602c93a3315713a9c9768f4"
+  },
+  "channels": {
+    "prod": {
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T02:20:47Z",
+      "releaseNotes": "ABDRMT32 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrmt32-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrmt32-v0.1.0/abdrmt32-0.1.0-windows.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "49449df2a7dc7d6dc670017b30fbd5cf931eb6043602c93a3315713a9c9768f4"
+      }
+    }
+  },
   "category": "DIGITAL",
   "categoryEs": "DIGITAL",
   "tagline": "Roland MT-32 / CM-32L / D-110 LA Module Emulation",
@@ -15,18 +44,6 @@
     "VST3",
     "CLAP"
   ],
-  "icon": "icons/abdrmt32_512.png",
   "image": "icons/abdrmt32_512.png",
-  "accentColor": "#d96b27",
-  "version": "0.1.0",
-  "channel": "prod",
-  "prerelease": false,
-  "publishedAt": "2026-12-24T00:00:00Z",
-  "releaseNotes": "ABDRMT32 — Emulación C++20 de Roland MT-32 / CM-32L / D-110 LA Module",
-  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-  "assets": {
-    "windows": "",
-    "macos": "",
-    "linux": ""
-  }
+  "accentColor": "#d96b27"
 }
