@@ -57,11 +57,13 @@
     },
     "abdmcs48se": {
       "appName": "ABDMCS48SE",
-      "archetype": "dedicated_synth",
       "manifest": "manifests/abdmcs48se.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
       "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
       "tag": "abdmcs48se-v0.1.0"
     },
     "abdmikrovius": {

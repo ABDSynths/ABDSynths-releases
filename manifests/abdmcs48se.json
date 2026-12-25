@@ -1,9 +1,38 @@
 {
   "product": "abdmcs48se",
   "appName": "ABDMCS48SE",
-  "archetype": "dedicated_synth",
-  "engineTypeId": "mcs48_synth",
-  "contractId": "abd_mcs48",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-25T02:14:36Z",
+  "releaseNotes": "ABDMCS48SE v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmcs48se-v0.1.0",
+  "assets": {
+    "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmcs48se-v0.1.0/abdmcs48se-0.1.0-windows.zip",
+    "macos": "",
+    "linux": ""
+  },
+  "sha256": {
+    "windows": "4853c3e55aa316925106867cf1213c40b23ce97250a224e6cbdfb4cd4658a05d"
+  },
+  "channels": {
+    "prod": {
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T02:14:36Z",
+      "releaseNotes": "ABDMCS48SE v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmcs48se-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmcs48se-v0.1.0/abdmcs48se-0.1.0-windows.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "4853c3e55aa316925106867cf1213c40b23ce97250a224e6cbdfb4cd4658a05d"
+      }
+    }
+  },
   "category": "ANALOG",
   "categoryEs": "ANALOG",
   "tagline": "ABD MCS-48 Micro-Synth (Intel 8048/8049) Emulation",
@@ -15,18 +44,6 @@
     "VST3",
     "CLAP"
   ],
-  "icon": "icons/abdmcs48se_512.png",
   "image": "icons/abdmcs48se_512.png",
-  "accentColor": "#00c3ff",
-  "version": "0.1.0",
-  "channel": "prod",
-  "prerelease": false,
-  "publishedAt": "2026-12-24T00:00:00Z",
-  "releaseNotes": "ABDMCS48SE — Emulación C++20 de ABD MCS-48 Micro-Synth (Intel 8048/8049)",
-  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-  "assets": {
-    "windows": "",
-    "macos": "",
-    "linux": ""
-  }
+  "accentColor": "#00c3ff"
 }
