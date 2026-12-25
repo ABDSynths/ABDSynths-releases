@@ -822,9 +822,38 @@
     {
       "product": "abdrs760",
       "appName": "ABDRS760",
-      "archetype": "dedicated_synth",
-      "engineTypeId": "roland_s7xx_synth",
-      "contractId": "roland_s760",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T02:21:06Z",
+      "releaseNotes": "ABDRS760 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrs760-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrs760-v0.1.0/abdrs760-0.1.0-windows.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "3ee3e60f8bc8313e8d2cf1b6b37a7924c1b7e9d46f26c51bdf91feb2700d259e"
+      },
+      "channels": {
+        "prod": {
+          "version": "0.1.0",
+          "channel": "prod",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T02:21:06Z",
+          "releaseNotes": "ABDRS760 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrs760-v0.1.0",
+          "assets": {
+            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrs760-v0.1.0/abdrs760-0.1.0-windows.zip",
+            "macos": "",
+            "linux": ""
+          },
+          "sha256": {
+            "windows": "3ee3e60f8bc8313e8d2cf1b6b37a7924c1b7e9d46f26c51bdf91feb2700d259e"
+          }
+        }
+      },
       "category": "DIGITAL",
       "categoryEs": "DIGITAL",
       "tagline": "Roland S-760 / S-7xx Digital Sampler Emulation",
@@ -836,20 +865,8 @@
         "VST3",
         "CLAP"
       ],
-      "icon": "icons/abdrs760_512.png",
       "image": "icons/abdrs760_512.png",
-      "accentColor": "#00c3ff",
-      "version": "0.1.0",
-      "channel": "prod",
-      "prerelease": false,
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "releaseNotes": "ABDRS760 — Emulación C++20 de Roland S-760 / S-7xx Digital Sampler",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-      "assets": {
-        "windows": "",
-        "macos": "",
-        "linux": ""
-      }
+      "accentColor": "#00c3ff"
     },
     {
       "product": "abdru220",
