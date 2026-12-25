@@ -184,11 +184,13 @@
     },
     "abdaudiolab": {
       "appName": "ABDAudioLab",
-      "archetype": "suite_tool",
       "manifest": "manifests/abdaudiolab.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
       "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
       "tag": "abdaudiolab-v0.1.0"
     },
     "abdbankmanager": {

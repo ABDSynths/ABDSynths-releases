@@ -698,9 +698,38 @@
     {
       "product": "abdaudiolab",
       "appName": "ABDAudioLab",
-      "archetype": "suite_tool",
-      "engineTypeId": null,
-      "contractId": null,
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T02:12:21Z",
+      "releaseNotes": "ABDAudioLab v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdaudiolab-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdaudiolab-v0.1.0/abdaudiolab-0.1.0-windows.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "7abbeba8d3414b1b39eff316e0a65364d345487ac4d47eaf718ae8392460d5ca"
+      },
+      "channels": {
+        "prod": {
+          "version": "0.1.0",
+          "channel": "prod",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T02:12:21Z",
+          "releaseNotes": "ABDAudioLab v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdaudiolab-v0.1.0",
+          "assets": {
+            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdaudiolab-v0.1.0/abdaudiolab-0.1.0-windows.zip",
+            "macos": "",
+            "linux": ""
+          },
+          "sha256": {
+            "windows": "7abbeba8d3414b1b39eff316e0a65364d345487ac4d47eaf718ae8392460d5ca"
+          }
+        }
+      },
       "category": "DIGITAL",
       "categoryEs": "DIGITAL",
       "tagline": "Metrology, Hardware Calibration & DSP Profiler",
@@ -711,20 +740,8 @@
         "Standalone",
         "WebUI"
       ],
-      "icon": "icons/abdaudiolab_512.png",
       "image": "icons/abdaudiolab_512.png",
-      "accentColor": "#5c8ab5",
-      "version": "0.1.0",
-      "channel": "prod",
-      "prerelease": false,
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "releaseNotes": "ABDAudioLab — Metrología, Calibración Hardware y Perfilado DSP",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-      "assets": {
-        "windows": "",
-        "macos": "",
-        "linux": ""
-      }
+      "accentColor": "#5c8ab5"
     },
     {
       "product": "abdbankmanager",
