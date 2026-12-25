@@ -9,7 +9,7 @@
   "tagline": "Casio CZ-101 (Phase Distortion) Emulation",
   "taglineEs": "Emulación C++20 de Casio CZ-101 (Phase Distortion)",
   "description": "ABDCZ101 (Casio CZ-101 (Phase Distortion)) built on ABDShared C++20 Zero-JUCE architecture with 116 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-  "descriptionEs": "ABDCZ101 (Casio CZ-101 (Phase Distortion)) construido sobre arquitectura C++20 Zero-JUCE with 116 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "descriptionEs": "ABDCZ101 (Casio CZ-101 (Phase Distortion)) construido sobre arquitectura C++20 Zero-JUCE con 116 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
   "formats": [
     "Standalone",
     "VST3",

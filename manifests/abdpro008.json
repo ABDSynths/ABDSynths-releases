@@ -9,7 +9,7 @@
   "tagline": "Behringer Pro-800 Emulation",
   "taglineEs": "Emulación C++20 de Behringer Pro-800",
   "description": "ABDPro008 (Behringer Pro-800) built on ABDShared C++20 Zero-JUCE architecture with 59 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-  "descriptionEs": "ABDPro008 (Behringer Pro-800) construido sobre arquitectura C++20 Zero-JUCE with 59 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "descriptionEs": "ABDPro008 (Behringer Pro-800) construido sobre arquitectura C++20 Zero-JUCE con 59 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
   "formats": [
     "Standalone",
     "VST3",

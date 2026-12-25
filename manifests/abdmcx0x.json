@@ -15,8 +15,8 @@
     "VST3",
     "CLAP"
   ],
-  "icon": "",
-  "image": "",
+  "icon": "icons/abdmcx0x_512.png",
+  "image": "icons/abdmcx0x_512.png",
   "accentColor": "#00c3ff",
   "version": "0.1.0",
   "channel": "prod",

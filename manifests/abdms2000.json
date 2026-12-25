@@ -9,14 +9,14 @@
   "tagline": "Korg MS2000 / MS2000R Emulation",
   "taglineEs": "Emulación C++20 de Korg MS2000 / MS2000R",
   "description": "ABDMS2000 (Korg MS2000 / MS2000R) built on ABDShared C++20 Zero-JUCE architecture with 342 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-  "descriptionEs": "ABDMS2000 (Korg MS2000 / MS2000R) construido sobre arquitectura C++20 Zero-JUCE with 342 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "descriptionEs": "ABDMS2000 (Korg MS2000 / MS2000R) construido sobre arquitectura C++20 Zero-JUCE con 342 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
   "formats": [
     "Standalone",
     "VST3",
     "CLAP"
   ],
-  "icon": "",
-  "image": "",
+  "icon": "icons/abdms2000_512.png",
+  "image": "icons/abdms2000_512.png",
   "accentColor": "#00c3ff",
   "version": "0.1.0",
   "channel": "prod",

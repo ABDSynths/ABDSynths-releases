@@ -1,6 +1,7 @@
 {
   "product": "abdpluginmanager",
   "appName": "ABDPluginManager",
+  "icon": "icons/abdpluginmanager_512.png",
   "version": "1.0.0",
   "channel": "prod",
   "prerelease": false,
@@ -42,6 +43,6 @@
   "formats": [
     "Standalone"
   ],
-  "image": "",
+  "image": "icons/abdpluginmanager_512.png",
   "accentColor": "#00c3ff"
 }

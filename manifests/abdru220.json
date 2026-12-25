@@ -9,7 +9,7 @@
   "tagline": "Roland U-220 / U-110 / CM-32P RS-PCM Sound Module Emulation",
   "taglineEs": "Emulación C++20 de Roland U-220 / U-110 / CM-32P RS-PCM Sound Module",
   "description": "ABDRU220 (Roland U-220 / U-110 / CM-32P RS-PCM Sound Module) built on ABDShared C++20 Zero-JUCE architecture with 25 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-  "descriptionEs": "ABDRU220 (Roland U-220 / U-110 / CM-32P RS-PCM Sound Module) construido sobre arquitectura C++20 Zero-JUCE with 25 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "descriptionEs": "ABDRU220 (Roland U-220 / U-110 / CM-32P RS-PCM Sound Module) construido sobre arquitectura C++20 Zero-JUCE con 25 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
   "formats": [
     "Standalone",
     "VST3",

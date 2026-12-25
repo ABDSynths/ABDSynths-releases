@@ -9,7 +9,7 @@
   "tagline": "Roland MT-32 / CM-32L / D-110 LA Module Emulation",
   "taglineEs": "Emulación C++20 de Roland MT-32 / CM-32L / D-110 LA Module",
   "description": "ABDRMT32 (Roland MT-32 / CM-32L / D-110 LA Module) built on ABDShared C++20 Zero-JUCE architecture with 180 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-  "descriptionEs": "ABDRMT32 (Roland MT-32 / CM-32L / D-110 LA Module) construido sobre arquitectura C++20 Zero-JUCE with 180 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "descriptionEs": "ABDRMT32 (Roland MT-32 / CM-32L / D-110 LA Module) construido sobre arquitectura C++20 Zero-JUCE con 180 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
   "formats": [
     "Standalone",
     "VST3",

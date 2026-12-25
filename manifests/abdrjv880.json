@@ -9,7 +9,7 @@
   "tagline": "ROLAND JV-880 / SR-JV80 Emulation",
   "taglineEs": "Emulación C++20 de ROLAND JV-880 / SR-JV80",
   "description": "ABDRJV880 (ROLAND JV-880 / SR-JV80) built on ABDShared C++20 Zero-JUCE architecture with 25 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-  "descriptionEs": "ABDRJV880 (ROLAND JV-880 / SR-JV80) construido sobre arquitectura C++20 Zero-JUCE with 25 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "descriptionEs": "ABDRJV880 (ROLAND JV-880 / SR-JV80) construido sobre arquitectura C++20 Zero-JUCE con 25 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
   "formats": [
     "Standalone",
     "VST3",

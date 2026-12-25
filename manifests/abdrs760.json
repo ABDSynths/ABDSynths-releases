@@ -9,7 +9,7 @@
   "tagline": "Roland S-760 / S-7xx Digital Sampler Emulation",
   "taglineEs": "Emulación C++20 de Roland S-760 / S-7xx Digital Sampler",
   "description": "ABDRS760 (Roland S-760 / S-7xx Digital Sampler) built on ABDShared C++20 Zero-JUCE architecture with 24 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-  "descriptionEs": "ABDRS760 (Roland S-760 / S-7xx Digital Sampler) construido sobre arquitectura C++20 Zero-JUCE with 24 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "descriptionEs": "ABDRS760 (Roland S-760 / S-7xx Digital Sampler) construido sobre arquitectura C++20 Zero-JUCE con 24 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
   "formats": [
     "Standalone",
     "VST3",

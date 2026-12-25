@@ -7,6 +7,7 @@
   "manager": {
     "product": "abdpluginmanager",
     "appName": "ABDPluginManager",
+    "icon": "icons/abdpluginmanager_512.png",
     "version": "1.0.0",
     "channel": "prod",
     "prerelease": false,
@@ -48,7 +49,7 @@
     "formats": [
       "Standalone"
     ],
-    "image": "",
+    "image": "icons/abdpluginmanager_512.png",
     "accentColor": "#00c3ff"
   },
   "products": [
@@ -63,14 +64,14 @@
       "tagline": "Hartmann Neuron / NeuronVS Emulation",
       "taglineEs": "Emulación C++20 de Hartmann Neuron / NeuronVS",
       "description": "ABDAxionikVS (Hartmann Neuron / NeuronVS) built on ABDShared C++20 Zero-JUCE architecture with 445 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDAxionikVS (Hartmann Neuron / NeuronVS) construido sobre arquitectura C++20 Zero-JUCE with 445 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDAxionikVS (Hartmann Neuron / NeuronVS) construido sobre arquitectura C++20 Zero-JUCE con 445 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
         "CLAP"
       ],
-      "icon": "",
-      "image": "",
+      "icon": "icons/abdaxionikvs_512.png",
+      "image": "icons/abdaxionikvs_512.png",
       "accentColor": "#00c3ff",
       "version": "0.1.0",
       "channel": "prod",
@@ -95,7 +96,7 @@
       "tagline": "Casio CZ-101 (Phase Distortion) Emulation",
       "taglineEs": "Emulación C++20 de Casio CZ-101 (Phase Distortion)",
       "description": "ABDCZ101 (Casio CZ-101 (Phase Distortion)) built on ABDShared C++20 Zero-JUCE architecture with 116 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDCZ101 (Casio CZ-101 (Phase Distortion)) construido sobre arquitectura C++20 Zero-JUCE with 116 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDCZ101 (Casio CZ-101 (Phase Distortion)) construido sobre arquitectura C++20 Zero-JUCE con 116 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
@@ -127,7 +128,7 @@
       "tagline": "Behringer DeepMind 12 / 12D Emulation",
       "taglineEs": "Emulación C++20 de Behringer DeepMind 12 / 12D",
       "description": "ABDEep (Behringer DeepMind 12 / 12D) built on ABDShared C++20 Zero-JUCE architecture with 232 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDEep (Behringer DeepMind 12 / 12D) construido sobre arquitectura C++20 Zero-JUCE with 232 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDEep (Behringer DeepMind 12 / 12D) construido sobre arquitectura C++20 Zero-JUCE con 232 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
@@ -159,7 +160,7 @@
       "tagline": "ABDEMLTR-I Synthesizer Emulation",
       "taglineEs": "Emulación C++20 de ABDEMLTR-I Synthesizer",
       "description": "ABDEMLTR-I (ABDEMLTR-I Synthesizer) built on ABDShared C++20 Zero-JUCE architecture with 29 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDEMLTR-I (ABDEMLTR-I Synthesizer) construido sobre arquitectura C++20 Zero-JUCE with 29 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDEMLTR-I (ABDEMLTR-I Synthesizer) construido sobre arquitectura C++20 Zero-JUCE con 29 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
@@ -223,14 +224,14 @@
       "tagline": "ABD MCS-48 Micro-Synth (Intel 8048/8049) Emulation",
       "taglineEs": "Emulación C++20 de ABD MCS-48 Micro-Synth (Intel 8048/8049)",
       "description": "ABDMCS48SE (ABD MCS-48 Micro-Synth (Intel 8048/8049)) built on ABDShared C++20 Zero-JUCE architecture with 12 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDMCS48SE (ABD MCS-48 Micro-Synth (Intel 8048/8049)) construido sobre arquitectura C++20 Zero-JUCE with 12 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDMCS48SE (ABD MCS-48 Micro-Synth (Intel 8048/8049)) construido sobre arquitectura C++20 Zero-JUCE con 12 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
         "CLAP"
       ],
-      "icon": "",
-      "image": "",
+      "icon": "icons/abdmcs48se_512.png",
+      "image": "icons/abdmcs48se_512.png",
       "accentColor": "#00c3ff",
       "version": "0.1.0",
       "channel": "prod",
@@ -255,14 +256,14 @@
       "tagline": "Access Virus B / C / Indigo (ABDMikroVius VA) Emulation",
       "taglineEs": "Emulación C++20 de Access Virus B / C / Indigo (ABDMikroVius VA)",
       "description": "ABDMikroVius (Access Virus B / C / Indigo (ABDMikroVius VA)) built on ABDShared C++20 Zero-JUCE architecture with 55 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDMikroVius (Access Virus B / C / Indigo (ABDMikroVius VA)) construido sobre arquitectura C++20 Zero-JUCE with 55 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDMikroVius (Access Virus B / C / Indigo (ABDMikroVius VA)) construido sobre arquitectura C++20 Zero-JUCE con 55 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
         "CLAP"
       ],
-      "icon": "",
-      "image": "",
+      "icon": "icons/abdmikrovius_512.png",
+      "image": "icons/abdmikrovius_512.png",
       "accentColor": "#3d444e",
       "version": "0.1.0",
       "channel": "prod",
@@ -287,14 +288,14 @@
       "tagline": "Korg MS2000 / MS2000R Emulation",
       "taglineEs": "Emulación C++20 de Korg MS2000 / MS2000R",
       "description": "ABDMS2000 (Korg MS2000 / MS2000R) built on ABDShared C++20 Zero-JUCE architecture with 342 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDMS2000 (Korg MS2000 / MS2000R) construido sobre arquitectura C++20 Zero-JUCE with 342 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDMS2000 (Korg MS2000 / MS2000R) construido sobre arquitectura C++20 Zero-JUCE con 342 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
         "CLAP"
       ],
-      "icon": "",
-      "image": "",
+      "icon": "icons/abdms2000_512.png",
+      "image": "icons/abdms2000_512.png",
       "accentColor": "#00c3ff",
       "version": "0.1.0",
       "channel": "prod",
@@ -351,7 +352,7 @@
       "tagline": "Behringer Pro-800 Emulation",
       "taglineEs": "Emulación C++20 de Behringer Pro-800",
       "description": "ABDPro008 (Behringer Pro-800) built on ABDShared C++20 Zero-JUCE architecture with 59 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDPro008 (Behringer Pro-800) construido sobre arquitectura C++20 Zero-JUCE with 59 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDPro008 (Behringer Pro-800) construido sobre arquitectura C++20 Zero-JUCE con 59 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
@@ -383,7 +384,7 @@
       "tagline": "Roland D-110 / D-10 / D-20 Multi-Timbral LA Module Emulation",
       "taglineEs": "Emulación C++20 de Roland D-110 / D-10 / D-20 Multi-Timbral LA Module",
       "description": "ABDRD110 (Roland D-110 / D-10 / D-20 Multi-Timbral LA Module) built on ABDShared C++20 Zero-JUCE architecture with 180 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDRD110 (Roland D-110 / D-10 / D-20 Multi-Timbral LA Module) construido sobre arquitectura C++20 Zero-JUCE with 180 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDRD110 (Roland D-110 / D-10 / D-20 Multi-Timbral LA Module) construido sobre arquitectura C++20 Zero-JUCE con 180 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
@@ -415,7 +416,7 @@
       "tagline": "ROLAND D-50 LINEAR ARITHMETIC Emulation",
       "taglineEs": "Emulación C++20 de ROLAND D-50 LINEAR ARITHMETIC",
       "description": "ABDRD50 (ROLAND D-50 LINEAR ARITHMETIC) built on ABDShared C++20 Zero-JUCE architecture with 343 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDRD50 (ROLAND D-50 LINEAR ARITHMETIC) construido sobre arquitectura C++20 Zero-JUCE with 343 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDRD50 (ROLAND D-50 LINEAR ARITHMETIC) construido sobre arquitectura C++20 Zero-JUCE con 343 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
@@ -447,7 +448,7 @@
       "tagline": "Roland D-70 Super LA Synthesizer Emulation",
       "taglineEs": "Emulación C++20 de Roland D-70 Super LA Synthesizer",
       "description": "ABDRD70 (Roland D-70 Super LA Synthesizer) built on ABDShared C++20 Zero-JUCE architecture with 28 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDRD70 (Roland D-70 Super LA Synthesizer) construido sobre arquitectura C++20 Zero-JUCE with 28 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDRD70 (Roland D-70 Super LA Synthesizer) construido sobre arquitectura C++20 Zero-JUCE con 28 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
@@ -479,7 +480,7 @@
       "tagline": "ROLAND JV-880 / SR-JV80 Emulation",
       "taglineEs": "Emulación C++20 de ROLAND JV-880 / SR-JV80",
       "description": "ABDRJV880 (ROLAND JV-880 / SR-JV80) built on ABDShared C++20 Zero-JUCE architecture with 25 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDRJV880 (ROLAND JV-880 / SR-JV80) construido sobre arquitectura C++20 Zero-JUCE with 25 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDRJV880 (ROLAND JV-880 / SR-JV80) construido sobre arquitectura C++20 Zero-JUCE con 25 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
@@ -511,7 +512,7 @@
       "tagline": "Roland MC-303 Groovebox Emulation",
       "taglineEs": "Emulación C++20 de Roland MC-303 Groovebox",
       "description": "ABDRMC303 (Roland MC-303 Groovebox) built on ABDShared C++20 Zero-JUCE architecture with 86 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDRMC303 (Roland MC-303 Groovebox) construido sobre arquitectura C++20 Zero-JUCE with 86 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDRMC303 (Roland MC-303 Groovebox) construido sobre arquitectura C++20 Zero-JUCE con 86 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
@@ -543,7 +544,7 @@
       "tagline": "Roland MT-32 / CM-32L / D-110 LA Module Emulation",
       "taglineEs": "Emulación C++20 de Roland MT-32 / CM-32L / D-110 LA Module",
       "description": "ABDRMT32 (Roland MT-32 / CM-32L / D-110 LA Module) built on ABDShared C++20 Zero-JUCE architecture with 180 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDRMT32 (Roland MT-32 / CM-32L / D-110 LA Module) construido sobre arquitectura C++20 Zero-JUCE with 180 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDRMT32 (Roland MT-32 / CM-32L / D-110 LA Module) construido sobre arquitectura C++20 Zero-JUCE con 180 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
@@ -575,7 +576,7 @@
       "tagline": "Roland S-760 / S-7xx Digital Sampler Emulation",
       "taglineEs": "Emulación C++20 de Roland S-760 / S-7xx Digital Sampler",
       "description": "ABDRS760 (Roland S-760 / S-7xx Digital Sampler) built on ABDShared C++20 Zero-JUCE architecture with 24 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDRS760 (Roland S-760 / S-7xx Digital Sampler) construido sobre arquitectura C++20 Zero-JUCE with 24 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDRS760 (Roland S-760 / S-7xx Digital Sampler) construido sobre arquitectura C++20 Zero-JUCE con 24 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
@@ -607,7 +608,7 @@
       "tagline": "Roland U-220 / U-110 / CM-32P RS-PCM Sound Module Emulation",
       "taglineEs": "Emulación C++20 de Roland U-220 / U-110 / CM-32P RS-PCM Sound Module",
       "description": "ABDRU220 (Roland U-220 / U-110 / CM-32P RS-PCM Sound Module) built on ABDShared C++20 Zero-JUCE architecture with 25 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDRU220 (Roland U-220 / U-110 / CM-32P RS-PCM Sound Module) construido sobre arquitectura C++20 Zero-JUCE with 25 contractual parameters, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "descriptionEs": "ABDRU220 (Roland U-220 / U-110 / CM-32P RS-PCM Sound Module) construido sobre arquitectura C++20 Zero-JUCE con 25 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
       "formats": [
         "Standalone",
         "VST3",
@@ -645,8 +646,8 @@
         "VST3",
         "CLAP"
       ],
-      "icon": "",
-      "image": "",
+      "icon": "icons/abdmcx0x_512.png",
+      "image": "icons/abdmcx0x_512.png",
       "accentColor": "#00c3ff",
       "version": "0.1.0",
       "channel": "prod",
@@ -677,8 +678,8 @@
         "VST3",
         "CLAP"
       ],
-      "icon": "",
-      "image": "",
+      "icon": "icons/abdmodular_512.png",
+      "image": "icons/abdmodular_512.png",
       "accentColor": "#00c3ff",
       "version": "0.1.0",
       "channel": "prod",
@@ -742,8 +743,8 @@
         "Standalone",
         "WebUI"
       ],
-      "icon": "",
-      "image": "",
+      "icon": "icons/abdbankmanager_512.png",
+      "image": "icons/abdbankmanager_512.png",
       "accentColor": "#5c8ab5",
       "version": "0.1.0",
       "channel": "prod",
