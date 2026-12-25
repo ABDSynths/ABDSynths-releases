@@ -15,11 +15,13 @@
     },
     "abdcz101": {
       "appName": "ABDCZ101",
-      "archetype": "dedicated_synth",
       "manifest": "manifests/abdcz101.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
       "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
       "tag": "abdcz101-v0.1.0"
     },
     "abdeep": {

@@ -104,9 +104,38 @@
     {
       "product": "abdcz101",
       "appName": "ABDCZ101",
-      "archetype": "dedicated_synth",
-      "engineTypeId": null,
-      "contractId": "casio_cz101",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T02:13:04Z",
+      "releaseNotes": "ABDCZ101 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdcz101-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdcz101-v0.1.0/abdcz101-0.1.0-windows.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "41c5c21a8c3c5b8190fbea79d461507e1809830cd17d6493c8c48735a3a91d2a"
+      },
+      "channels": {
+        "prod": {
+          "version": "0.1.0",
+          "channel": "prod",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T02:13:04Z",
+          "releaseNotes": "ABDCZ101 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdcz101-v0.1.0",
+          "assets": {
+            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdcz101-v0.1.0/abdcz101-0.1.0-windows.zip",
+            "macos": "",
+            "linux": ""
+          },
+          "sha256": {
+            "windows": "41c5c21a8c3c5b8190fbea79d461507e1809830cd17d6493c8c48735a3a91d2a"
+          }
+        }
+      },
       "category": "DIGITAL",
       "categoryEs": "DIGITAL",
       "tagline": "Casio CZ-101 (Phase Distortion) Emulation",
@@ -118,20 +147,8 @@
         "VST3",
         "CLAP"
       ],
-      "icon": "icons/abdcz101_512.png",
       "image": "icons/abdcz101_512.png",
-      "accentColor": "#ff3b30",
-      "version": "0.1.0",
-      "channel": "prod",
-      "prerelease": false,
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "releaseNotes": "ABDCZ101 — Emulación C++20 de Casio CZ-101 (Phase Distortion)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-      "assets": {
-        "windows": "",
-        "macos": "",
-        "linux": ""
-      }
+      "accentColor": "#ff3b30"
     },
     {
       "product": "abdeep",
