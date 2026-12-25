@@ -332,9 +332,38 @@
     {
       "product": "abdmikrovius",
       "appName": "ABDMikroVius",
-      "archetype": "dedicated_synth",
-      "engineTypeId": "mikrovius_synth",
-      "contractId": "access_virus_bc",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T02:16:27Z",
+      "releaseNotes": "ABDMikroVius v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmikrovius-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmikrovius-v0.1.0/abdmikrovius-0.1.0-windows.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "84a6c438798cdfd25d34282b962a9e240ec4c927b8053abe43bad7d0aa406c24"
+      },
+      "channels": {
+        "prod": {
+          "version": "0.1.0",
+          "channel": "prod",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T02:16:27Z",
+          "releaseNotes": "ABDMikroVius v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmikrovius-v0.1.0",
+          "assets": {
+            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmikrovius-v0.1.0/abdmikrovius-0.1.0-windows.zip",
+            "macos": "",
+            "linux": ""
+          },
+          "sha256": {
+            "windows": "84a6c438798cdfd25d34282b962a9e240ec4c927b8053abe43bad7d0aa406c24"
+          }
+        }
+      },
       "category": "ANALOG",
       "categoryEs": "ANALOG",
       "tagline": "Access Virus B / C / Indigo (ABDMikroVius VA) Emulation",
@@ -346,20 +375,8 @@
         "VST3",
         "CLAP"
       ],
-      "icon": "icons/abdmikrovius_512.png",
       "image": "icons/abdmikrovius_512.png",
-      "accentColor": "#3d444e",
-      "version": "0.1.0",
-      "channel": "prod",
-      "prerelease": false,
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "releaseNotes": "ABDMikroVius — Emulación C++20 de Access Virus B / C / Indigo (ABDMikroVius VA)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-      "assets": {
-        "windows": "",
-        "macos": "",
-        "linux": ""
-      }
+      "accentColor": "#3d444e"
     },
     {
       "product": "abdms2000",
