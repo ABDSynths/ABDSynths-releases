@@ -7,12 +7,11 @@
   "manager": {
     "product": "abdpluginmanager",
     "appName": "ABDPluginManager",
-    "icon": "icons/abdpluginmanager_512.png",
     "version": "1.0.0",
     "channel": "prod",
     "prerelease": false,
-    "publishedAt": "2026-12-24T23:10:24Z",
-    "releaseNotes": "Primera version oficial de ABDSynths Plugin Manager (Windows x64, C++20 + CHOC WebView2).",
+    "publishedAt": "2026-12-25T02:12:15Z",
+    "releaseNotes": "ABDSynths Plugin Manager v1.0.0 (Windows x64, icono oficial embebido).",
     "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdpluginmanager-v1.0.0",
     "assets": {
       "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdpluginmanager-v1.0.0/abdpluginmanager-1.0.0-windows.zip",
@@ -20,15 +19,15 @@
       "linux": ""
     },
     "sha256": {
-      "windows": "71d3512ffed61021f9afd5e73a785559bca6aa76e4777216b9defa66065c804d"
+      "windows": "42c7ca45ed32ee9e87dd73bcf5c5abb9753c503eed2ea0d1088799b4391919aa"
     },
     "channels": {
       "prod": {
         "version": "1.0.0",
         "channel": "prod",
         "prerelease": false,
-        "publishedAt": "2026-12-24T23:10:24Z",
-        "releaseNotes": "Primera version oficial de ABDSynths Plugin Manager (Windows x64, C++20 + CHOC WebView2).",
+        "publishedAt": "2026-12-25T02:12:15Z",
+        "releaseNotes": "ABDSynths Plugin Manager v1.0.0 (Windows x64, icono oficial embebido).",
         "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdpluginmanager-v1.0.0",
         "assets": {
           "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdpluginmanager-v1.0.0/abdpluginmanager-1.0.0-windows.zip",
@@ -36,7 +35,7 @@
           "linux": ""
         },
         "sha256": {
-          "windows": "71d3512ffed61021f9afd5e73a785559bca6aa76e4777216b9defa66065c804d"
+          "windows": "42c7ca45ed32ee9e87dd73bcf5c5abb9753c503eed2ea0d1088799b4391919aa"
         }
       }
     },

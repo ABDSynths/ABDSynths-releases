@@ -209,5 +209,16 @@
       "channel": "prod",
       "tag": "abdneumodmakr-v0.1.0"
     }
+  },
+  "manager": {
+    "appName": "ABDPluginManager",
+    "manifest": "manifests/abdpluginmanager.json",
+    "latestVersion": "1.0.0",
+    "prerelease": false,
+    "channel": "prod",
+    "channels": {
+      "prod": "1.0.0"
+    },
+    "tag": "abdpluginmanager-v1.0.0"
   }
 }
