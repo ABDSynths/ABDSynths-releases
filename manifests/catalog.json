@@ -176,11 +176,13 @@
     },
     "abdmcx0x": {
       "appName": "ABDMCX0X",
-      "archetype": "workstation_host",
       "manifest": "manifests/abdmcx0x.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
       "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
       "tag": "abdmcx0x-v0.1.0"
     },
     "abdmodular": {
