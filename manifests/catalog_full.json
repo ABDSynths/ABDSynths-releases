@@ -185,9 +185,38 @@
     {
       "product": "abdemltri",
       "appName": "ABDEMLTR-I",
-      "archetype": "dedicated_synth",
-      "engineTypeId": "emulator1_synth",
-      "contractId": null,
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T02:14:07Z",
+      "releaseNotes": "ABDEMLTR-I v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdemltri-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdemltri-v0.1.0/abdemltri-0.1.0-windows.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "9ac729989175ba25432072d7e85ceecf346dc392110fc336fc40fa4065187e13"
+      },
+      "channels": {
+        "prod": {
+          "version": "0.1.0",
+          "channel": "prod",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T02:14:07Z",
+          "releaseNotes": "ABDEMLTR-I v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdemltri-v0.1.0",
+          "assets": {
+            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdemltri-v0.1.0/abdemltri-0.1.0-windows.zip",
+            "macos": "",
+            "linux": ""
+          },
+          "sha256": {
+            "windows": "9ac729989175ba25432072d7e85ceecf346dc392110fc336fc40fa4065187e13"
+          }
+        }
+      },
       "category": "DIGITAL",
       "categoryEs": "DIGITAL",
       "tagline": "ABDEMLTR-I Synthesizer Emulation",
@@ -199,20 +228,8 @@
         "VST3",
         "CLAP"
       ],
-      "icon": "icons/abdemltri_512.png",
       "image": "icons/abdemltri_512.png",
-      "accentColor": "#d93832",
-      "version": "0.1.0",
-      "channel": "prod",
-      "prerelease": false,
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "releaseNotes": "ABDEMLTR-I — Emulación C++20 de ABDEMLTR-I Synthesizer",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-      "assets": {
-        "windows": "",
-        "macos": "",
-        "linux": ""
-      }
+      "accentColor": "#d93832"
     },
     {
       "product": "abdjunio601",
