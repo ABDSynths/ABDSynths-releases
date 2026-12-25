@@ -79,11 +79,13 @@
     },
     "abdms2000": {
       "appName": "ABDMS2000",
-      "archetype": "dedicated_synth",
       "manifest": "manifests/abdms2000.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
       "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
       "tag": "abdms2000-v0.1.0"
     },
     "abdneural": {
