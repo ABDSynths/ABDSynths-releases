@@ -763,9 +763,38 @@
     {
       "product": "abdbankmanager",
       "appName": "ABDBankManager",
-      "archetype": "suite_tool",
-      "engineTypeId": null,
-      "contractId": null,
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T02:12:59Z",
+      "releaseNotes": "ABDBankManager v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdbankmanager-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdbankmanager-v0.1.0/abdbankmanager-0.1.0-windows.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "d275ffb50fb8793fa4a49ad42ef18c425f7cfe1ccf4e3ea1267cfe2bbcead6ed"
+      },
+      "channels": {
+        "prod": {
+          "version": "0.1.0",
+          "channel": "prod",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T02:12:59Z",
+          "releaseNotes": "ABDBankManager v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdbankmanager-v0.1.0",
+          "assets": {
+            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdbankmanager-v0.1.0/abdbankmanager-0.1.0-windows.zip",
+            "macos": "",
+            "linux": ""
+          },
+          "sha256": {
+            "windows": "d275ffb50fb8793fa4a49ad42ef18c425f7cfe1ccf4e3ea1267cfe2bbcead6ed"
+          }
+        }
+      },
       "category": "DIGITAL",
       "categoryEs": "DIGITAL",
       "tagline": "Universal Patch, SysEx & .abdbank Librarian",
@@ -776,20 +805,8 @@
         "Standalone",
         "WebUI"
       ],
-      "icon": "icons/abdbankmanager_512.png",
       "image": "icons/abdbankmanager_512.png",
-      "accentColor": "#5c8ab5",
-      "version": "0.1.0",
-      "channel": "prod",
-      "prerelease": false,
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "releaseNotes": "ABDBankManager — Gestor Universal de Bancos, SysEx y .abdbank",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-      "assets": {
-        "windows": "",
-        "macos": "",
-        "linux": ""
-      }
+      "accentColor": "#5c8ab5"
     },
     {
       "product": "abdneumodmakr",
