@@ -1,6 +1,23 @@
 {
   "product": "abdcz101",
   "appName": "ABDCZ101",
+  "archetype": "dedicated_synth",
+  "engineTypeId": null,
+  "contractId": "casio_cz101",
+  "category": "DIGITAL",
+  "categoryEs": "DIGITAL",
+  "tagline": "Casio CZ-101 (Phase Distortion) Emulation",
+  "taglineEs": "Emulación C++20 de Casio CZ-101 (Phase Distortion)",
+  "description": "ABDCZ101 (Casio CZ-101 (Phase Distortion)) built on ABDShared C++20 Zero-JUCE architecture with 116 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDCZ101 (Casio CZ-101 (Phase Distortion)) construido sobre arquitectura C++20 Zero-JUCE con 116 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "icons/abdcz101_512.png",
+  "image": "icons/abdcz101_512.png",
+  "accentColor": "#ff3b30",
   "version": "0.1.0",
   "channel": "prod",
   "prerelease": false,
@@ -32,18 +49,5 @@
         "windows": "41c5c21a8c3c5b8190fbea79d461507e1809830cd17d6493c8c48735a3a91d2a"
       }
     }
-  },
-  "category": "DIGITAL",
-  "categoryEs": "DIGITAL",
-  "tagline": "Casio CZ-101 (Phase Distortion) Emulation",
-  "taglineEs": "Emulación C++20 de Casio CZ-101 (Phase Distortion)",
-  "description": "ABDCZ101 (Casio CZ-101 (Phase Distortion)) built on ABDShared C++20 Zero-JUCE architecture with 116 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-  "descriptionEs": "ABDCZ101 (Casio CZ-101 (Phase Distortion)) construido sobre arquitectura C++20 Zero-JUCE con 116 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
-  "formats": [
-    "Standalone",
-    "VST3",
-    "CLAP"
-  ],
-  "image": "icons/abdcz101_512.png",
-  "accentColor": "#ff3b30"
+  }
 }

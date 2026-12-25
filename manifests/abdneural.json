@@ -1,6 +1,23 @@
 {
   "product": "abdneural",
   "appName": "ABDNeural",
+  "archetype": "dedicated_synth",
+  "engineTypeId": null,
+  "contractId": "neuronik",
+  "category": "NEURAL",
+  "categoryEs": "NEURAL",
+  "tagline": "64-Partial Additive Hybrid Engine",
+  "taglineEs": "Motor Híbrido Aditivo de 64 Parciales",
+  "description": "Sculpt sonic matter through neural-inspired synthesis. NEURONiK uses a 64-partial additive resonator to blend harmonic models and shape timbre in real time.",
+  "descriptionEs": "Escultura de materia sónica mediante síntesis de inspiración neural. NEURONiK utiliza un resonador aditivo de 64 parciales para mezclar modelos armónicos y manipular el timbre.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "icons/abdneural_512.png",
+  "image": "icons/abdneural_512.png",
+  "accentColor": "#00c3ff",
   "version": "0.1.0",
   "channel": "prod",
   "prerelease": false,
@@ -32,18 +49,5 @@
         "windows": "062cc8e9dbc71545e24557aa556a58bb4c968c8bab17f18463d5aad5971ea146"
       }
     }
-  },
-  "category": "NEURAL",
-  "categoryEs": "NEURAL",
-  "tagline": "64-Partial Additive Hybrid Engine",
-  "taglineEs": "Motor Híbrido Aditivo de 64 Parciales",
-  "description": "Sculpt sonic matter through neural-inspired synthesis. NEURONiK uses a 64-partial additive resonator to blend harmonic models and shape timbre in real time.",
-  "descriptionEs": "Escultura de materia sónica mediante síntesis de inspiración neural. NEURONiK utiliza un resonador aditivo de 64 parciales para mezclar modelos armónicos y manipular el timbre.",
-  "formats": [
-    "Standalone",
-    "VST3",
-    "CLAP"
-  ],
-  "image": "icons/abdneural_512.png",
-  "accentColor": "#00c3ff"
+  }
 }

@@ -1,6 +1,23 @@
 {
   "product": "abdrd50",
   "appName": "ABDRD50",
+  "archetype": "dedicated_synth",
+  "engineTypeId": "la50_synth",
+  "contractId": "roland_d50",
+  "category": "DIGITAL",
+  "categoryEs": "DIGITAL",
+  "tagline": "ROLAND D-50 LINEAR ARITHMETIC Emulation",
+  "taglineEs": "Emulación C++20 de ROLAND D-50 LINEAR ARITHMETIC",
+  "description": "ABDRD50 (ROLAND D-50 LINEAR ARITHMETIC) built on ABDShared C++20 Zero-JUCE architecture with 343 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDRD50 (ROLAND D-50 LINEAR ARITHMETIC) construido sobre arquitectura C++20 Zero-JUCE con 343 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "icons/abdrd50_512.png",
+  "image": "icons/abdrd50_512.png",
+  "accentColor": "#5c8ab5",
   "version": "0.1.0",
   "channel": "prod",
   "prerelease": false,
@@ -32,18 +49,5 @@
         "windows": "0f9106fb5aabecc51836dfe08a61a43bf38794bc9531a8fe68862bd35c7de23f"
       }
     }
-  },
-  "category": "DIGITAL",
-  "categoryEs": "DIGITAL",
-  "tagline": "ROLAND D-50 LINEAR ARITHMETIC Emulation",
-  "taglineEs": "Emulación C++20 de ROLAND D-50 LINEAR ARITHMETIC",
-  "description": "ABDRD50 (ROLAND D-50 LINEAR ARITHMETIC) built on ABDShared C++20 Zero-JUCE architecture with 343 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-  "descriptionEs": "ABDRD50 (ROLAND D-50 LINEAR ARITHMETIC) construido sobre arquitectura C++20 Zero-JUCE con 343 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
-  "formats": [
-    "Standalone",
-    "VST3",
-    "CLAP"
-  ],
-  "image": "icons/abdrd50_512.png",
-  "accentColor": "#5c8ab5"
+  }
 }

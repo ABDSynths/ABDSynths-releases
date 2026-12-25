@@ -1,6 +1,23 @@
 {
   "product": "abdmodular",
   "appName": "ABDAXModular",
+  "archetype": "modular_lab",
+  "engineTypeId": null,
+  "contractId": "abd_modular",
+  "category": "MODULAR",
+  "categoryEs": "MODULAR",
+  "tagline": "Virtual Eurorack Modular Workstation",
+  "taglineEs": "Estación Modular Eurorack Virtual",
+  "description": "Patchable Eurorack modular DSP workstation with standalone app, VST3 and CLAP native builds, hardware converters and polymorphic FX rack.",
+  "descriptionEs": "Estación modular Eurorack parcheable con motor DSP nativo C++20 sin JUCE en formatos Standalone, VST3 y CLAP, conversores y rack FX polimórfico.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "icons/abdmodular_512.png",
+  "image": "icons/abdmodular_512.png",
+  "accentColor": "#00c3ff",
   "version": "0.1.0",
   "channel": "prod",
   "prerelease": false,
@@ -32,18 +49,5 @@
         "windows": "1cbc1d2329415862f8f24f0a2913cbc9e9a0901effff708482b0a54b94706857"
       }
     }
-  },
-  "category": "MODULAR",
-  "categoryEs": "MODULAR",
-  "tagline": "Virtual Eurorack Modular Workstation",
-  "taglineEs": "Estación Modular Eurorack Virtual",
-  "description": "Patchable Eurorack modular DSP workstation with standalone app, VST3 and CLAP native builds, hardware converters and polymorphic FX rack.",
-  "descriptionEs": "Estación modular Eurorack parcheable con motor DSP nativo C++20 sin JUCE en formatos Standalone, VST3 y CLAP, conversores y rack FX polimórfico.",
-  "formats": [
-    "Standalone",
-    "VST3",
-    "CLAP"
-  ],
-  "image": "icons/abdmodular_512.png",
-  "accentColor": "#00c3ff"
+  }
 }

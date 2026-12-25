@@ -1,6 +1,23 @@
 {
   "product": "abdmikrovius",
   "appName": "ABDMikroVius",
+  "archetype": "dedicated_synth",
+  "engineTypeId": "mikrovius_synth",
+  "contractId": "access_virus_bc",
+  "category": "ANALOG",
+  "categoryEs": "ANALOG",
+  "tagline": "Access Virus B / C / Indigo (ABDMikroVius VA) Emulation",
+  "taglineEs": "Emulación C++20 de Access Virus B / C / Indigo (ABDMikroVius VA)",
+  "description": "ABDMikroVius (Access Virus B / C / Indigo (ABDMikroVius VA)) built on ABDShared C++20 Zero-JUCE architecture with 55 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDMikroVius (Access Virus B / C / Indigo (ABDMikroVius VA)) construido sobre arquitectura C++20 Zero-JUCE con 55 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "icons/abdmikrovius_512.png",
+  "image": "icons/abdmikrovius_512.png",
+  "accentColor": "#3d444e",
   "version": "0.1.0",
   "channel": "prod",
   "prerelease": false,
@@ -32,18 +49,5 @@
         "windows": "84a6c438798cdfd25d34282b962a9e240ec4c927b8053abe43bad7d0aa406c24"
       }
     }
-  },
-  "category": "ANALOG",
-  "categoryEs": "ANALOG",
-  "tagline": "Access Virus B / C / Indigo (ABDMikroVius VA) Emulation",
-  "taglineEs": "Emulación C++20 de Access Virus B / C / Indigo (ABDMikroVius VA)",
-  "description": "ABDMikroVius (Access Virus B / C / Indigo (ABDMikroVius VA)) built on ABDShared C++20 Zero-JUCE architecture with 55 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-  "descriptionEs": "ABDMikroVius (Access Virus B / C / Indigo (ABDMikroVius VA)) construido sobre arquitectura C++20 Zero-JUCE con 55 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
-  "formats": [
-    "Standalone",
-    "VST3",
-    "CLAP"
-  ],
-  "image": "icons/abdmikrovius_512.png",
-  "accentColor": "#3d444e"
+  }
 }

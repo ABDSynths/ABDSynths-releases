@@ -1,6 +1,23 @@
 {
   "product": "abdrjv880",
   "appName": "ABDRJV880",
+  "archetype": "dedicated_synth",
+  "engineTypeId": "jv880_synth",
+  "contractId": "roland_jv880",
+  "category": "DIGITAL",
+  "categoryEs": "DIGITAL",
+  "tagline": "ROLAND JV-880 / SR-JV80 Emulation",
+  "taglineEs": "Emulación C++20 de ROLAND JV-880 / SR-JV80",
+  "description": "ABDRJV880 (ROLAND JV-880 / SR-JV80) built on ABDShared C++20 Zero-JUCE architecture with 25 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDRJV880 (ROLAND JV-880 / SR-JV80) construido sobre arquitectura C++20 Zero-JUCE con 25 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "icons/abdrjv880_512.png",
+  "image": "icons/abdrjv880_512.png",
+  "accentColor": "#e87a30",
   "version": "0.1.0",
   "channel": "prod",
   "prerelease": false,
@@ -32,18 +49,5 @@
         "windows": "fe45e9421439d67a5957989667742cff61199ec26496f56a5da6c03d69df1bd9"
       }
     }
-  },
-  "category": "DIGITAL",
-  "categoryEs": "DIGITAL",
-  "tagline": "ROLAND JV-880 / SR-JV80 Emulation",
-  "taglineEs": "Emulación C++20 de ROLAND JV-880 / SR-JV80",
-  "description": "ABDRJV880 (ROLAND JV-880 / SR-JV80) built on ABDShared C++20 Zero-JUCE architecture with 25 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-  "descriptionEs": "ABDRJV880 (ROLAND JV-880 / SR-JV80) construido sobre arquitectura C++20 Zero-JUCE con 25 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
-  "formats": [
-    "Standalone",
-    "VST3",
-    "CLAP"
-  ],
-  "image": "icons/abdrjv880_512.png",
-  "accentColor": "#e87a30"
+  }
 }

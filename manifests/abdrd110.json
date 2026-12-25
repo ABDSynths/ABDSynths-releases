@@ -1,6 +1,23 @@
 {
   "product": "abdrd110",
   "appName": "ABDRD110",
+  "archetype": "dedicated_synth",
+  "engineTypeId": "d110_synth",
+  "contractId": "roland_d110",
+  "category": "DIGITAL",
+  "categoryEs": "DIGITAL",
+  "tagline": "Roland D-110 / D-10 / D-20 Multi-Timbral LA Module Emulation",
+  "taglineEs": "Emulación C++20 de Roland D-110 / D-10 / D-20 Multi-Timbral LA Module",
+  "description": "ABDRD110 (Roland D-110 / D-10 / D-20 Multi-Timbral LA Module) built on ABDShared C++20 Zero-JUCE architecture with 180 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDRD110 (Roland D-110 / D-10 / D-20 Multi-Timbral LA Module) construido sobre arquitectura C++20 Zero-JUCE con 180 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "icons/abdrd110_512.png",
+  "image": "icons/abdrd110_512.png",
+  "accentColor": "#22b0b8",
   "version": "0.1.0",
   "channel": "prod",
   "prerelease": false,
@@ -32,18 +49,5 @@
         "windows": "ef7af637d5ecfb5ad48523bd35e3af2337f13a85e6e786a49e35caccc9fbea1d"
       }
     }
-  },
-  "category": "DIGITAL",
-  "categoryEs": "DIGITAL",
-  "tagline": "Roland D-110 / D-10 / D-20 Multi-Timbral LA Module Emulation",
-  "taglineEs": "Emulación C++20 de Roland D-110 / D-10 / D-20 Multi-Timbral LA Module",
-  "description": "ABDRD110 (Roland D-110 / D-10 / D-20 Multi-Timbral LA Module) built on ABDShared C++20 Zero-JUCE architecture with 180 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-  "descriptionEs": "ABDRD110 (Roland D-110 / D-10 / D-20 Multi-Timbral LA Module) construido sobre arquitectura C++20 Zero-JUCE con 180 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
-  "formats": [
-    "Standalone",
-    "VST3",
-    "CLAP"
-  ],
-  "image": "icons/abdrd110_512.png",
-  "accentColor": "#22b0b8"
+  }
 }

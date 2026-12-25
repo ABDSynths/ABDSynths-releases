@@ -1,6 +1,22 @@
 {
   "product": "abdbankmanager",
   "appName": "ABDBankManager",
+  "archetype": "suite_tool",
+  "engineTypeId": null,
+  "contractId": null,
+  "category": "DIGITAL",
+  "categoryEs": "DIGITAL",
+  "tagline": "Universal Patch, SysEx & .abdbank Librarian",
+  "taglineEs": "Gestor Universal de Bancos, SysEx y .abdbank",
+  "description": "Unified cross-synth bank librarian supporting 32 hardware models, bidirectional MIDI SysEx dumps and WORKING FOLDER curation.",
+  "descriptionEs": "Gestor universal de bancos compatible con 32 modelos hardware, volcados MIDI SysEx bidireccionales y curación en WORKING FOLDER.",
+  "formats": [
+    "Standalone",
+    "WebUI"
+  ],
+  "icon": "icons/abdbankmanager_512.png",
+  "image": "icons/abdbankmanager_512.png",
+  "accentColor": "#5c8ab5",
   "version": "0.1.0",
   "channel": "prod",
   "prerelease": false,
@@ -32,17 +48,5 @@
         "windows": "d275ffb50fb8793fa4a49ad42ef18c425f7cfe1ccf4e3ea1267cfe2bbcead6ed"
       }
     }
-  },
-  "category": "DIGITAL",
-  "categoryEs": "DIGITAL",
-  "tagline": "Universal Patch, SysEx & .abdbank Librarian",
-  "taglineEs": "Gestor Universal de Bancos, SysEx y .abdbank",
-  "description": "Unified cross-synth bank librarian supporting 32 hardware models, bidirectional MIDI SysEx dumps and WORKING FOLDER curation.",
-  "descriptionEs": "Gestor universal de bancos compatible con 32 modelos hardware, volcados MIDI SysEx bidireccionales y curación en WORKING FOLDER.",
-  "formats": [
-    "Standalone",
-    "WebUI"
-  ],
-  "image": "icons/abdbankmanager_512.png",
-  "accentColor": "#5c8ab5"
+  }
 }
