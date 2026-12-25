@@ -189,11 +189,13 @@
     },
     "abdru220": {
       "appName": "ABDRU220",
-      "archetype": "dedicated_synth",
       "manifest": "manifests/abdru220.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
       "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
       "tag": "abdru220-v0.1.0"
     },
     "abdmcx0x": {
