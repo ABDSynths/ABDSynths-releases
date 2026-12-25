@@ -4,11 +4,13 @@
   "products": {
     "abdaxionikvs": {
       "appName": "ABDAxionikVS",
-      "archetype": "dedicated_synth",
       "manifest": "manifests/abdaxionikvs.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
       "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
       "tag": "abdaxionikvs-v0.1.0"
     },
     "abdcz101": {

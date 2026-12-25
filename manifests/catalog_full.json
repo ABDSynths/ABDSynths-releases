@@ -55,9 +55,38 @@
     {
       "product": "abdaxionikvs",
       "appName": "ABDAxionikVS",
-      "archetype": "dedicated_synth",
-      "engineTypeId": null,
-      "contractId": "hartmann_neuron",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T02:12:25Z",
+      "releaseNotes": "ABDAxionikVS v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdaxionikvs-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdaxionikvs-v0.1.0/abdaxionikvs-0.1.0-windows.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "5a8ef4da6f79d40c6825e765df52f2e79d3b77eec9e419c7e6238f91a9e50325"
+      },
+      "channels": {
+        "prod": {
+          "version": "0.1.0",
+          "channel": "prod",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T02:12:25Z",
+          "releaseNotes": "ABDAxionikVS v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdaxionikvs-v0.1.0",
+          "assets": {
+            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdaxionikvs-v0.1.0/abdaxionikvs-0.1.0-windows.zip",
+            "macos": "",
+            "linux": ""
+          },
+          "sha256": {
+            "windows": "5a8ef4da6f79d40c6825e765df52f2e79d3b77eec9e419c7e6238f91a9e50325"
+          }
+        }
+      },
       "category": "NEURAL",
       "categoryEs": "NEURAL",
       "tagline": "Hartmann Neuron / NeuronVS Emulation",
@@ -69,20 +98,8 @@
         "VST3",
         "CLAP"
       ],
-      "icon": "icons/abdaxionikvs_512.png",
       "image": "icons/abdaxionikvs_512.png",
-      "accentColor": "#00c3ff",
-      "version": "0.1.0",
-      "channel": "prod",
-      "prerelease": false,
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "releaseNotes": "ABDAxionikVS — Emulación C++20 de Hartmann Neuron / NeuronVS",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-      "assets": {
-        "windows": "",
-        "macos": "",
-        "linux": ""
-      }
+      "accentColor": "#00c3ff"
     },
     {
       "product": "abdcz101",
