@@ -46,11 +46,13 @@
     },
     "abdjunio601": {
       "appName": "ABDJUNiO601",
-      "archetype": "dedicated_synth",
       "manifest": "manifests/abdjunio601.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
       "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
       "tag": "abdjunio601-v0.1.0"
     },
     "abdmcs48se": {

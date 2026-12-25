@@ -234,9 +234,38 @@
     {
       "product": "abdjunio601",
       "appName": "ABDJUNiO601",
-      "archetype": "dedicated_synth",
-      "engineTypeId": "juno601_synth",
-      "contractId": "roland_juno106",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T02:14:19Z",
+      "releaseNotes": "ABDJUNiO601 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdjunio601-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdjunio601-v0.1.0/abdjunio601-0.1.0-windows.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "e2ed84be988e7650cf95999e2424f0f137097f27973436790b50a3044d51d87c"
+      },
+      "channels": {
+        "prod": {
+          "version": "0.1.0",
+          "channel": "prod",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T02:14:19Z",
+          "releaseNotes": "ABDJUNiO601 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdjunio601-v0.1.0",
+          "assets": {
+            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdjunio601-v0.1.0/abdjunio601-0.1.0-windows.zip",
+            "macos": "",
+            "linux": ""
+          },
+          "sha256": {
+            "windows": "e2ed84be988e7650cf95999e2424f0f137097f27973436790b50a3044d51d87c"
+          }
+        }
+      },
       "category": "ANALOG",
       "categoryEs": "ANALOG",
       "tagline": "Authentic 80017A VCF/VCA Emulation",
@@ -248,20 +277,8 @@
         "VST3",
         "CLAP"
       ],
-      "icon": "icons/abdjunio601_512.png",
       "image": "icons/abdjunio601_512.png",
-      "accentColor": "#00c3ff",
-      "version": "0.1.0",
-      "channel": "prod",
-      "prerelease": false,
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "releaseNotes": "ABDJUNiO601 — Emulación Auténtica de VCF/VCA 80017A",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-      "assets": {
-        "windows": "",
-        "macos": "",
-        "linux": ""
-      }
+      "accentColor": "#00c3ff"
     },
     {
       "product": "abdmcs48se",
