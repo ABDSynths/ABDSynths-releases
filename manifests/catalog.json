@@ -123,11 +123,13 @@
     },
     "abdrd50": {
       "appName": "ABDRD50",
-      "archetype": "dedicated_synth",
       "manifest": "manifests/abdrd50.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
       "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
       "tag": "abdrd50-v0.1.0"
     },
     "abdrd70": {
