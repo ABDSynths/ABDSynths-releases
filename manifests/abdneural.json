@@ -1,9 +1,38 @@
 {
   "product": "abdneural",
   "appName": "ABDNeural",
-  "archetype": "dedicated_synth",
-  "engineTypeId": null,
-  "contractId": "neuronik",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-25T02:19:20Z",
+  "releaseNotes": "ABDNeural v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdneural-v0.1.0",
+  "assets": {
+    "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdneural-v0.1.0/abdneural-0.1.0-windows.zip",
+    "macos": "",
+    "linux": ""
+  },
+  "sha256": {
+    "windows": "062cc8e9dbc71545e24557aa556a58bb4c968c8bab17f18463d5aad5971ea146"
+  },
+  "channels": {
+    "prod": {
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T02:19:20Z",
+      "releaseNotes": "ABDNeural v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdneural-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdneural-v0.1.0/abdneural-0.1.0-windows.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "062cc8e9dbc71545e24557aa556a58bb4c968c8bab17f18463d5aad5971ea146"
+      }
+    }
+  },
   "category": "NEURAL",
   "categoryEs": "NEURAL",
   "tagline": "64-Partial Additive Hybrid Engine",
@@ -15,18 +44,6 @@
     "VST3",
     "CLAP"
   ],
-  "icon": "icons/abdneural_512.png",
   "image": "icons/abdneural_512.png",
-  "accentColor": "#00c3ff",
-  "version": "0.1.0",
-  "channel": "prod",
-  "prerelease": false,
-  "publishedAt": "2026-12-24T00:00:00Z",
-  "releaseNotes": "ABDNeural — Motor Híbrido Aditivo de 64 Parciales",
-  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-  "assets": {
-    "windows": "",
-    "macos": "",
-    "linux": ""
-  }
+  "accentColor": "#00c3ff"
 }

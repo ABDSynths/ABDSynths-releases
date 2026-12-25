@@ -90,11 +90,13 @@
     },
     "abdneural": {
       "appName": "ABDNeural",
-      "archetype": "dedicated_synth",
       "manifest": "manifests/abdneural.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
       "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
       "tag": "abdneural-v0.1.0"
     },
     "abdpro008": {
