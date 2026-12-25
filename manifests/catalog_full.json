@@ -675,9 +675,38 @@
     {
       "product": "abdrjv880",
       "appName": "ABDRJV880",
-      "archetype": "dedicated_synth",
-      "engineTypeId": "jv880_synth",
-      "contractId": "roland_jv880",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-25T02:20:33Z",
+      "releaseNotes": "ABDRJV880 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrjv880-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrjv880-v0.1.0/abdrjv880-0.1.0-windows.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "fe45e9421439d67a5957989667742cff61199ec26496f56a5da6c03d69df1bd9"
+      },
+      "channels": {
+        "prod": {
+          "version": "0.1.0",
+          "channel": "prod",
+          "prerelease": false,
+          "publishedAt": "2026-12-25T02:20:33Z",
+          "releaseNotes": "ABDRJV880 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
+          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrjv880-v0.1.0",
+          "assets": {
+            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrjv880-v0.1.0/abdrjv880-0.1.0-windows.zip",
+            "macos": "",
+            "linux": ""
+          },
+          "sha256": {
+            "windows": "fe45e9421439d67a5957989667742cff61199ec26496f56a5da6c03d69df1bd9"
+          }
+        }
+      },
       "category": "DIGITAL",
       "categoryEs": "DIGITAL",
       "tagline": "ROLAND JV-880 / SR-JV80 Emulation",
@@ -689,20 +718,8 @@
         "VST3",
         "CLAP"
       ],
-      "icon": "icons/abdrjv880_512.png",
       "image": "icons/abdrjv880_512.png",
-      "accentColor": "#e87a30",
-      "version": "0.1.0",
-      "channel": "prod",
-      "prerelease": false,
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "releaseNotes": "ABDRJV880 — Emulación C++20 de ROLAND JV-880 / SR-JV80",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-      "assets": {
-        "windows": "",
-        "macos": "",
-        "linux": ""
-      }
+      "accentColor": "#e87a30"
     },
     {
       "product": "abdrmc303",

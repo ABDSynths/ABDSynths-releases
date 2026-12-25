@@ -145,11 +145,13 @@
     },
     "abdrjv880": {
       "appName": "ABDRJV880",
-      "archetype": "dedicated_synth",
       "manifest": "manifests/abdrjv880.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
       "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
       "tag": "abdrjv880-v0.1.0"
     },
     "abdrmc303": {
