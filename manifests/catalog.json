@@ -203,6 +203,15 @@
       },
       "tag": "abdrs760-v0.1.0"
     },
+    "abdrsys1m": {
+      "appName": "ABDRSYS1M",
+      "archetype": "dedicated_synth",
+      "manifest": "manifests/abdrsys1m.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "tag": "abdrsys1m-v0.1.0"
+    },
     "abdru220": {
       "appName": "ABDRU220",
       "archetype": "dedicated_synth",

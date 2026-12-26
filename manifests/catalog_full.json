@@ -933,6 +933,38 @@
       }
     },
     {
+      "product": "abdrsys1m",
+      "appName": "ABDRSYS1M",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "sys1m_synth",
+      "contractId": "roland_system1m",
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "Roland SYSTEM-1m ACB Semi-Modular Emulation",
+      "taglineEs": "Emulación C++20 de Roland SYSTEM-1m ACB Semi-Modular",
+      "description": "ABDRSYS1M (Roland SYSTEM-1m ACB Semi-Modular) built on ABDShared C++20 Zero-JUCE architecture with 71 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDRSYS1M (Roland SYSTEM-1m ACB Semi-Modular) construido sobre arquitectura C++20 Zero-JUCE con 71 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdrsys1m_512.png",
+      "image": "icons/abdrsys1m_512.png",
+      "accentColor": "#00e676",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDRSYS1M — Emulación C++20 de Roland SYSTEM-1m ACB Semi-Modular",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
       "product": "abdru220",
       "appName": "ABDRU220",
       "archetype": "dedicated_synth",
