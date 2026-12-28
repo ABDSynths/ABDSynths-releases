@@ -205,11 +205,13 @@
     },
     "abdrsys1m": {
       "appName": "ABDRSYS1M",
-      "archetype": "dedicated_synth",
       "manifest": "manifests/abdrsys1m.json",
       "latestVersion": "0.1.0",
       "prerelease": false,
       "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
       "tag": "abdrsys1m-v0.1.0"
     },
     "abdru220": {

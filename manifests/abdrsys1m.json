@@ -1,9 +1,38 @@
 {
   "product": "abdrsys1m",
   "appName": "ABDRSYS1M",
-  "archetype": "dedicated_synth",
-  "engineTypeId": "sys1m_synth",
-  "contractId": "roland_system1m",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-28T18:19:28Z",
+  "releaseNotes": "ABDRSYS1M v0.1.0 (CLAP / VST3 / Standalone Windows x64 — Crusher & LFO->Amp HW calibrated)",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys1m-v0.1.0",
+  "assets": {
+    "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.0/abdrsys1m-0.1.0-windows.zip",
+    "macos": "",
+    "linux": ""
+  },
+  "sha256": {
+    "windows": "be334b27b0e8fc232292498af4e3b51a019cc808c2c35585b14360401061317f"
+  },
+  "channels": {
+    "prod": {
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-28T18:19:28Z",
+      "releaseNotes": "ABDRSYS1M v0.1.0 (CLAP / VST3 / Standalone Windows x64 — Crusher & LFO->Amp HW calibrated)",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys1m-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.0/abdrsys1m-0.1.0-windows.zip",
+        "macos": "",
+        "linux": ""
+      },
+      "sha256": {
+        "windows": "be334b27b0e8fc232292498af4e3b51a019cc808c2c35585b14360401061317f"
+      }
+    }
+  },
   "category": "DIGITAL",
   "categoryEs": "DIGITAL",
   "tagline": "Roland SYSTEM-1m ACB Semi-Modular Emulation",
@@ -15,18 +44,6 @@
     "VST3",
     "CLAP"
   ],
-  "icon": "icons/abdrsys1m_512.png",
   "image": "icons/abdrsys1m_512.png",
-  "accentColor": "#00e676",
-  "version": "0.1.0",
-  "channel": "prod",
-  "prerelease": false,
-  "publishedAt": "2026-12-24T00:00:00Z",
-  "releaseNotes": "ABDRSYS1M — Emulación C++20 de Roland SYSTEM-1m ACB Semi-Modular",
-  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
-  "assets": {
-    "windows": "",
-    "macos": "",
-    "linux": ""
-  }
+  "accentColor": "#00e676"
 }
