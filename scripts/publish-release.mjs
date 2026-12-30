@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 /**
  * Publica una release en ajabadia/ABDSynths-releases y actualiza manifests/<product>.json + catalog.json.
+ * Soporta publicación parcial por SO (merge conservando assets/sha256 previos de la misma versión y canal)
+ * y reintento automático de git push cuando varios jobs publish-<os> terminan en paralelo.
  */
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -84,77 +86,11 @@ function run(cmd, args, cwd = ROOT_DIR) {
   return execFileSync(cmd, args, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
 }
 
-function main() {
-  const opts = parseArgs(process.argv.slice(2));
-  if (opts.help) { usage(); return; }
-  if (!opts.product || !/^[a-z0-9][a-z0-9-]*$/.test(opts.product)) {
-    throw new Error('--product es obligatorio y solo admite [a-z0-9-]');
-  }
-  if (!opts.version || !/^\d+\.\d+\.\d+(-[0-9A-Za-z.-]+)?$/.test(opts.version)) {
-    throw new Error('--version debe tener formato SemVer X.Y.Z o X.Y.Z-prerelease');
-  }
+function sleepSync(ms) {
+  Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+}
 
-  const appName = opts.appName || opts.product;
-  const inferredChannel = /-alpha/i.test(opts.version)
-    ? 'alpha'
-    : ((/-beta|-rc/i.test(opts.version) || opts.prerelease) ? 'beta' : 'prod');
-  const channel = ['prod', 'beta', 'alpha'].includes(opts.channel) ? opts.channel : inferredChannel;
-  const isPrerelease = opts.prerelease || channel !== 'prod';
-  const tag = `${opts.product}-v${opts.version}`;
-  const notes = opts.notesFile ? fs.readFileSync(path.resolve(opts.notesFile), 'utf8').trim() : opts.notes;
-  const publishedAt = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
-
-  const platformFiles = { windows: opts.win || '', macos: opts.mac || '', linux: opts.linux || '' };
-  const resolvedAssets = {};
-  const uploadFiles = [];
-  const checksumLines = [];
-  const sha256Map = {};
-  let banksAsset = '';
-  let banksSha256 = '';
-
-  for (const [osKey, rawPath] of Object.entries(platformFiles)) {
-    if (!rawPath) { resolvedAssets[osKey] = ''; continue; }
-    const abs = path.resolve(rawPath);
-    if (!fs.existsSync(abs)) throw new Error(`Asset no encontrado (${osKey}): ${abs}`);
-    const base = path.basename(abs);
-    resolvedAssets[osKey] = `https://github.com/${REPO_SLUG}/releases/download/${tag}/${encodeURIComponent(base)}`;
-    uploadFiles.push(abs);
-    if (!opts.dryRun) {
-      const digest = sha256File(abs);
-      sha256Map[osKey] = digest;
-      checksumLines.push(`${digest}  ${base}`);
-    } else {
-      sha256Map[osKey] = '<sha256-on-publish>';
-    }
-  }
-  if (opts.banks) {
-    const absBanks = path.resolve(opts.banks);
-    if (!fs.existsSync(absBanks)) throw new Error(`Asset de bancos no encontrado: ${absBanks}`);
-    const baseBanks = path.basename(absBanks);
-    banksAsset = `https://github.com/${REPO_SLUG}/releases/download/${tag}/${encodeURIComponent(baseBanks)}`;
-    uploadFiles.push(absBanks);
-    banksSha256 = opts.dryRun ? '<sha256-on-publish>' : sha256File(absBanks);
-    if (!opts.dryRun) checksumLines.push(`${banksSha256}  ${baseBanks}`);
-  }
-
-  const manifestPath = path.join(ROOT_DIR, 'manifests', `${opts.product}.json`);
-  let prevManifest = null;
-  if (fs.existsSync(manifestPath)) {
-    try { prevManifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8')); } catch { prevManifest = null; }
-  }
-
-  const releaseUrl = `https://github.com/${REPO_SLUG}/releases/tag/${tag}`;
-  const channelEntry = {
-    version: opts.version,
-    channel,
-    prerelease: isPrerelease,
-    publishedAt,
-    releaseNotes: notes || `${appName} v${opts.version}`,
-    releaseUrl,
-    assets: resolvedAssets,
-    ...(Object.keys(sha256Map).length > 0 ? { sha256: sha256Map } : {}),
-    ...(banksAsset ? { banksAsset, banksSha256 } : {}),
-  };
+function readPrevChannels(prevManifest) {
   const prevChannels = (prevManifest?.channels && typeof prevManifest.channels === 'object') ? { ...prevManifest.channels } : {};
   if (!Object.keys(prevChannels).length && prevManifest?.version) {
     const prevCh = prevManifest.channel || (prevManifest.prerelease ? 'beta' : 'prod');
@@ -169,6 +105,44 @@ function main() {
       ...(prevManifest.sha256 ? { sha256: prevManifest.sha256 } : {}),
     };
   }
+  return prevChannels;
+}
+
+function buildManifestState({ opts, appName, channel, isPrerelease, publishedAt, notes, releaseUrl, newAssets, newSha256, newBanksAsset, newBanksSha256 }) {
+  const manifestPath = path.join(ROOT_DIR, 'manifests', `${opts.product}.json`);
+  let prevManifest = null;
+  if (fs.existsSync(manifestPath)) {
+    try { prevManifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8')); } catch { prevManifest = null; }
+  }
+
+  const prevChannels = readPrevChannels(prevManifest);
+  const prevChEntry = prevChannels[channel] || null;
+  const isSameVersion = Boolean(prevChEntry && prevChEntry.version === opts.version);
+
+  const mergedAssets = isSameVersion
+    ? { windows: '', macos: '', linux: '', ...(prevChEntry.assets || {}), ...newAssets }
+    : { windows: '', macos: '', linux: '', ...newAssets };
+
+  const mergedSha256 = isSameVersion
+    ? { ...(prevChEntry.sha256 || {}), ...newSha256 }
+    : { ...newSha256 };
+
+  const banksAsset = newBanksAsset || (isSameVersion ? (prevChEntry.banksAsset || '') : '');
+  const banksSha256 = newBanksSha256 || (isSameVersion ? (prevChEntry.banksSha256 || '') : '');
+  const effectiveNotes = notes || (isSameVersion ? prevChEntry.releaseNotes : '') || `${appName} v${opts.version}`;
+
+  const channelEntry = {
+    version: opts.version,
+    channel,
+    prerelease: isPrerelease,
+    publishedAt,
+    releaseNotes: effectiveNotes,
+    releaseUrl,
+    assets: mergedAssets,
+    ...(Object.keys(mergedSha256).length > 0 ? { sha256: mergedSha256 } : {}),
+    ...(banksAsset ? { banksAsset, banksSha256 } : {}),
+  };
+
   prevChannels[channel] = channelEntry;
   const rootEntry = (channel === 'prod' || !prevChannels.prod) ? channelEntry : prevChannels.prod;
 
@@ -189,50 +163,6 @@ function main() {
   for (const key of DISPLAY_KEYS) {
     if (opts[key] !== undefined) manifest[key] = opts[key];
     else if (prevManifest && prevManifest[key] !== undefined) manifest[key] = prevManifest[key];
-  }
-
-  if (opts.dryRun) {
-    console.log('[DRY RUN] Tag:', tag);
-    console.log('[DRY RUN] Assets a subir:', uploadFiles.length ? uploadFiles : '(ninguno)');
-    console.log('[DRY RUN] Página a generar:', `${opts.product}/index.html`);
-    console.log('[DRY RUN] Manifest generado:\n' + JSON.stringify(manifest, null, 2));
-    return;
-  }
-
-  let tempChecksumDir = null;
-  if (checksumLines.length > 0) {
-    tempChecksumDir = fs.mkdtempSync(path.join(os.tmpdir(), 'abd-sums-'));
-    const sumPath = path.join(tempChecksumDir, 'SHA256SUMS.txt');
-    fs.writeFileSync(sumPath, `${checksumLines.join('\n')}\n`, 'utf8');
-    uploadFiles.push(sumPath);
-  }
-
-  try {
-    let releaseExists = false;
-    try {
-      run('gh', ['release', 'view', tag, '--repo', REPO_SLUG]);
-      releaseExists = true;
-    } catch { releaseExists = false; }
-
-    if (releaseExists) {
-      if (uploadFiles.length > 0) {
-        run('gh', ['release', 'upload', tag, ...uploadFiles, '--repo', REPO_SLUG, '--clobber']);
-      }
-      const editArgs = ['release', 'edit', tag, '--repo', REPO_SLUG, '--title', `${appName} v${opts.version}`];
-      if (notes) editArgs.push('--notes', notes);
-      run('gh', editArgs);
-    } else {
-      const createArgs = [
-        'release', 'create', tag, ...uploadFiles,
-        '--repo', REPO_SLUG,
-        '--title', `${appName} v${opts.version}`,
-        '--notes', manifest.releaseNotes,
-      ];
-      if (isPrerelease) createArgs.push('--prerelease');
-      run('gh', createArgs);
-    }
-  } finally {
-    if (tempChecksumDir) fs.rmSync(tempChecksumDir, { recursive: true, force: true });
   }
 
   let history = [];
@@ -260,36 +190,182 @@ function main() {
   }
   if (history.length > 0) manifest.history = history;
 
-  fs.mkdirSync(path.dirname(manifestPath), { recursive: true });
-  fs.writeFileSync(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
+  return { manifestPath, manifest, prevChannels, mergedAssets, mergedSha256, banksAsset, banksSha256, effectiveNotes };
+}
 
-  const catalogPath = path.join(ROOT_DIR, 'manifests', 'catalog.json');
-  const catalog = fs.existsSync(catalogPath)
-    ? JSON.parse(fs.readFileSync(catalogPath, 'utf8'))
-    : { repository: REPO_SLUG, manifestBaseUrl: `https://raw.githubusercontent.com/${REPO_SLUG}/main/manifests`, products: {} };
-  const catEntry = {
-    appName,
-    manifest: `manifests/${opts.product}.json`,
-    latestVersion: manifest.version,
-    prerelease: manifest.prerelease,
-    channel: manifest.channel,
-    channels: Object.fromEntries(Object.entries(prevChannels).map(([k, v]) => [k, v.version])),
-    tag: `${opts.product}-v${manifest.version}`,
-  };
-  if (opts.product === 'abdpluginmanager') {
-    catalog.manager = catEntry;
-  } else {
-    catalog.products = catalog.products || {};
-    catalog.products[opts.product] = catEntry;
+function main() {
+  const opts = parseArgs(process.argv.slice(2));
+  if (opts.help) { usage(); return; }
+  if (!opts.product || !/^[a-z0-9][a-z0-9-]*$/.test(opts.product)) {
+    throw new Error('--product es obligatorio y solo admite [a-z0-9-]');
   }
-  fs.writeFileSync(catalogPath, `${JSON.stringify(catalog, null, 2)}\n`, 'utf8');
+  if (!opts.version || !/^\d+\.\d+\.\d+(-[0-9A-Za-z.-]+)?$/.test(opts.version)) {
+    throw new Error('--version debe tener formato SemVer X.Y.Z o X.Y.Z-prerelease');
+  }
 
-  const generatedPages = buildProductPages(ROOT_DIR);
-  run('git', ['add', `manifests/${opts.product}.json`, 'manifests/catalog.json', ...generatedPages]);
-  const status = run('git', ['status', '--porcelain']);
-  if (status) {
-    run('git', ['commit', '-m', `release(${opts.product}): v${opts.version}`]);
-    if (opts.push) run('git', ['push', 'origin', 'main']);
+  const appName = opts.appName || opts.product;
+  const inferredChannel = /-alpha/i.test(opts.version)
+    ? 'alpha'
+    : ((/-beta|-rc/i.test(opts.version) || opts.prerelease) ? 'beta' : 'prod');
+  const channel = ['prod', 'beta', 'alpha'].includes(opts.channel) ? opts.channel : inferredChannel;
+  const isPrerelease = opts.prerelease || channel !== 'prod';
+  const tag = `${opts.product}-v${opts.version}`;
+  const notes = opts.notesFile ? fs.readFileSync(path.resolve(opts.notesFile), 'utf8').trim() : opts.notes;
+  const publishedAt = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
+  const releaseUrl = `https://github.com/${REPO_SLUG}/releases/tag/${tag}`;
+
+  const platformFiles = { windows: opts.win || '', macos: opts.mac || '', linux: opts.linux || '' };
+  const newAssets = {};
+  const newSha256 = {};
+  const uploadFiles = [];
+  let newBanksAsset = '';
+  let newBanksSha256 = '';
+
+  for (const [osKey, rawPath] of Object.entries(platformFiles)) {
+    if (!rawPath) continue;
+    const abs = path.resolve(rawPath);
+    if (!fs.existsSync(abs)) throw new Error(`Asset no encontrado (${osKey}): ${abs}`);
+    const base = path.basename(abs);
+    newAssets[osKey] = `https://github.com/${REPO_SLUG}/releases/download/${tag}/${encodeURIComponent(base)}`;
+    uploadFiles.push(abs);
+    newSha256[osKey] = opts.dryRun ? '<sha256-on-publish>' : sha256File(abs);
+  }
+  if (opts.banks) {
+    const absBanks = path.resolve(opts.banks);
+    if (!fs.existsSync(absBanks)) throw new Error(`Asset de bancos no encontrado: ${absBanks}`);
+    const baseBanks = path.basename(absBanks);
+    newBanksAsset = `https://github.com/${REPO_SLUG}/releases/download/${tag}/${encodeURIComponent(baseBanks)}`;
+    uploadFiles.push(absBanks);
+    newBanksSha256 = opts.dryRun ? '<sha256-on-publish>' : sha256File(absBanks);
+  }
+
+  const initial = buildManifestState({
+    opts, appName, channel, isPrerelease, publishedAt, notes, releaseUrl,
+    newAssets, newSha256, newBanksAsset, newBanksSha256,
+  });
+
+  if (opts.dryRun) {
+    console.log('[DRY RUN] Tag:', tag);
+    console.log('[DRY RUN] Assets a subir:', uploadFiles.length ? uploadFiles : '(ninguno)');
+    console.log('[DRY RUN] Página a generar:', `${opts.product}/index.html`);
+    console.log('[DRY RUN] Manifest generado:\n' + JSON.stringify(initial.manifest, null, 2));
+    return;
+  }
+
+  // Generar SHA256SUMS.txt con todos los binarios presentes en esta versión (incluidos los ya publicados por otros SO).
+  const checksumLines = [];
+  for (const [osKey, url] of Object.entries(initial.mergedAssets)) {
+    const digest = initial.mergedSha256[osKey];
+    if (!url || !digest) continue;
+    const base = decodeURIComponent(path.basename(new URL(url).pathname));
+    checksumLines.push(`${digest}  ${base}`);
+  }
+  if (initial.banksAsset && initial.banksSha256) {
+    const baseBanks = decodeURIComponent(path.basename(new URL(initial.banksAsset).pathname));
+    checksumLines.push(`${initial.banksSha256}  ${baseBanks}`);
+  }
+
+  let tempChecksumDir = null;
+  if (checksumLines.length > 0) {
+    tempChecksumDir = fs.mkdtempSync(path.join(os.tmpdir(), 'abd-sums-'));
+    const sumPath = path.join(tempChecksumDir, 'SHA256SUMS.txt');
+    fs.writeFileSync(sumPath, `${checksumLines.join('\n')}\n`, 'utf8');
+    uploadFiles.push(sumPath);
+  }
+
+  try {
+    let releaseExists = false;
+    try {
+      run('gh', ['release', 'view', tag, '--repo', REPO_SLUG]);
+      releaseExists = true;
+    } catch { releaseExists = false; }
+
+    const uploadAndEdit = () => {
+      if (uploadFiles.length > 0) {
+        run('gh', ['release', 'upload', tag, ...uploadFiles, '--repo', REPO_SLUG, '--clobber']);
+      }
+      const editArgs = ['release', 'edit', tag, '--repo', REPO_SLUG, '--title', `${appName} v${opts.version}`];
+      if (notes) editArgs.push('--notes', notes);
+      run('gh', editArgs);
+    };
+
+    if (releaseExists) {
+      uploadAndEdit();
+    } else {
+      const createArgs = [
+        'release', 'create', tag, ...uploadFiles,
+        '--repo', REPO_SLUG,
+        '--title', `${appName} v${opts.version}`,
+        '--notes', initial.effectiveNotes,
+      ];
+      if (isPrerelease) createArgs.push('--prerelease');
+      try {
+        run('gh', createArgs);
+      } catch (err) {
+        // Si otro job publish-<os> creó la release en paralelo, hacemos fallback a upload --clobber.
+        try {
+          run('gh', ['release', 'view', tag, '--repo', REPO_SLUG]);
+          uploadAndEdit();
+        } catch {
+          throw err;
+        }
+      }
+    }
+  } finally {
+    if (tempChecksumDir) fs.rmSync(tempChecksumDir, { recursive: true, force: true });
+  }
+
+  const maxPushAttempts = opts.push ? 4 : 1;
+  for (let attempt = 1; attempt <= maxPushAttempts; attempt++) {
+    const state = buildManifestState({
+      opts, appName, channel, isPrerelease, publishedAt, notes, releaseUrl,
+      newAssets, newSha256, newBanksAsset, newBanksSha256,
+    });
+
+    fs.mkdirSync(path.dirname(state.manifestPath), { recursive: true });
+    fs.writeFileSync(state.manifestPath, `${JSON.stringify(state.manifest, null, 2)}\n`, 'utf8');
+
+    const catalogPath = path.join(ROOT_DIR, 'manifests', 'catalog.json');
+    const catalog = fs.existsSync(catalogPath)
+      ? JSON.parse(fs.readFileSync(catalogPath, 'utf8'))
+      : { repository: REPO_SLUG, manifestBaseUrl: `https://raw.githubusercontent.com/${REPO_SLUG}/main/manifests`, products: {} };
+    const prevCatEntry = opts.product === 'abdpluginmanager' ? catalog.manager : catalog.products?.[opts.product];
+    const catEntry = {
+      appName,
+      ...(prevCatEntry?.archetype ? { archetype: prevCatEntry.archetype } : {}),
+      manifest: `manifests/${opts.product}.json`,
+      latestVersion: state.manifest.version,
+      prerelease: state.manifest.prerelease,
+      channel: state.manifest.channel,
+      channels: Object.fromEntries(Object.entries(state.prevChannels).map(([k, v]) => [k, v.version])),
+      tag: `${opts.product}-v${state.manifest.version}`,
+    };
+    if (opts.product === 'abdpluginmanager') {
+      catalog.manager = catEntry;
+    } else {
+      catalog.products = catalog.products || {};
+      catalog.products[opts.product] = catEntry;
+    }
+    fs.writeFileSync(catalogPath, `${JSON.stringify(catalog, null, 2)}\n`, 'utf8');
+
+    const generatedPages = buildProductPages(ROOT_DIR);
+    run('git', ['add', `manifests/${opts.product}.json`, 'manifests/catalog.json', ...generatedPages]);
+    const status = run('git', ['status', '--porcelain']);
+    if (status) {
+      run('git', ['commit', '-m', `release(${opts.product}): v${opts.version}`]);
+    }
+    if (!opts.push) break;
+
+    try {
+      run('git', ['push', 'origin', 'main']);
+      break;
+    } catch (pushErr) {
+      if (attempt >= maxPushAttempts) throw pushErr;
+      console.warn(`[publish-release] Conflicto al hacer push (intento ${attempt}/${maxPushAttempts}); sincronizando con origin/main y reintentando...`);
+      sleepSync(1500 * attempt);
+      run('git', ['fetch', 'origin', 'main']);
+      run('git', ['reset', '--hard', 'origin/main']);
+    }
   }
 
   console.log(`Release publicada: ${releaseUrl}`);
