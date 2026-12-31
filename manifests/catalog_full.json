@@ -938,7 +938,7 @@
       "version": "0.1.1",
       "channel": "prod",
       "prerelease": false,
-      "publishedAt": "2026-12-31T08:20:57Z",
+      "publishedAt": "2026-12-31T08:21:34Z",
       "releaseNotes": "ABDRSYS1M v0.1.1",
       "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys1m-v0.1.1",
       "assets": {
@@ -948,14 +948,14 @@
       },
       "sha256": {
         "linux": "264188fceebf75ecc3f964313b21e7212570ba300b69b928ad1d4f9d757bde43",
-        "windows": "bdaff79874dc8db51ed210cc96d28d597ce911216e21d51e6ed65b8049bad6e9"
+        "windows": "d3675b8aafd85bacc94189fe0cdbfa3ab0ca930064812f4afaa3dec237348b76"
       },
       "channels": {
         "prod": {
           "version": "0.1.1",
           "channel": "prod",
           "prerelease": false,
-          "publishedAt": "2026-12-31T08:20:57Z",
+          "publishedAt": "2026-12-31T08:21:34Z",
           "releaseNotes": "ABDRSYS1M v0.1.1",
           "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys1m-v0.1.1",
           "assets": {
@@ -965,7 +965,7 @@
           },
           "sha256": {
             "linux": "264188fceebf75ecc3f964313b21e7212570ba300b69b928ad1d4f9d757bde43",
-            "windows": "bdaff79874dc8db51ed210cc96d28d597ce911216e21d51e6ed65b8049bad6e9"
+            "windows": "d3675b8aafd85bacc94189fe0cdbfa3ab0ca930064812f4afaa3dec237348b76"
           }
         }
       },
