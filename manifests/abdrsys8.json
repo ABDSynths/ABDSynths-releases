@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "channel": "prod",
   "prerelease": false,
-  "publishedAt": "2026-12-31T08:28:25Z",
+  "publishedAt": "2026-12-31T08:29:08Z",
   "releaseNotes": "ABDRSYS8 v0.1.0",
   "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys8-v0.1.0",
   "assets": {
@@ -14,7 +14,7 @@
   },
   "sha256": {
     "linux": "c55dc385f7e162b851d66d76ece2ca304e6f2b942577f8385d1b2270a5e552f3",
-    "windows": "5a25eb68332b26737cc03b78e0a509f5f96efe9afd4403258609e87f4e08504f",
+    "windows": "966760a6531e29406f521e6a4297e3712cf8baea3fc0b78435c25f11a53017c0",
     "macos": "b70b1db0155be650b60b314ac942201e0e7cab00edc2ff53ac5ee9e10d86f399"
   },
   "channels": {
@@ -22,7 +22,7 @@
       "version": "0.1.0",
       "channel": "prod",
       "prerelease": false,
-      "publishedAt": "2026-12-31T08:28:25Z",
+      "publishedAt": "2026-12-31T08:29:08Z",
       "releaseNotes": "ABDRSYS8 v0.1.0",
       "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys8-v0.1.0",
       "assets": {
@@ -32,7 +32,7 @@
       },
       "sha256": {
         "linux": "c55dc385f7e162b851d66d76ece2ca304e6f2b942577f8385d1b2270a5e552f3",
-        "windows": "5a25eb68332b26737cc03b78e0a509f5f96efe9afd4403258609e87f4e08504f",
+        "windows": "966760a6531e29406f521e6a4297e3712cf8baea3fc0b78435c25f11a53017c0",
         "macos": "b70b1db0155be650b60b314ac942201e0e7cab00edc2ff53ac5ee9e10d86f399"
       }
     }
