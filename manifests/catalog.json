@@ -282,6 +282,17 @@
       "prerelease": false,
       "channel": "prod",
       "tag": "abdneumodmakr-v0.1.0"
+    },
+    "abdrsys8": {
+      "appName": "ABDRSYS8",
+      "manifest": "manifests/abdrsys8.json",
+      "latestVersion": "0.1.0",
+      "prerelease": false,
+      "channel": "prod",
+      "channels": {
+        "prod": "0.1.0"
+      },
+      "tag": "abdrsys8-v0.1.0"
     }
   }
 }

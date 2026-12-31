@@ -1,0 +1,36 @@
+{
+  "product": "abdrsys8",
+  "appName": "ABDRSYS8",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-31T08:08:32Z",
+  "releaseNotes": "ABDRSYS8 v0.1.0",
+  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys8-v0.1.0",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-linux.zip"
+  },
+  "sha256": {
+    "linux": "d330ec147f2c460a875e4837f5eddaf9d82896e12a15c5476cdc605aed2f2789"
+  },
+  "channels": {
+    "prod": {
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-31T08:08:32Z",
+      "releaseNotes": "ABDRSYS8 v0.1.0",
+      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys8-v0.1.0",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-linux.zip"
+      },
+      "sha256": {
+        "linux": "d330ec147f2c460a875e4837f5eddaf9d82896e12a15c5476cdc605aed2f2789"
+      }
+    }
+  }
+}
