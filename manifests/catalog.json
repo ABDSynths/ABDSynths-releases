@@ -206,13 +206,13 @@
     "abdrsys1m": {
       "appName": "ABDRSYS1M",
       "manifest": "manifests/abdrsys1m.json",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.1.1",
       "prerelease": false,
       "channel": "prod",
       "channels": {
-        "prod": "0.1.0"
+        "prod": "0.1.1"
       },
-      "tag": "abdrsys1m-v0.1.0"
+      "tag": "abdrsys1m-v0.1.1"
     },
     "abdru220": {
       "appName": "ABDRU220",
