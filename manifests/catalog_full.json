@@ -159,38 +159,6 @@
       }
     },
     {
-      "product": "abdeep",
-      "appName": "ABDEep",
-      "archetype": "dedicated_synth",
-      "engineTypeId": "abyssmind_synth",
-      "contractId": "behringer_deepmind12",
-      "category": "ANALOG",
-      "categoryEs": "ANALOG",
-      "tagline": "Behringer DeepMind 12 / 12D Emulation",
-      "taglineEs": "Emulación C++20 de Behringer DeepMind 12 / 12D",
-      "description": "ABDEep (Behringer DeepMind 12 / 12D) built on ABDShared C++20 Zero-JUCE architecture with 232 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDEep (Behringer DeepMind 12 / 12D) construido sobre arquitectura C++20 Zero-JUCE con 232 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
-      "formats": [
-        "Standalone",
-        "VST3",
-        "CLAP"
-      ],
-      "icon": "icons/abdeep_512.png",
-      "image": "icons/abdeep_512.png",
-      "accentColor": "#ff9500",
-      "version": "0.1.0",
-      "channel": "prod",
-      "prerelease": false,
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "releaseNotes": "ABDEep — Emulación C++20 de Behringer DeepMind 12 / 12D",
-      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases",
-      "assets": {
-        "windows": "",
-        "macos": "",
-        "linux": ""
-      }
-    },
-    {
       "product": "abdemltri",
       "appName": "ABDEMLTR-I",
       "archetype": "dedicated_synth",
@@ -1263,37 +1231,6 @@
             "windows": "d275ffb50fb8793fa4a49ad42ef18c425f7cfe1ccf4e3ea1267cfe2bbcead6ed"
           }
         }
-      }
-    },
-    {
-      "product": "abdneumodmakr",
-      "appName": "ABDNeuModMakr",
-      "archetype": "suite_tool",
-      "engineTypeId": null,
-      "contractId": null,
-      "category": "NEURAL",
-      "categoryEs": "NEURAL",
-      "tagline": "Resynator, Sampler & Neural Model Maker",
-      "taglineEs": "Resintetizador, Sampler y Creador de Modelos Neurales",
-      "description": "Spectral resynthesis, vintage sampler disk importer (Akai/E-mu/Roland/SF2/SFZ) and neural timbre model builder.",
-      "descriptionEs": "Resíntesis espectral, importador de discos de samplers clásicos y constructor de modelos tímbricos neurales.",
-      "formats": [
-        "Standalone",
-        "WebUI"
-      ],
-      "icon": "icons/abdneumodmakr_512.png",
-      "image": "icons/abdneumodmakr_512.png",
-      "accentColor": "#5c8ab5",
-      "version": "0.1.0",
-      "channel": "prod",
-      "prerelease": false,
-      "publishedAt": "2026-12-24T00:00:00Z",
-      "releaseNotes": "ABDNeuModMakr — Resintetizador, Sampler y Creador de Modelos Neurales",
-      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases",
-      "assets": {
-        "windows": "",
-        "macos": "",
-        "linux": ""
       }
     },
     {

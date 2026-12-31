@@ -1,0 +1,30 @@
+name: Validate Release Catalog
+
+on:
+  push:
+    paths:
+      - 'manifests/**'
+      - 'scripts/validate-catalog.mjs'
+      - '.github/workflows/validate-catalog.yml'
+  pull_request:
+    paths:
+      - 'manifests/**'
+      - 'scripts/validate-catalog.mjs'
+      - '.github/workflows/validate-catalog.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Validate manifests and GitHub Releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/validate-catalog.mjs
