@@ -938,34 +938,36 @@
       "version": "0.1.1",
       "channel": "prod",
       "prerelease": false,
-      "publishedAt": "2026-12-31T08:21:34Z",
+      "publishedAt": "2026-12-31T08:22:07Z",
       "releaseNotes": "ABDRSYS1M v0.1.1",
       "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys1m-v0.1.1",
       "assets": {
         "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-windows.zip",
-        "macos": "",
+        "macos": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-macos.zip",
         "linux": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-linux.zip"
       },
       "sha256": {
         "linux": "264188fceebf75ecc3f964313b21e7212570ba300b69b928ad1d4f9d757bde43",
-        "windows": "d3675b8aafd85bacc94189fe0cdbfa3ab0ca930064812f4afaa3dec237348b76"
+        "windows": "d3675b8aafd85bacc94189fe0cdbfa3ab0ca930064812f4afaa3dec237348b76",
+        "macos": "a2b0628813097a677cb3bc733c8f7877c5ead2b8f1dbbb68e60cac55ed62199c"
       },
       "channels": {
         "prod": {
           "version": "0.1.1",
           "channel": "prod",
           "prerelease": false,
-          "publishedAt": "2026-12-31T08:21:34Z",
+          "publishedAt": "2026-12-31T08:22:07Z",
           "releaseNotes": "ABDRSYS1M v0.1.1",
           "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys1m-v0.1.1",
           "assets": {
             "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-windows.zip",
-            "macos": "",
+            "macos": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-macos.zip",
             "linux": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-linux.zip"
           },
           "sha256": {
             "linux": "264188fceebf75ecc3f964313b21e7212570ba300b69b928ad1d4f9d757bde43",
-            "windows": "d3675b8aafd85bacc94189fe0cdbfa3ab0ca930064812f4afaa3dec237348b76"
+            "windows": "d3675b8aafd85bacc94189fe0cdbfa3ab0ca930064812f4afaa3dec237348b76",
+            "macos": "a2b0628813097a677cb3bc733c8f7877c5ead2b8f1dbbb68e60cac55ed62199c"
           }
         }
       },
