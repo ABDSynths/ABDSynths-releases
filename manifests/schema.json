@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/ajabadia/ABDSynths-releases/main/manifests/schema.json",
+  "$id": "https://raw.githubusercontent.com/ABDSynths/ABDSynths-releases/main/manifests/schema.json",
   "title": "ABDSynths Product Release Manifest",
   "type": "object",
   "required": ["product", "version", "prerelease", "releaseUrl", "assets"],

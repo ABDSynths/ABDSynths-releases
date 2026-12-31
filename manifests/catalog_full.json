@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
-  "repository": "ajabadia/ABDSynths-releases",
+  "repository": "ABDSynths/ABDSynths-releases",
   "siteUrl": "https://ajabadia.es",
-  "releaseBaseUrl": "https://ajabadia.github.io/ABDSynths-releases",
-  "rawBaseUrl": "https://raw.githubusercontent.com/ajabadia/ABDSynths-releases/main",
+  "releaseBaseUrl": "https://abdsynths.github.io/ABDSynths-releases",
+  "rawBaseUrl": "https://raw.githubusercontent.com/ABDSynths/ABDSynths-releases/main",
   "manager": {
     "product": "abdpluginmanager",
     "appName": "ABDPluginManager",
@@ -12,9 +12,9 @@
     "prerelease": false,
     "publishedAt": "2026-12-25T02:12:15Z",
     "releaseNotes": "ABDSynths Plugin Manager v1.0.0 (Windows x64, icono oficial embebido).",
-    "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdpluginmanager-v1.0.0",
+    "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdpluginmanager-v1.0.0",
     "assets": {
-      "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdpluginmanager-v1.0.0/abdpluginmanager-1.0.0-windows.zip",
+      "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdpluginmanager-v1.0.0/abdpluginmanager-1.0.0-windows.zip",
       "macos": "",
       "linux": ""
     },
@@ -28,9 +28,9 @@
         "prerelease": false,
         "publishedAt": "2026-12-25T02:12:15Z",
         "releaseNotes": "ABDSynths Plugin Manager v1.0.0 (Windows x64, icono oficial embebido).",
-        "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdpluginmanager-v1.0.0",
+        "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdpluginmanager-v1.0.0",
         "assets": {
-          "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdpluginmanager-v1.0.0/abdpluginmanager-1.0.0-windows.zip",
+          "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdpluginmanager-v1.0.0/abdpluginmanager-1.0.0-windows.zip",
           "macos": "",
           "linux": ""
         },
@@ -77,9 +77,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:12:25Z",
       "releaseNotes": "ABDAxionikVS v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdaxionikvs-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdaxionikvs-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdaxionikvs-v0.1.0/abdaxionikvs-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdaxionikvs-v0.1.0/abdaxionikvs-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -93,9 +93,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:12:25Z",
           "releaseNotes": "ABDAxionikVS v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdaxionikvs-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdaxionikvs-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdaxionikvs-v0.1.0/abdaxionikvs-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdaxionikvs-v0.1.0/abdaxionikvs-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -130,9 +130,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:13:04Z",
       "releaseNotes": "ABDCZ101 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdcz101-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdcz101-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdcz101-v0.1.0/abdcz101-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdcz101-v0.1.0/abdcz101-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -146,9 +146,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:13:04Z",
           "releaseNotes": "ABDCZ101 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdcz101-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdcz101-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdcz101-v0.1.0/abdcz101-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdcz101-v0.1.0/abdcz101-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -183,7 +183,7 @@
       "prerelease": false,
       "publishedAt": "2026-12-24T00:00:00Z",
       "releaseNotes": "ABDEep — Emulación C++20 de Behringer DeepMind 12 / 12D",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases",
       "assets": {
         "windows": "",
         "macos": "",
@@ -215,9 +215,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:14:07Z",
       "releaseNotes": "ABDEMLTR-I v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdemltri-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdemltri-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdemltri-v0.1.0/abdemltri-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdemltri-v0.1.0/abdemltri-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -231,9 +231,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:14:07Z",
           "releaseNotes": "ABDEMLTR-I v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdemltri-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdemltri-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdemltri-v0.1.0/abdemltri-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdemltri-v0.1.0/abdemltri-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -268,9 +268,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:14:19Z",
       "releaseNotes": "ABDJUNiO601 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdjunio601-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdjunio601-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdjunio601-v0.1.0/abdjunio601-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdjunio601-v0.1.0/abdjunio601-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -284,9 +284,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:14:19Z",
           "releaseNotes": "ABDJUNiO601 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdjunio601-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdjunio601-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdjunio601-v0.1.0/abdjunio601-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdjunio601-v0.1.0/abdjunio601-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -321,9 +321,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:14:36Z",
       "releaseNotes": "ABDMCS48SE v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmcs48se-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdmcs48se-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmcs48se-v0.1.0/abdmcs48se-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdmcs48se-v0.1.0/abdmcs48se-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -337,9 +337,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:14:36Z",
           "releaseNotes": "ABDMCS48SE v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmcs48se-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdmcs48se-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmcs48se-v0.1.0/abdmcs48se-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdmcs48se-v0.1.0/abdmcs48se-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -374,9 +374,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:16:27Z",
       "releaseNotes": "ABDMikroVius v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmikrovius-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdmikrovius-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmikrovius-v0.1.0/abdmikrovius-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdmikrovius-v0.1.0/abdmikrovius-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -390,9 +390,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:16:27Z",
           "releaseNotes": "ABDMikroVius v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmikrovius-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdmikrovius-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmikrovius-v0.1.0/abdmikrovius-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdmikrovius-v0.1.0/abdmikrovius-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -427,9 +427,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:18:36Z",
       "releaseNotes": "ABDMS2000 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdms2000-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdms2000-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdms2000-v0.1.0/abdms2000-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdms2000-v0.1.0/abdms2000-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -443,9 +443,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:18:36Z",
           "releaseNotes": "ABDMS2000 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdms2000-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdms2000-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdms2000-v0.1.0/abdms2000-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdms2000-v0.1.0/abdms2000-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -480,9 +480,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:19:20Z",
       "releaseNotes": "ABDNeural v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdneural-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdneural-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdneural-v0.1.0/abdneural-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdneural-v0.1.0/abdneural-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -496,9 +496,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:19:20Z",
           "releaseNotes": "ABDNeural v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdneural-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdneural-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdneural-v0.1.0/abdneural-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdneural-v0.1.0/abdneural-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -533,9 +533,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:19:38Z",
       "releaseNotes": "ABDPro008 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdpro008-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdpro008-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdpro008-v0.1.0/abdpro008-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdpro008-v0.1.0/abdpro008-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -549,9 +549,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:19:38Z",
           "releaseNotes": "ABDPro008 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdpro008-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdpro008-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdpro008-v0.1.0/abdpro008-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdpro008-v0.1.0/abdpro008-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -586,9 +586,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:19:50Z",
       "releaseNotes": "ABDRD110 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrd110-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrd110-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrd110-v0.1.0/abdrd110-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrd110-v0.1.0/abdrd110-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -602,9 +602,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:19:50Z",
           "releaseNotes": "ABDRD110 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrd110-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrd110-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrd110-v0.1.0/abdrd110-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrd110-v0.1.0/abdrd110-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -639,9 +639,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:20:09Z",
       "releaseNotes": "ABDRD50 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrd50-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrd50-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrd50-v0.1.0/abdrd50-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrd50-v0.1.0/abdrd50-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -655,9 +655,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:20:09Z",
           "releaseNotes": "ABDRD50 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrd50-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrd50-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrd50-v0.1.0/abdrd50-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrd50-v0.1.0/abdrd50-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -692,9 +692,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:20:24Z",
       "releaseNotes": "ABDRD70 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrd70-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrd70-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrd70-v0.1.0/abdrd70-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrd70-v0.1.0/abdrd70-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -708,9 +708,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:20:24Z",
           "releaseNotes": "ABDRD70 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrd70-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrd70-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrd70-v0.1.0/abdrd70-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrd70-v0.1.0/abdrd70-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -745,9 +745,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:20:33Z",
       "releaseNotes": "ABDRJV880 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrjv880-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrjv880-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrjv880-v0.1.0/abdrjv880-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrjv880-v0.1.0/abdrjv880-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -761,9 +761,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:20:33Z",
           "releaseNotes": "ABDRJV880 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrjv880-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrjv880-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrjv880-v0.1.0/abdrjv880-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrjv880-v0.1.0/abdrjv880-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -798,9 +798,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:20:39Z",
       "releaseNotes": "ABDRMC303 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrmc303-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrmc303-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrmc303-v0.1.0/abdrmc303-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrmc303-v0.1.0/abdrmc303-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -814,9 +814,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:20:39Z",
           "releaseNotes": "ABDRMC303 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrmc303-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrmc303-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrmc303-v0.1.0/abdrmc303-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrmc303-v0.1.0/abdrmc303-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -851,9 +851,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:20:47Z",
       "releaseNotes": "ABDRMT32 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrmt32-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrmt32-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrmt32-v0.1.0/abdrmt32-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrmt32-v0.1.0/abdrmt32-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -867,9 +867,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:20:47Z",
           "releaseNotes": "ABDRMT32 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrmt32-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrmt32-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrmt32-v0.1.0/abdrmt32-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrmt32-v0.1.0/abdrmt32-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -904,9 +904,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:21:06Z",
       "releaseNotes": "ABDRS760 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrs760-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrs760-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrs760-v0.1.0/abdrs760-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrs760-v0.1.0/abdrs760-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -920,9 +920,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:21:06Z",
           "releaseNotes": "ABDRS760 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrs760-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrs760-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrs760-v0.1.0/abdrs760-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrs760-v0.1.0/abdrs760-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -940,11 +940,11 @@
       "prerelease": false,
       "publishedAt": "2026-12-31T08:22:28Z",
       "releaseNotes": "ABDRSYS1M v0.1.1",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys1m-v0.1.1",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrsys1m-v0.1.1",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-windows.zip",
-        "macos": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-macos.zip",
-        "linux": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-linux.zip"
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-windows.zip",
+        "macos": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-macos.zip",
+        "linux": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-linux.zip"
       },
       "sha256": {
         "linux": "264188fceebf75ecc3f964313b21e7212570ba300b69b928ad1d4f9d757bde43",
@@ -958,11 +958,11 @@
           "prerelease": false,
           "publishedAt": "2026-12-31T08:22:28Z",
           "releaseNotes": "ABDRSYS1M v0.1.1",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys1m-v0.1.1",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrsys1m-v0.1.1",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-windows.zip",
-            "macos": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-macos.zip",
-            "linux": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-linux.zip"
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-windows.zip",
+            "macos": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-macos.zip",
+            "linux": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys1m-v0.1.1/abdrsys1m-0.1.1-linux.zip"
           },
           "sha256": {
             "linux": "264188fceebf75ecc3f964313b21e7212570ba300b69b928ad1d4f9d757bde43",
@@ -990,9 +990,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-28T18:19:28Z",
           "releaseNotes": "ABDRSYS1M v0.1.0 (CLAP / VST3 / Standalone Windows x64 — Crusher & LFO->Amp HW calibrated)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys1m-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrsys1m-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys1m-v0.1.0/abdrsys1m-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys1m-v0.1.0/abdrsys1m-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -1027,9 +1027,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:21:12Z",
       "releaseNotes": "ABDRU220 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdru220-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdru220-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdru220-v0.1.0/abdru220-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdru220-v0.1.0/abdru220-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -1043,9 +1043,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:21:12Z",
           "releaseNotes": "ABDRU220 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdru220-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdru220-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdru220-v0.1.0/abdru220-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdru220-v0.1.0/abdru220-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -1080,9 +1080,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:15:01Z",
       "releaseNotes": "ABDMCX0X v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmcx0x-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdmcx0x-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmcx0x-v0.1.0/abdmcx0x-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdmcx0x-v0.1.0/abdmcx0x-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -1096,9 +1096,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:15:01Z",
           "releaseNotes": "ABDMCX0X v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmcx0x-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdmcx0x-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmcx0x-v0.1.0/abdmcx0x-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdmcx0x-v0.1.0/abdmcx0x-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -1133,9 +1133,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:17:28Z",
       "releaseNotes": "ABDAXModular v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmodular-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdmodular-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmodular-v0.1.0/abdmodular-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdmodular-v0.1.0/abdmodular-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -1149,9 +1149,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:17:28Z",
           "releaseNotes": "ABDAXModular v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmodular-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdmodular-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmodular-v0.1.0/abdmodular-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdmodular-v0.1.0/abdmodular-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -1185,9 +1185,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:12:21Z",
       "releaseNotes": "ABDAudioLab v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdaudiolab-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdaudiolab-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdaudiolab-v0.1.0/abdaudiolab-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdaudiolab-v0.1.0/abdaudiolab-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -1201,9 +1201,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:12:21Z",
           "releaseNotes": "ABDAudioLab v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdaudiolab-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdaudiolab-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdaudiolab-v0.1.0/abdaudiolab-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdaudiolab-v0.1.0/abdaudiolab-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -1237,9 +1237,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:12:59Z",
       "releaseNotes": "ABDBankManager v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdbankmanager-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdbankmanager-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdbankmanager-v0.1.0/abdbankmanager-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdbankmanager-v0.1.0/abdbankmanager-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
@@ -1253,9 +1253,9 @@
           "prerelease": false,
           "publishedAt": "2026-12-25T02:12:59Z",
           "releaseNotes": "ABDBankManager v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdbankmanager-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdbankmanager-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdbankmanager-v0.1.0/abdbankmanager-0.1.0-windows.zip",
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdbankmanager-v0.1.0/abdbankmanager-0.1.0-windows.zip",
             "macos": "",
             "linux": ""
           },
@@ -1289,7 +1289,7 @@
       "prerelease": false,
       "publishedAt": "2026-12-24T00:00:00Z",
       "releaseNotes": "ABDNeuModMakr — Resintetizador, Sampler y Creador de Modelos Neurales",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases",
       "assets": {
         "windows": "",
         "macos": "",
@@ -1304,11 +1304,11 @@
       "prerelease": false,
       "publishedAt": "2026-12-31T08:32:08Z",
       "releaseNotes": "ABDRSYS8 v0.1.0",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys8-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrsys8-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-windows.zip",
-        "macos": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-macos.zip",
-        "linux": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-linux.zip"
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-windows.zip",
+        "macos": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-macos.zip",
+        "linux": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-linux.zip"
       },
       "sha256": {
         "linux": "c55dc385f7e162b851d66d76ece2ca304e6f2b942577f8385d1b2270a5e552f3",
@@ -1322,11 +1322,11 @@
           "prerelease": false,
           "publishedAt": "2026-12-31T08:32:08Z",
           "releaseNotes": "ABDRSYS8 v0.1.0",
-          "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdrsys8-v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrsys8-v0.1.0",
           "assets": {
-            "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-windows.zip",
-            "macos": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-macos.zip",
-            "linux": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-linux.zip"
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-windows.zip",
+            "macos": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-macos.zip",
+            "linux": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-linux.zip"
           },
           "sha256": {
             "linux": "c55dc385f7e162b851d66d76ece2ca304e6f2b942577f8385d1b2270a5e552f3",

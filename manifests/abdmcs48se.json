@@ -23,9 +23,9 @@
   "prerelease": false,
   "publishedAt": "2026-12-25T02:14:36Z",
   "releaseNotes": "ABDMCS48SE v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmcs48se-v0.1.0",
+  "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdmcs48se-v0.1.0",
   "assets": {
-    "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmcs48se-v0.1.0/abdmcs48se-0.1.0-windows.zip",
+    "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdmcs48se-v0.1.0/abdmcs48se-0.1.0-windows.zip",
     "macos": "",
     "linux": ""
   },
@@ -39,9 +39,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:14:36Z",
       "releaseNotes": "ABDMCS48SE v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdmcs48se-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdmcs48se-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdmcs48se-v0.1.0/abdmcs48se-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdmcs48se-v0.1.0/abdmcs48se-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },

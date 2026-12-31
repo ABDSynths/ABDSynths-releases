@@ -1,6 +1,6 @@
 {
-  "repository": "ajabadia/ABDSynths-releases",
-  "manifestBaseUrl": "https://raw.githubusercontent.com/ajabadia/ABDSynths-releases/main/manifests",
+  "repository": "ABDSynths/ABDSynths-releases",
+  "manifestBaseUrl": "https://raw.githubusercontent.com/ABDSynths/ABDSynths-releases/main/manifests",
   "products": {
     "abdaxionikvs": {
       "appName": "ABDAxionikVS",

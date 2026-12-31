@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const SITE_BASE_URL = 'https://ajabadia.github.io/ABDSynths-releases';
+const SITE_BASE_URL = 'https://abdsynths.github.io/ABDSynths-releases';
 const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 function escHtml(value) {
@@ -23,7 +23,7 @@ function renderProductHtml(productId, manifest) {
   const version = manifest.version || '0.0.0';
   const desc = manifest.descriptionEs || manifest.description || manifest.taglineEs || manifest.tagline || manifest.releaseNotes || `${appName} downloads & releases`;
   const canonical = `${SITE_BASE_URL}/${productId}/`;
-  const releaseUrl = manifest.releaseUrl || `https://github.com/ajabadia/ABDSynths-releases`;
+  const releaseUrl = manifest.releaseUrl || `https://github.com/ABDSynths/ABDSynths-releases`;
   const ogImage = manifest.image ? `\n  <meta property="og:image" content="${escHtml(manifest.image)}" />` : '';
 
   return `<!doctype html>
@@ -133,10 +133,10 @@ export function buildProductPages(rootDir = ROOT_DIR) {
 
   const fullCatalog = {
     schemaVersion: '1.0.0',
-    repository: catalog.repository || 'ajabadia/ABDSynths-releases',
+    repository: catalog.repository || 'ABDSynths/ABDSynths-releases',
     siteUrl: 'https://ajabadia.es',
     releaseBaseUrl: SITE_BASE_URL,
-    rawBaseUrl: 'https://raw.githubusercontent.com/ajabadia/ABDSynths-releases/main',
+    rawBaseUrl: 'https://raw.githubusercontent.com/ABDSynths/ABDSynths-releases/main',
     manager,
     products: fullProducts,
   };

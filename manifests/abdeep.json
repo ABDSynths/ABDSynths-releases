@@ -23,7 +23,7 @@
   "prerelease": false,
   "publishedAt": "2026-12-24T00:00:00Z",
   "releaseNotes": "ABDEep — Emulación C++20 de Behringer DeepMind 12 / 12D",
-  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases",
+  "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases",
   "assets": {
     "windows": "",
     "macos": "",

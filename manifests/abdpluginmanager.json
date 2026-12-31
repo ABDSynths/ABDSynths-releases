@@ -6,9 +6,9 @@
   "prerelease": false,
   "publishedAt": "2026-12-25T02:12:15Z",
   "releaseNotes": "ABDSynths Plugin Manager v1.0.0 (Windows x64, icono oficial embebido).",
-  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdpluginmanager-v1.0.0",
+  "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdpluginmanager-v1.0.0",
   "assets": {
-    "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdpluginmanager-v1.0.0/abdpluginmanager-1.0.0-windows.zip",
+    "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdpluginmanager-v1.0.0/abdpluginmanager-1.0.0-windows.zip",
     "macos": "",
     "linux": ""
   },
@@ -22,9 +22,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:12:15Z",
       "releaseNotes": "ABDSynths Plugin Manager v1.0.0 (Windows x64, icono oficial embebido).",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdpluginmanager-v1.0.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdpluginmanager-v1.0.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdpluginmanager-v1.0.0/abdpluginmanager-1.0.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdpluginmanager-v1.0.0/abdpluginmanager-1.0.0-windows.zip",
         "macos": "",
         "linux": ""
       },

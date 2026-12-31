@@ -6,7 +6,7 @@ Este diseño permite mantener los repositorios de código fuente independientes 
 
 ## Flujo de publicación (CI y local)
 
-- **Quién publica:** el workflow reusable [`ABDShared/.github/workflows/reusable-synth-release.yml`](https://github.com/ajabadia/ABDShared/blob/main/.github/workflows/reusable-synth-release.yml) invocado por cada producto al crear un tag `v*` o mediante `workflow_dispatch` (autenticado con el secret `ABDSYNTHS_RELEASE_TOKEN`), o bien ejecución manual en local con `gh` autenticado.
+- **Quién publica:** el workflow reusable [`ABDShared/.github/workflows/reusable-synth-release.yml`](https://github.com/ABDSynths/ABDShared/blob/main/.github/workflows/reusable-synth-release.yml) invocado por cada producto al crear un tag `v*` o mediante `workflow_dispatch` (autenticado con el secret `ABDSYNTHS_RELEASE_TOKEN`), o bien ejecución manual en local con `gh` autenticado.
 - **Publicación independiente por SO:** `build-windows`, `build-macos` y `build-linux` compilan en paralelo y cada job `publish-<os>` publica su plataforma en cuanto termina sin esperar ni quedar bloqueado si otro SO falla.
 - **Script principal (`scripts/publish-release.mjs`):**
   - Crea o actualiza la GitHub Release `<productId>-v<semver>` subiendo los ZIPs pasados (`--win`, `--mac`, `--linux`, `--banks`) y `SHA256SUMS.txt` con `gh release upload ... --clobber`.
@@ -27,7 +27,7 @@ Este diseño permite mantener los repositorios de código fuente independientes 
 Cada producto tiene un JSON estático con el identificador en minúsculas:
 
 ```text
-https://raw.githubusercontent.com/ajabadia/ABDSynths-releases/main/manifests/<productId>.json
+https://raw.githubusercontent.com/ABDSynths/ABDSynths-releases/main/manifests/<productId>.json
 ```
 
 Catálogos globales:
@@ -62,4 +62,4 @@ Opciones útiles:
 - `--no-push`: actualiza manifiestos y páginas creando commit local sin hacer `git push`.
 - `--dry-run`: simula la operación sin crear release en GitHub ni escribir archivos.
 
-Documentación completa de integración en [`ABDShared/Docs/integration/AUTO_UPDATER_RELEASES.md`](https://github.com/ajabadia/ABDShared).
+Documentación completa de integración en [`ABDShared/Docs/integration/AUTO_UPDATER_RELEASES.md`](https://github.com/ABDSynths/ABDShared).

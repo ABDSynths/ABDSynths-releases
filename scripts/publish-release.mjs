@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Publica una release en ajabadia/ABDSynths-releases y actualiza manifests/<product>.json + catalog.json.
+ * Publica una release en ABDSynths/ABDSynths-releases y actualiza manifests/<product>.json + catalog.json.
  * Soporta publicación parcial por SO (merge conservando assets/sha256 previos de la misma versión y canal)
  * y reintento automático de git push cuando varios jobs publish-<os> terminan en paralelo.
  */
@@ -12,7 +12,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildProductPages } from './build-pages.mjs';
 
-const REPO_SLUG = 'ajabadia/ABDSynths-releases';
+const REPO_SLUG = 'ABDSynths/ABDSynths-releases';
 const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DISPLAY_KEYS = ['category', 'categoryEs', 'tagline', 'taglineEs', 'description', 'descriptionEs', 'formats', 'image', 'accentColor'];
 

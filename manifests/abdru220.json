@@ -23,9 +23,9 @@
   "prerelease": false,
   "publishedAt": "2026-12-25T02:21:12Z",
   "releaseNotes": "ABDRU220 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-  "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdru220-v0.1.0",
+  "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdru220-v0.1.0",
   "assets": {
-    "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdru220-v0.1.0/abdru220-0.1.0-windows.zip",
+    "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdru220-v0.1.0/abdru220-0.1.0-windows.zip",
     "macos": "",
     "linux": ""
   },
@@ -39,9 +39,9 @@
       "prerelease": false,
       "publishedAt": "2026-12-25T02:21:12Z",
       "releaseNotes": "ABDRU220 v0.1.0 (CLAP / VST3 / Standalone Windows x64)",
-      "releaseUrl": "https://github.com/ajabadia/ABDSynths-releases/releases/tag/abdru220-v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdru220-v0.1.0",
       "assets": {
-        "windows": "https://github.com/ajabadia/ABDSynths-releases/releases/download/abdru220-v0.1.0/abdru220-0.1.0-windows.zip",
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdru220-v0.1.0/abdru220-0.1.0-windows.zip",
         "macos": "",
         "linux": ""
       },
