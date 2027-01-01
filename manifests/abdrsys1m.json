@@ -41,8 +41,8 @@
   "categoryEs": "DIGITAL",
   "tagline": "Roland SYSTEM-1m ACB Semi-Modular Emulation",
   "taglineEs": "Emulación C++20 de Roland SYSTEM-1m ACB Semi-Modular",
-  "description": "ABDRSYS1M (Roland SYSTEM-1m ACB Semi-Modular) built on ABDShared C++20 Zero-JUCE architecture with 71 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-  "descriptionEs": "ABDRSYS1M (Roland SYSTEM-1m ACB Semi-Modular) construido sobre arquitectura C++20 Zero-JUCE con 71 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "description": "ABDRSYS1M (Roland SYSTEM-1m ACB Semi-Modular) built on ABDShared C++20 Zero-JUCE architecture with 73 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDRSYS1M (Roland SYSTEM-1m ACB Semi-Modular) construido sobre arquitectura C++20 Zero-JUCE con 73 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
   "formats": [
     "Standalone",
     "VST3",
@@ -55,7 +55,7 @@
       "version": "0.1.0",
       "prerelease": false,
       "publishedAt": "2026-12-28T18:19:28Z",
-      "releaseNotes": "ABDRSYS1M v0.1.0 (CLAP / VST3 / Standalone Windows x64 — Crusher & LFO->Amp HW calibrated)",
+      "releaseNotes": "ABDRSYS1M v0.1.0 (CLAP / VST3 / Standalone Windows x64 — note: HW calibration landed in v0.1.1)",
       "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrsys1m-v0.1.0",
       "assets": {
         "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys1m-v0.1.0/abdrsys1m-0.1.0-windows.zip",
