@@ -159,6 +159,38 @@
       }
     },
     {
+      "product": "abdeep",
+      "appName": "ABDEep",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "abyssmind_synth",
+      "contractId": "behringer_deepmind12",
+      "category": "ANALOG",
+      "categoryEs": "ANALOG",
+      "tagline": "Behringer DeepMind 12 / 12D Emulation",
+      "taglineEs": "Emulación C++20 de Behringer DeepMind 12 / 12D",
+      "description": "ABDEep (Behringer DeepMind 12 / 12D) built on ABDShared C++20 Zero-JUCE architecture with 232 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDEep (Behringer DeepMind 12 / 12D) construido sobre arquitectura C++20 Zero-JUCE con 232 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdeep_512.png",
+      "image": "icons/abdeep_512.png",
+      "accentColor": "#ff9500",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDEep — Emulación C++20 de Behringer DeepMind 12 / 12D",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
+      }
+    },
+    {
       "product": "abdemltri",
       "appName": "ABDEMLTR-I",
       "archetype": "dedicated_synth",
@@ -474,6 +506,38 @@
             "windows": "062cc8e9dbc71545e24557aa556a58bb4c968c8bab17f18463d5aad5971ea146"
           }
         }
+      }
+    },
+    {
+      "product": "abdomtrx6k",
+      "appName": "ABDOMtrx6k",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "matrix6k_synth",
+      "contractId": "oberheim_matrix6k",
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "Oberheim Matrix-6 / Matrix-1000 Emulation",
+      "taglineEs": "Emulación C++20 de Oberheim Matrix-6 / Matrix-1000",
+      "description": "ABDOMtrx6k (Oberheim Matrix-6 / Matrix-1000) built on ABDShared C++20 Zero-JUCE architecture with 136 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDOMtrx6k (Oberheim Matrix-6 / Matrix-1000) construido sobre arquitectura C++20 Zero-JUCE con 136 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdomtrx6k_512.png",
+      "image": "icons/abdomtrx6k_512.png",
+      "accentColor": "#0088ff",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDOMtrx6k — Emulación C++20 de Oberheim Matrix-6 / Matrix-1000",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases",
+      "assets": {
+        "windows": "",
+        "macos": "",
+        "linux": ""
       }
     },
     {
@@ -903,6 +967,23 @@
     {
       "product": "abdrsys1m",
       "appName": "ABDRSYS1M",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "sys1m_synth",
+      "contractId": "roland_system1m",
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "Roland SYSTEM-1m ACB Semi-Modular Emulation",
+      "taglineEs": "Emulación C++20 de Roland SYSTEM-1m ACB Semi-Modular",
+      "description": "ABDRSYS1M (Roland SYSTEM-1m ACB Semi-Modular) built on ABDShared C++20 Zero-JUCE architecture with 73 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDRSYS1M (Roland SYSTEM-1m ACB Semi-Modular) construido sobre arquitectura C++20 Zero-JUCE con 73 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "icons/abdrsys1m_512.png",
+      "image": "icons/abdrsys1m_512.png",
+      "accentColor": "#00e676",
       "version": "0.1.1",
       "channel": "prod",
       "prerelease": false,
@@ -939,19 +1020,6 @@
           }
         }
       },
-      "category": "DIGITAL",
-      "categoryEs": "DIGITAL",
-      "tagline": "Roland SYSTEM-1m ACB Semi-Modular Emulation",
-      "taglineEs": "Emulación C++20 de Roland SYSTEM-1m ACB Semi-Modular",
-      "description": "ABDRSYS1M (Roland SYSTEM-1m ACB Semi-Modular) built on ABDShared C++20 Zero-JUCE architecture with 73 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
-      "descriptionEs": "ABDRSYS1M (Roland SYSTEM-1m ACB Semi-Modular) construido sobre arquitectura C++20 Zero-JUCE con 73 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
-      "formats": [
-        "Standalone",
-        "VST3",
-        "CLAP"
-      ],
-      "image": "icons/abdrsys1m_512.png",
-      "accentColor": "#00e676",
       "history": [
         {
           "version": "0.1.0",
@@ -969,6 +1037,63 @@
           }
         }
       ]
+    },
+    {
+      "product": "abdrsys8",
+      "appName": "ABDRSYS8",
+      "archetype": "dedicated_synth",
+      "engineTypeId": "sys8_synth",
+      "contractId": "roland_system8",
+      "category": "DIGITAL",
+      "categoryEs": "DIGITAL",
+      "tagline": "Roland SYSTEM-8 PLUG-OUT ACB Synthesizer Emulation",
+      "taglineEs": "Emulación C++20 de Roland SYSTEM-8 PLUG-OUT ACB Synthesizer",
+      "description": "ABDRSYS8 (Roland SYSTEM-8 PLUG-OUT ACB Synthesizer) built on ABDShared C++20 Zero-JUCE architecture with 189 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+      "descriptionEs": "ABDRSYS8 (Roland SYSTEM-8 PLUG-OUT ACB Synthesizer) construido sobre arquitectura C++20 Zero-JUCE con 189 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+      "formats": [
+        "Standalone",
+        "VST3",
+        "CLAP"
+      ],
+      "icon": "",
+      "image": "",
+      "accentColor": "#00e676",
+      "version": "0.1.0",
+      "channel": "prod",
+      "prerelease": false,
+      "publishedAt": "2026-12-31T08:32:08Z",
+      "releaseNotes": "ABDRSYS8 v0.1.0",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrsys8-v0.1.0",
+      "assets": {
+        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-windows.zip",
+        "macos": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-macos.zip",
+        "linux": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-linux.zip"
+      },
+      "sha256": {
+        "linux": "c55dc385f7e162b851d66d76ece2ca304e6f2b942577f8385d1b2270a5e552f3",
+        "windows": "966760a6531e29406f521e6a4297e3712cf8baea3fc0b78435c25f11a53017c0",
+        "macos": "8da8283e728aa5e6ce9ee4dc09cde34ed85b8a6f1e41695989c2610ee721a597"
+      },
+      "channels": {
+        "prod": {
+          "version": "0.1.0",
+          "channel": "prod",
+          "prerelease": false,
+          "publishedAt": "2026-12-31T08:32:08Z",
+          "releaseNotes": "ABDRSYS8 v0.1.0",
+          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrsys8-v0.1.0",
+          "assets": {
+            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-windows.zip",
+            "macos": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-macos.zip",
+            "linux": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-linux.zip"
+          },
+          "sha256": {
+            "linux": "c55dc385f7e162b851d66d76ece2ca304e6f2b942577f8385d1b2270a5e552f3",
+            "windows": "966760a6531e29406f521e6a4297e3712cf8baea3fc0b78435c25f11a53017c0",
+            "macos": "8da8283e728aa5e6ce9ee4dc09cde34ed85b8a6f1e41695989c2610ee721a597"
+          }
+        }
+      }
     },
     {
       "product": "abdru220",
@@ -1234,43 +1359,34 @@
       }
     },
     {
-      "product": "abdrsys8",
-      "appName": "ABDRSYS8",
+      "product": "abdneumodmakr",
+      "appName": "ABDNeuModMakr",
+      "archetype": "suite_tool",
+      "engineTypeId": null,
+      "contractId": null,
+      "category": "NEURAL",
+      "categoryEs": "NEURAL",
+      "tagline": "Resynator, Sampler & Neural Model Maker",
+      "taglineEs": "Resintetizador, Sampler y Creador de Modelos Neurales",
+      "description": "Spectral resynthesis, vintage sampler disk importer (Akai/E-mu/Roland/SF2/SFZ) and neural timbre model builder.",
+      "descriptionEs": "Resíntesis espectral, importador de discos de samplers clásicos y constructor de modelos tímbricos neurales.",
+      "formats": [
+        "Standalone",
+        "WebUI"
+      ],
+      "icon": "icons/abdneumodmakr_512.png",
+      "image": "icons/abdneumodmakr_512.png",
+      "accentColor": "#5c8ab5",
       "version": "0.1.0",
       "channel": "prod",
       "prerelease": false,
-      "publishedAt": "2026-12-31T08:32:08Z",
-      "releaseNotes": "ABDRSYS8 v0.1.0",
-      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrsys8-v0.1.0",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "releaseNotes": "ABDNeuModMakr — Resintetizador, Sampler y Creador de Modelos Neurales",
+      "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases",
       "assets": {
-        "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-windows.zip",
-        "macos": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-macos.zip",
-        "linux": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-linux.zip"
-      },
-      "sha256": {
-        "linux": "c55dc385f7e162b851d66d76ece2ca304e6f2b942577f8385d1b2270a5e552f3",
-        "windows": "966760a6531e29406f521e6a4297e3712cf8baea3fc0b78435c25f11a53017c0",
-        "macos": "8da8283e728aa5e6ce9ee4dc09cde34ed85b8a6f1e41695989c2610ee721a597"
-      },
-      "channels": {
-        "prod": {
-          "version": "0.1.0",
-          "channel": "prod",
-          "prerelease": false,
-          "publishedAt": "2026-12-31T08:32:08Z",
-          "releaseNotes": "ABDRSYS8 v0.1.0",
-          "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases/tag/abdrsys8-v0.1.0",
-          "assets": {
-            "windows": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-windows.zip",
-            "macos": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-macos.zip",
-            "linux": "https://github.com/ABDSynths/ABDSynths-releases/releases/download/abdrsys8-v0.1.0/abdrsys8-0.1.0-linux.zip"
-          },
-          "sha256": {
-            "linux": "c55dc385f7e162b851d66d76ece2ca304e6f2b942577f8385d1b2270a5e552f3",
-            "windows": "966760a6531e29406f521e6a4297e3712cf8baea3fc0b78435c25f11a53017c0",
-            "macos": "8da8283e728aa5e6ce9ee4dc09cde34ed85b8a6f1e41695989c2610ee721a597"
-          }
-        }
+        "windows": "",
+        "macos": "",
+        "linux": ""
       }
     }
   ]

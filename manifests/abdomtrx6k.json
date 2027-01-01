@@ -1,0 +1,32 @@
+{
+  "product": "abdomtrx6k",
+  "appName": "ABDOMtrx6k",
+  "archetype": "dedicated_synth",
+  "engineTypeId": "matrix6k_synth",
+  "contractId": "oberheim_matrix6k",
+  "category": "DIGITAL",
+  "categoryEs": "DIGITAL",
+  "tagline": "Oberheim Matrix-6 / Matrix-1000 Emulation",
+  "taglineEs": "Emulación C++20 de Oberheim Matrix-6 / Matrix-1000",
+  "description": "ABDOMtrx6k (Oberheim Matrix-6 / Matrix-1000) built on ABDShared C++20 Zero-JUCE architecture with 136 contractual parameters, native CLAP/VST3/Standalone targets and UnitKit UI.",
+  "descriptionEs": "ABDOMtrx6k (Oberheim Matrix-6 / Matrix-1000) construido sobre arquitectura C++20 Zero-JUCE con 136 parámetros contractuales, formatos nativos CLAP/VST3/Standalone e interfaz UnitKit.",
+  "formats": [
+    "Standalone",
+    "VST3",
+    "CLAP"
+  ],
+  "icon": "icons/abdomtrx6k_512.png",
+  "image": "icons/abdomtrx6k_512.png",
+  "accentColor": "#0088ff",
+  "version": "0.1.0",
+  "channel": "prod",
+  "prerelease": false,
+  "publishedAt": "2026-12-24T00:00:00Z",
+  "releaseNotes": "ABDOMtrx6k — Emulación C++20 de Oberheim Matrix-6 / Matrix-1000",
+  "releaseUrl": "https://github.com/ABDSynths/ABDSynths-releases/releases",
+  "assets": {
+    "windows": "",
+    "macos": "",
+    "linux": ""
+  }
+}
